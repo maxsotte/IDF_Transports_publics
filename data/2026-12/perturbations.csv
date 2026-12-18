@@ -39665,3 +39665,1005 @@ ts,id_perturbation,id_ligne,ligne,famille,gravite,cause,titre,debut,fin
 2026-12-18 10:23:43,eea4ce6e-c4ca-11ee-8d5c-0a58a9feac02,C02521,TàD,bus,info,INFORMATION,Transport à la Demande - Réservation obligatoire,2024-02-06 09:30,2031-12-18 23:59
 2026-12-18 10:23:43,ffca112a-90ca-11ed-bcd6-0a58a9feac02,C02260,Soir,bus,info,INFORMATION,Bus de soirée,2023-01-10 10:30,2028-07-31 23:59
 2026-12-18 10:23:43,ffca112a-90ca-11ed-bcd6-0a58a9feac02,C02508,Soir,bus,info,INFORMATION,Bus de soirée,2023-01-10 10:30,2028-07-31 23:59
+2026-12-18 16:55:19,001219cf-2a0d-45fb-ab28-b88ad9811cdc,C00343,6,bus,interrompu,TRAVAUX,Bus N21 : Travaux - Arrêt(s) non desservi(s),2026-10-19 22:45,2027-07-01 07:00
+2026-12-18 16:55:19,001219cf-2a0d-45fb-ab28-b88ad9811cdc,C00344,7,bus,interrompu,TRAVAUX,Bus N21 : Travaux - Arrêt(s) non desservi(s),2026-10-19 22:45,2027-07-01 07:00
+2026-12-18 16:55:19,001219cf-2a0d-45fb-ab28-b88ad9811cdc,C01213,192,bus,interrompu,TRAVAUX,Bus N21 : Travaux - Arrêt(s) non desservi(s),2026-10-19 22:45,2027-07-01 07:00
+2026-12-18 16:55:19,001219cf-2a0d-45fb-ab28-b88ad9811cdc,C01217,197,bus,interrompu,TRAVAUX,Bus N21 : Travaux - Arrêt(s) non desservi(s),2026-10-19 22:45,2027-07-01 07:00
+2026-12-18 16:55:19,001219cf-2a0d-45fb-ab28-b88ad9811cdc,C01401,N21,bus,interrompu,TRAVAUX,Bus N21 : Travaux - Arrêt(s) non desservi(s),2026-10-19 22:45,2027-07-01 07:00
+2026-12-18 16:55:19,001219cf-2a0d-45fb-ab28-b88ad9811cdc,C01418,N14,bus,interrompu,TRAVAUX,Bus N21 : Travaux - Arrêt(s) non desservi(s),2026-10-19 22:45,2027-07-01 07:00
+2026-12-18 16:55:19,02a3a51b-3aa8-4a00-9701-35af68765f49,C01188,166,bus,interrompu,TRAVAUX,Bus 166 : Travaux - Arrêt(s) non desservi(s),2026-12-08 07:08,2026-12-22 01:08
+2026-12-18 16:55:19,02ef2a50-cb2b-4b1d-b083-ebd33ed527e4,C01190,169,bus,interrompu,TRAVAUX,Bus 169 : Travaux - Arrêt(s) non desservi(s),2026-12-12 09:15,2027-05-01 04:00
+2026-12-18 16:55:19,02ef2a50-cb2b-4b1d-b083-ebd33ed527e4,C01315,389,bus,interrompu,TRAVAUX,Bus 169 : Travaux - Arrêt(s) non desservi(s),2026-12-12 09:15,2027-05-01 04:00
+2026-12-18 16:55:19,02ef2a50-cb2b-4b1d-b083-ebd33ed527e4,C01402,N61,bus,interrompu,TRAVAUX,Bus 169 : Travaux - Arrêt(s) non desservi(s),2026-12-12 09:15,2027-05-01 04:00
+2026-12-18 16:55:19,05381e66-f8fa-49ea-b005-7b152a01e9e7,C01234,234,bus,interrompu,TRAVAUX,Bus 234 : Travaux - Arrêt(s) non desservi(s),2026-12-06 19:37,2027-01-08 03:00
+2026-12-18 16:55:19,05381e66-f8fa-49ea-b005-7b152a01e9e7,C01696,248,bus,interrompu,TRAVAUX,Bus 234 : Travaux - Arrêt(s) non desservi(s),2026-12-06 19:37,2027-01-08 03:00
+2026-12-18 16:55:19,07034d27-82bf-40cb-9a62-fdf2ed8b27d8,C01111,76,bus,interrompu,TRAVAUX,Bus 76 : Travaux - Arrêt(s) non desservi(s),2026-12-17 04:00,2027-02-06 04:30
+2026-12-18 16:55:19,08da3226-d463-4f35-8d46-f5dd71a76942,C01392,N24,bus,interrompu,TRAVAUX,Bus N24 : Travaux - Arrêt(s) non desservi(s),2026-06-26 00:33,2027-01-01 07:00
+2026-12-18 16:55:19,09dcbf02-fea0-46e1-a7a0-96c63549d9a3,C01286,322,bus,interrompu,TRAVAUX,Bus 322 : Travaux - Arrêt(s) non desservi(s),2026-10-04 14:00,2027-01-01 03:30
+2026-12-18 16:55:19,0b8235fe-7be6-4101-9a22-079b5b4a1d87,C01161,133,bus,interrompu,TRAVAUX,Bus N43 : Travaux - Arrêt(s) non desservi(s),2026-11-02 23:21,2027-01-01 07:00
+2026-12-18 16:55:19,0b8235fe-7be6-4101-9a22-079b5b4a1d87,C01251,268,bus,interrompu,TRAVAUX,Bus N43 : Travaux - Arrêt(s) non desservi(s),2026-11-02 23:21,2027-01-01 07:00
+2026-12-18 16:55:19,0b8235fe-7be6-4101-9a22-079b5b4a1d87,C01308,368,bus,interrompu,TRAVAUX,Bus N43 : Travaux - Arrêt(s) non desservi(s),2026-11-02 23:21,2027-01-01 07:00
+2026-12-18 16:55:19,0b8235fe-7be6-4101-9a22-079b5b4a1d87,C01309,370,bus,interrompu,TRAVAUX,Bus N43 : Travaux - Arrêt(s) non desservi(s),2026-11-02 23:21,2027-01-01 07:00
+2026-12-18 16:55:19,0b8235fe-7be6-4101-9a22-079b5b4a1d87,C01406,N43,bus,interrompu,TRAVAUX,Bus N43 : Travaux - Arrêt(s) non desservi(s),2026-11-02 23:21,2027-01-01 07:00
+2026-12-18 16:55:19,0ba20f90-d95b-4aeb-a36e-a6ec107b6ae2,C01237,238,bus,interrompu,TRAVAUX,Bus 238 : Travaux - Arrêt(s) non desservi(s),2026-12-16 08:00,2026-12-18 19:30
+2026-12-18 16:55:19,0d0f7a4e-9042-41a5-8860-d71bf49095f1,C01073,21,bus,interrompu,TRAVAUX,Bus N12 : Travaux - Arrêt(s) non desservi(s),2026-10-02 22:00,2031-12-31 08:00
+2026-12-18 16:55:19,0d0f7a4e-9042-41a5-8860-d71bf49095f1,C01083,38,bus,interrompu,TRAVAUX,Bus N12 : Travaux - Arrêt(s) non desservi(s),2026-10-02 22:00,2031-12-31 08:00
+2026-12-18 16:55:19,0d0f7a4e-9042-41a5-8860-d71bf49095f1,C01095,58,bus,interrompu,TRAVAUX,Bus N12 : Travaux - Arrêt(s) non desservi(s),2026-10-02 22:00,2031-12-31 08:00
+2026-12-18 16:55:19,0d0f7a4e-9042-41a5-8860-d71bf49095f1,C01106,70,bus,interrompu,TRAVAUX,Bus N12 : Travaux - Arrêt(s) non desservi(s),2026-10-02 22:00,2031-12-31 08:00
+2026-12-18 16:55:19,0d0f7a4e-9042-41a5-8860-d71bf49095f1,C01127,96,bus,interrompu,TRAVAUX,Bus N12 : Travaux - Arrêt(s) non desservi(s),2026-10-02 22:00,2031-12-31 08:00
+2026-12-18 16:55:19,0d0f7a4e-9042-41a5-8860-d71bf49095f1,C01392,N24,bus,interrompu,TRAVAUX,Bus N12 : Travaux - Arrêt(s) non desservi(s),2026-10-02 22:00,2031-12-31 08:00
+2026-12-18 16:55:19,0d0f7a4e-9042-41a5-8860-d71bf49095f1,C01401,N21,bus,interrompu,TRAVAUX,Bus N12 : Travaux - Arrêt(s) non desservi(s),2026-10-02 22:00,2031-12-31 08:00
+2026-12-18 16:55:19,0d0f7a4e-9042-41a5-8860-d71bf49095f1,C01418,N14,bus,interrompu,TRAVAUX,Bus N12 : Travaux - Arrêt(s) non desservi(s),2026-10-02 22:00,2031-12-31 08:00
+2026-12-18 16:55:19,0d0f7a4e-9042-41a5-8860-d71bf49095f1,C01419,N13,bus,interrompu,TRAVAUX,Bus N12 : Travaux - Arrêt(s) non desservi(s),2026-10-02 22:00,2031-12-31 08:00
+2026-12-18 16:55:19,0d0f7a4e-9042-41a5-8860-d71bf49095f1,C01420,N12,bus,interrompu,TRAVAUX,Bus N12 : Travaux - Arrêt(s) non desservi(s),2026-10-02 22:00,2031-12-31 08:00
+2026-12-18 16:55:19,10a578c4-92ff-4043-9f65-1efe8515d8f9,C01281,318,bus,interrompu,TRAVAUX,Bus 318 : Travaux - Arrêt(s) non desservi(s),2026-10-23 05:00,2026-12-24 03:00
+2026-12-18 16:55:19,112fbe33-9e3c-4809-8f3c-a54092855f3d,C01224,210,bus,interrompu,TRAVAUX,Bus 210 : Travaux - Arrêt(s) non desservi(s),2026-12-12 20:00,2027-10-14 03:30
+2026-12-18 16:55:19,11d3d213-0772-4d44-918d-5dba0051e6de,C01174,150,bus,interrompu,PERTURBATION,Bus 170 : Manifestation - Arrêt(s) non desservi(s),2026-12-18 14:00,2026-12-18 22:00
+2026-12-18 16:55:19,11d3d213-0772-4d44-918d-5dba0051e6de,C01191,170,bus,interrompu,PERTURBATION,Bus 170 : Manifestation - Arrêt(s) non desservi(s),2026-12-18 14:00,2026-12-18 22:00
+2026-12-18 16:55:19,126b88cc-6541-4fb8-bc34-4a9eee41e8c5,C01601,5403,bus,interrompu,PERTURBATION,Territoire Mantois - travaux Boulevard Calmette Mantes-la-Jolie,2026-07-15 04:14,2026-12-20 19:14
+2026-12-18 16:55:19,14529eb7-8936-4536-b52f-03279cdf0344,C02288,193,bus,interrompu,TRAVAUX,Bus 193 : Travaux - Arrêt(s) non desservi(s),2026-12-07 03:30,2026-12-18 20:00
+2026-12-18 16:55:19,15b7343a-691e-4a42-a024-13b07b2c5884,C01191,170,bus,interrompu,PERTURBATION,Bus 170 : Manifestation - Arrêt(s) non desservi(s),2026-12-18 14:00,2026-12-18 22:00
+2026-12-18 16:55:19,186bd620-a925-4b37-a4a6-ad909a167037,C01190,169,bus,interrompu,TRAVAUX,Bus 394 : Travaux - Arrêt(s) non desservi(s),2026-11-18 14:33,2027-04-01 04:00
+2026-12-18 16:55:19,186bd620-a925-4b37-a4a6-ad909a167037,C01319,394,bus,interrompu,TRAVAUX,Bus 394 : Travaux - Arrêt(s) non desservi(s),2026-11-18 14:33,2027-04-01 04:00
+2026-12-18 16:55:19,1963b274-dcf0-4d20-b7dc-a4046b34075b,C00346,409,bus,interrompu,TRAVAUX,Arrêt Reporté - Ligne 409 : travaux du 1 septembre 2026 au 29 janvier 2027.,2026-11-02 14:00,2027-01-30 03:00
+2026-12-18 16:55:19,1a7497b8-037e-4751-adbb-072e165d341b,C01073,21,bus,interrompu,TRAVAUX,Bus 21 : Travaux - Arrêt(s) non desservi(s),2026-12-10 07:56,2027-03-03 03:00
+2026-12-18 16:55:19,1a7497b8-037e-4751-adbb-072e165d341b,C01083,38,bus,interrompu,TRAVAUX,Bus 21 : Travaux - Arrêt(s) non desservi(s),2026-12-10 07:56,2027-03-03 03:00
+2026-12-18 16:55:19,1a7497b8-037e-4751-adbb-072e165d341b,C01095,58,bus,interrompu,TRAVAUX,Bus 21 : Travaux - Arrêt(s) non desservi(s),2026-12-10 07:56,2027-03-03 03:00
+2026-12-18 16:55:19,1a7497b8-037e-4751-adbb-072e165d341b,C01106,70,bus,interrompu,TRAVAUX,Bus 21 : Travaux - Arrêt(s) non desservi(s),2026-12-10 07:56,2027-03-03 03:00
+2026-12-18 16:55:19,1a7497b8-037e-4751-adbb-072e165d341b,C01127,96,bus,interrompu,TRAVAUX,Bus 21 : Travaux - Arrêt(s) non desservi(s),2026-12-10 07:56,2027-03-03 03:00
+2026-12-18 16:55:19,1a7497b8-037e-4751-adbb-072e165d341b,C01401,N21,bus,interrompu,TRAVAUX,Bus 21 : Travaux - Arrêt(s) non desservi(s),2026-12-10 07:56,2027-03-03 03:00
+2026-12-18 16:55:19,1a7497b8-037e-4751-adbb-072e165d341b,C01418,N14,bus,interrompu,TRAVAUX,Bus 21 : Travaux - Arrêt(s) non desservi(s),2026-12-10 07:56,2027-03-03 03:00
+2026-12-18 16:55:19,1a7497b8-037e-4751-adbb-072e165d341b,C01419,N13,bus,interrompu,TRAVAUX,Bus 21 : Travaux - Arrêt(s) non desservi(s),2026-12-10 07:56,2027-03-03 03:00
+2026-12-18 16:55:19,1a7497b8-037e-4751-adbb-072e165d341b,C01420,N12,bus,interrompu,TRAVAUX,Bus 21 : Travaux - Arrêt(s) non desservi(s),2026-12-10 07:56,2027-03-03 03:00
+2026-12-18 16:55:19,1a9280f3-d1f7-41bc-b191-a450f2e8e115,C01071,TVM,bus,interrompu,TRAVAUX,Bus N62 : Travaux - Arrêt(s) non desservi(s),2026-07-19 01:49,2027-01-01 12:59
+2026-12-18 16:55:19,1a9280f3-d1f7-41bc-b191-a450f2e8e115,C01403,N62,bus,interrompu,TRAVAUX,Bus N62 : Travaux - Arrêt(s) non desservi(s),2026-07-19 01:49,2027-01-01 12:59
+2026-12-18 16:55:19,1bd59fd1-23d7-4316-9ae8-fe56294f9d4f,C00403,5110,bus,interrompu,TRAVAUX,🚧 5110 5114 SOIR - Travaux : Brigitte non desservi,2026-09-07 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,1bd59fd1-23d7-4316-9ae8-fe56294f9d4f,C02169,5114,bus,interrompu,TRAVAUX,🚧 5110 5114 SOIR - Travaux : Brigitte non desservi,2026-09-07 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,1bd59fd1-23d7-4316-9ae8-fe56294f9d4f,C02644,Soir,bus,interrompu,TRAVAUX,🚧 5110 5114 SOIR - Travaux : Brigitte non desservi,2026-09-07 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,1c12f16d-2e7f-45aa-ae7d-d3b85661c2f4,C00003,Licorne,bus,interrompu,PERTURBATION,⚠🚍 Ligne Licorne - Travaux - du lundi 22 juin 2026 au lundi 15 mars 2027,2026-06-22 04:00,2027-03-15 23:59
+2026-12-18 16:55:19,1de991ab-ffff-4d41-986a-56156e0933b4,C01174,150,bus,interrompu,PERTURBATION,Bus 150 : Manifestation - Arrêt(s) non desservi(s),2026-12-18 14:00,2026-12-18 22:00
+2026-12-18 16:55:19,1de991ab-ffff-4d41-986a-56156e0933b4,C01176,152,bus,interrompu,PERTURBATION,Bus 150 : Manifestation - Arrêt(s) non desservi(s),2026-12-18 14:00,2026-12-18 22:00
+2026-12-18 16:55:19,1de991ab-ffff-4d41-986a-56156e0933b4,C01191,170,bus,interrompu,PERTURBATION,Bus 150 : Manifestation - Arrêt(s) non desservi(s),2026-12-18 14:00,2026-12-18 22:00
+2026-12-18 16:55:19,1de991ab-ffff-4d41-986a-56156e0933b4,C01396,N42,bus,interrompu,PERTURBATION,Bus 150 : Manifestation - Arrêt(s) non desservi(s),2026-12-18 14:00,2026-12-18 22:00
+2026-12-18 16:55:19,230d6e5b-4579-4105-aee2-123e27a0c0b6,C01093,56,bus,interrompu,TRAVAUX,Bus 56 : Travaux - Arrêt(s) non desservi(s),2026-11-29 07:05,2027-02-05 08:05
+2026-12-18 16:55:19,230d6e5b-4579-4105-aee2-123e27a0c0b6,C01281,318,bus,interrompu,TRAVAUX,Bus 56 : Travaux - Arrêt(s) non desservi(s),2026-11-29 07:05,2027-02-05 08:05
+2026-12-18 16:55:19,230d6e5b-4579-4105-aee2-123e27a0c0b6,C01288,325,bus,interrompu,TRAVAUX,Bus 56 : Travaux - Arrêt(s) non desservi(s),2026-11-29 07:05,2027-02-05 08:05
+2026-12-18 16:55:19,230d6e5b-4579-4105-aee2-123e27a0c0b6,C01399,N33,bus,interrompu,TRAVAUX,Bus 56 : Travaux - Arrêt(s) non desservi(s),2026-11-29 07:05,2027-02-05 08:05
+2026-12-18 16:55:19,230d6e5b-4579-4105-aee2-123e27a0c0b6,C01415,N11,bus,interrompu,TRAVAUX,Bus 56 : Travaux - Arrêt(s) non desservi(s),2026-11-29 07:05,2027-02-05 08:05
+2026-12-18 16:55:19,25f0d3d7-6f70-44de-8cda-2de9f7ee983f,C01079,29,bus,interrompu,TRAVAUX,Bus 29 : Travaux - Arrêt(s) non desservi(s),2026-12-18 14:43,2027-05-01 01:00
+2026-12-18 16:55:19,25f0d3d7-6f70-44de-8cda-2de9f7ee983f,C01093,56,bus,interrompu,TRAVAUX,Bus 29 : Travaux - Arrêt(s) non desservi(s),2026-12-18 14:43,2027-05-01 01:00
+2026-12-18 16:55:19,25f0d3d7-6f70-44de-8cda-2de9f7ee983f,C01399,N33,bus,interrompu,TRAVAUX,Bus 29 : Travaux - Arrêt(s) non desservi(s),2026-12-18 14:43,2027-05-01 01:00
+2026-12-18 16:55:19,286c4fc8-7d7e-43c8-b03f-e48f65f92efb,C01871,5111,bus,interrompu,INFORMATION,🚧 5111 - Travaux : Jean Jaurès et Gros Caillou non desservis,2026-09-07 00:00,2027-07-31 23:59
+2026-12-18 16:55:19,293eae02-0f31-414c-acf6-0cd63dfd9aa9,C02437,209,bus,interrompu,TRAVAUX,Bus 209 : Travaux - Arrêt(s) non desservi(s),2026-05-18 07:00,2027-01-16 03:00
+2026-12-18 16:55:19,2a8361df-0af3-4bc9-a1a0-eaf8dce51ab3,C01392,N24,bus,interrompu,TRAVAUX,Bus N24 : Travaux - Arrêt(s) non desservi(s),2026-12-04 22:45,2026-12-19 07:00
+2026-12-18 16:55:19,2a96f25c-068c-4eed-8b43-6b40a63030d8,C01275,304,bus,interrompu,PERTURBATION,Bus 304 : Stationnement gênant - Arrêt(s) non desservi(s),2026-12-18 15:03,2027-06-01 03:30
+2026-12-18 16:55:19,2a96f25c-068c-4eed-8b43-6b40a63030d8,C01311,378,bus,interrompu,PERTURBATION,Bus 304 : Stationnement gênant - Arrêt(s) non desservi(s),2026-12-18 15:03,2027-06-01 03:30
+2026-12-18 16:55:19,2b8af6e3-5f67-4a2c-985f-6fe8be924815,C01257,276,bus,interrompu,TRAVAUX,Bus 367 : Travaux - Arrêt(s) non desservi(s),2026-12-14 10:46,2026-12-19 03:30
+2026-12-18 16:55:19,2b8af6e3-5f67-4a2c-985f-6fe8be924815,C01307,367,bus,interrompu,TRAVAUX,Bus 367 : Travaux - Arrêt(s) non desservi(s),2026-12-14 10:46,2026-12-19 03:30
+2026-12-18 16:55:19,2dcfc22c-ee9c-445b-a839-fa1c5d01b211,C01073,21,bus,interrompu,TRAVAUX,Bus 58 : Travaux - Arrêt(s) non desservi(s),2026-12-03 05:55,2026-12-19 04:57
+2026-12-18 16:55:19,2dcfc22c-ee9c-445b-a839-fa1c5d01b211,C01077,27,bus,interrompu,TRAVAUX,Bus 58 : Travaux - Arrêt(s) non desservi(s),2026-12-03 05:55,2026-12-19 04:57
+2026-12-18 16:55:19,2dcfc22c-ee9c-445b-a839-fa1c5d01b211,C01083,38,bus,interrompu,TRAVAUX,Bus 58 : Travaux - Arrêt(s) non desservi(s),2026-12-03 05:55,2026-12-19 04:57
+2026-12-18 16:55:19,2dcfc22c-ee9c-445b-a839-fa1c5d01b211,C01095,58,bus,interrompu,TRAVAUX,Bus 58 : Travaux - Arrêt(s) non desservi(s),2026-12-03 05:55,2026-12-19 04:57
+2026-12-18 16:55:19,2dcfc22c-ee9c-445b-a839-fa1c5d01b211,C01106,70,bus,interrompu,TRAVAUX,Bus 58 : Travaux - Arrêt(s) non desservi(s),2026-12-03 05:55,2026-12-19 04:57
+2026-12-18 16:55:19,2dcfc22c-ee9c-445b-a839-fa1c5d01b211,C01116,84,bus,interrompu,TRAVAUX,Bus 58 : Travaux - Arrêt(s) non desservi(s),2026-12-03 05:55,2026-12-19 04:57
+2026-12-18 16:55:19,2dcfc22c-ee9c-445b-a839-fa1c5d01b211,C01119,87,bus,interrompu,TRAVAUX,Bus 58 : Travaux - Arrêt(s) non desservi(s),2026-12-03 05:55,2026-12-19 04:57
+2026-12-18 16:55:19,2dcfc22c-ee9c-445b-a839-fa1c5d01b211,C01121,89,bus,interrompu,TRAVAUX,Bus 58 : Travaux - Arrêt(s) non desservi(s),2026-12-03 05:55,2026-12-19 04:57
+2026-12-18 16:55:19,2dcfc22c-ee9c-445b-a839-fa1c5d01b211,C01127,96,bus,interrompu,TRAVAUX,Bus 58 : Travaux - Arrêt(s) non desservi(s),2026-12-03 05:55,2026-12-19 04:57
+2026-12-18 16:55:19,2dcfc22c-ee9c-445b-a839-fa1c5d01b211,C01401,N21,bus,interrompu,TRAVAUX,Bus 58 : Travaux - Arrêt(s) non desservi(s),2026-12-03 05:55,2026-12-19 04:57
+2026-12-18 16:55:19,2dcfc22c-ee9c-445b-a839-fa1c5d01b211,C01418,N14,bus,interrompu,TRAVAUX,Bus 58 : Travaux - Arrêt(s) non desservi(s),2026-12-03 05:55,2026-12-19 04:57
+2026-12-18 16:55:19,2dcfc22c-ee9c-445b-a839-fa1c5d01b211,C01419,N13,bus,interrompu,TRAVAUX,Bus 58 : Travaux - Arrêt(s) non desservi(s),2026-12-03 05:55,2026-12-19 04:57
+2026-12-18 16:55:19,2dcfc22c-ee9c-445b-a839-fa1c5d01b211,C01420,N12,bus,interrompu,TRAVAUX,Bus 58 : Travaux - Arrêt(s) non desservi(s),2026-12-03 05:55,2026-12-19 04:57
+2026-12-18 16:55:19,30eaca5b-d66e-460e-92a8-852cf5696497,C01094,57,bus,interrompu,TRAVAUX,Bus 61 : Travaux - Arrêt(s) non desservi(s),2026-12-18 10:45,2026-12-22 03:00
+2026-12-18 16:55:19,30eaca5b-d66e-460e-92a8-852cf5696497,C01097,61,bus,interrompu,TRAVAUX,Bus 61 : Travaux - Arrêt(s) non desservi(s),2026-12-18 10:45,2026-12-22 03:00
+2026-12-18 16:55:19,30eaca5b-d66e-460e-92a8-852cf5696497,C01119,87,bus,interrompu,TRAVAUX,Bus 61 : Travaux - Arrêt(s) non desservi(s),2026-12-18 10:45,2026-12-22 03:00
+2026-12-18 16:55:19,30eaca5b-d66e-460e-92a8-852cf5696497,C01122,91,bus,interrompu,TRAVAUX,Bus 61 : Travaux - Arrêt(s) non desservi(s),2026-12-18 10:45,2026-12-22 03:00
+2026-12-18 16:55:19,30eaca5b-d66e-460e-92a8-852cf5696497,C01400,N31,bus,interrompu,TRAVAUX,Bus 61 : Travaux - Arrêt(s) non desservi(s),2026-12-18 10:45,2026-12-22 03:00
+2026-12-18 16:55:19,30eaca5b-d66e-460e-92a8-852cf5696497,C01413,N01,bus,interrompu,TRAVAUX,Bus 61 : Travaux - Arrêt(s) non desservi(s),2026-12-18 10:45,2026-12-22 03:00
+2026-12-18 16:55:19,3374ccdb-0aef-4f94-adee-6338a1af5b02,C01167,141,bus,interrompu,TRAVAUX,Bus 263 : Travaux - Arrêt(s) non desservi(s),2026-12-07 16:41,2026-12-19 04:00
+2026-12-18 16:55:19,3374ccdb-0aef-4f94-adee-6338a1af5b02,C02314,263,bus,interrompu,TRAVAUX,Bus 263 : Travaux - Arrêt(s) non desservi(s),2026-12-07 16:41,2026-12-19 04:00
+2026-12-18 16:55:19,34c04958-1fee-483d-89c1-a865e8c90852,C01184,162,bus,interrompu,TRAVAUX,Bus 162 : Travaux - Arrêt(s) non desservi(s),2026-12-11 00:00,2026-12-19 00:00
+2026-12-18 16:55:19,34d58e2e-e102-11ef-b937-0a58a9feac02,C01416,N16,bus,interrompu,TRAVAUX,Bus N16 : Travaux - Arrêt(s) non desservi(s),2025-01-04 03:16,2027-12-31 03:16
+2026-12-18 16:55:19,36f56476-fcd8-4927-bebd-eeafe08e8bdf,C01168,143,bus,interrompu,PERTURBATION,Bus 143 : Incident sur la voie publique - Arrêt(s) non desservi(s),2026-12-18 16:41,2026-12-18 19:00
+2026-12-18 16:55:19,36f56476-fcd8-4927-bebd-eeafe08e8bdf,C01245,253,bus,interrompu,PERTURBATION,Bus 143 : Incident sur la voie publique - Arrêt(s) non desservi(s),2026-12-18 16:41,2026-12-18 19:00
+2026-12-18 16:55:19,385bc7a8-1f77-47e8-bf52-3e093e791ad6,C01150,121,bus,interrompu,TRAVAUX,Bus 121 : Travaux - Arrêt(s) non desservi(s),2026-10-14 04:30,2027-01-01 03:30
+2026-12-18 16:55:19,39d97275-7c91-4d7e-aa29-9627e45fa028,C00731,5409,bus,interrompu,TRAVAUX,Territoire Mantois - Travaux rue de Paris Limay,2026-12-18 08:00,2026-12-18 17:00
+2026-12-18 16:55:19,39d97275-7c91-4d7e-aa29-9627e45fa028,C01605,5406,bus,interrompu,TRAVAUX,Territoire Mantois - Travaux rue de Paris Limay,2026-12-18 08:00,2026-12-18 17:00
+2026-12-18 16:55:19,3c759ddb-d5df-479a-a397-905d71e17d23,C01236,237,bus,interrompu,TRAVAUX,Bus 237 : Travaux - Arrêt(s) non desservi(s),2026-12-17 14:00,2027-01-09 04:30
+2026-12-18 16:55:19,3cd11bad-638f-4db4-94ae-0365e0d0c901,C01111,76,bus,interrompu,TRAVAUX,Bus 76 : Travaux - Arrêt(s) non desservi(s),2026-10-18 14:49,2027-01-01 15:49
+2026-12-18 16:55:19,3e3e29ad-b4d0-4abb-a533-0e2d75f5bdd2,C01234,234,bus,interrompu,TRAVAUX,Bus 248 : Travaux - Arrêt(s) non desservi(s),2026-10-19 04:00,2026-12-19 03:00
+2026-12-18 16:55:19,3e3e29ad-b4d0-4abb-a533-0e2d75f5bdd2,C01696,248,bus,interrompu,TRAVAUX,Bus 248 : Travaux - Arrêt(s) non desservi(s),2026-10-19 04:00,2026-12-19 03:00
+2026-12-18 16:55:19,40b6a149-6273-4666-abdd-3aaadf774170,C01729,E,rer,interrompu,PERTURBATION,RER E : Emerainville en direction de Tournan non desservie.,2026-12-18 16:42,2026-12-18 18:30
+2026-12-18 16:55:19,419b706a-cc32-48b6-80f8-43d9d8001910,C01184,162,bus,interrompu,TRAVAUX,Bus 162 : Travaux - Arrêt(s) non desservi(s),2026-12-11 00:00,2026-12-19 00:00
+2026-12-18 16:55:19,41be06b2-8690-49f1-9f0c-00a8dde4df84,C02713,245,bus,interrompu,TRAVAUX,Bus 245 : Travaux - Arrêt(s) non desservi(s),2026-09-02 05:27,2026-12-31 05:27
+2026-12-18 16:55:19,42b09439-c81b-4376-8542-e9be5c45e1a0,C00292,6411,bus,interrompu,TRAVAUX,Bus 272 : Travaux - Arrêt(s) non desservi(s),2026-12-02 03:00,2026-12-19 03:00
+2026-12-18 16:55:19,42b09439-c81b-4376-8542-e9be5c45e1a0,C00298,6401,bus,interrompu,TRAVAUX,Bus 272 : Travaux - Arrêt(s) non desservi(s),2026-12-02 03:00,2026-12-19 03:00
+2026-12-18 16:55:19,42b09439-c81b-4376-8542-e9be5c45e1a0,C00309,6464,bus,interrompu,TRAVAUX,Bus 272 : Travaux - Arrêt(s) non desservi(s),2026-12-02 03:00,2026-12-19 03:00
+2026-12-18 16:55:19,42b09439-c81b-4376-8542-e9be5c45e1a0,C00311,6466,bus,interrompu,TRAVAUX,Bus 272 : Travaux - Arrêt(s) non desservi(s),2026-12-02 03:00,2026-12-19 03:00
+2026-12-18 16:55:19,42b09439-c81b-4376-8542-e9be5c45e1a0,C01254,272,bus,interrompu,TRAVAUX,Bus 272 : Travaux - Arrêt(s) non desservi(s),2026-12-02 03:00,2026-12-19 03:00
+2026-12-18 16:55:19,42b09439-c81b-4376-8542-e9be5c45e1a0,C01392,N24,bus,interrompu,TRAVAUX,Bus 272 : Travaux - Arrêt(s) non desservi(s),2026-12-02 03:00,2026-12-19 03:00
+2026-12-18 16:55:19,437b08e7-7e63-473a-8eda-dd72697ef216,C01144,115,bus,interrompu,TRAVAUX,Bus 124 : Travaux - Arrêt(s) non desservi(s),2026-12-18 05:00,2026-12-19 04:30
+2026-12-18 16:55:19,437b08e7-7e63-473a-8eda-dd72697ef216,C01147,118,bus,interrompu,TRAVAUX,Bus 124 : Travaux - Arrêt(s) non desservi(s),2026-12-18 05:00,2026-12-19 04:30
+2026-12-18 16:55:19,437b08e7-7e63-473a-8eda-dd72697ef216,C01153,124,bus,interrompu,TRAVAUX,Bus 124 : Travaux - Arrêt(s) non desservi(s),2026-12-18 05:00,2026-12-19 04:30
+2026-12-18 16:55:19,456d186d-273d-407d-809c-dfecf4a1bbe2,C00346,409,bus,interrompu,TRAVAUX,Bus 119 : Travaux - Arrêt(s) non desservi(s),2026-11-08 21:30,2026-12-19 04:30
+2026-12-18 16:55:19,456d186d-273d-407d-809c-dfecf4a1bbe2,C01148,119,bus,interrompu,TRAVAUX,Bus 119 : Travaux - Arrêt(s) non desservi(s),2026-11-08 21:30,2026-12-19 04:30
+2026-12-18 16:55:19,456d186d-273d-407d-809c-dfecf4a1bbe2,C01217,197,bus,interrompu,TRAVAUX,Bus 119 : Travaux - Arrêt(s) non desservi(s),2026-11-08 21:30,2026-12-19 04:30
+2026-12-18 16:55:19,456d186d-273d-407d-809c-dfecf4a1bbe2,C01282,319,bus,interrompu,TRAVAUX,Bus 119 : Travaux - Arrêt(s) non desservi(s),2026-11-08 21:30,2026-12-19 04:30
+2026-12-18 16:55:19,456d186d-273d-407d-809c-dfecf4a1bbe2,C01401,N21,bus,interrompu,TRAVAUX,Bus 119 : Travaux - Arrêt(s) non desservi(s),2026-11-08 21:30,2026-12-19 04:30
+2026-12-18 16:55:19,456d186d-273d-407d-809c-dfecf4a1bbe2,C02502,V,bus,interrompu,TRAVAUX,Bus 119 : Travaux - Arrêt(s) non desservi(s),2026-11-08 21:30,2026-12-19 04:30
+2026-12-18 16:55:19,46773737-7231-4c4d-a222-fa705fdea39a,C00557,436,bus,interrompu,PERTURBATION,Bus 106 : Accident sur la voie publique - Arrêt(s) non desservi(s),2026-12-18 15:52,2026-12-18 16:57
+2026-12-18 16:55:19,46773737-7231-4c4d-a222-fa705fdea39a,C01135,106,bus,interrompu,PERTURBATION,Bus 106 : Accident sur la voie publique - Arrêt(s) non desservi(s),2026-12-18 15:52,2026-12-18 16:57
+2026-12-18 16:55:19,46773737-7231-4c4d-a222-fa705fdea39a,C01139,110,bus,interrompu,PERTURBATION,Bus 106 : Accident sur la voie publique - Arrêt(s) non desservi(s),2026-12-18 15:52,2026-12-18 16:57
+2026-12-18 16:55:19,46773737-7231-4c4d-a222-fa705fdea39a,C01634,N130,bus,interrompu,PERTURBATION,Bus 106 : Accident sur la voie publique - Arrêt(s) non desservi(s),2026-12-18 15:52,2026-12-18 16:57
+2026-12-18 16:55:19,46773737-7231-4c4d-a222-fa705fdea39a,C01853,E,bus,interrompu,PERTURBATION,Bus 106 : Accident sur la voie publique - Arrêt(s) non desservi(s),2026-12-18 15:52,2026-12-18 16:57
+2026-12-18 16:55:19,46d36613-d09d-4129-8424-57702eb8efd6,C01225,211,bus,interrompu,TRAVAUX,Bus 211 : Travaux - Arrêt(s) non desservi(s),2026-11-16 06:45,2027-07-17 01:30
+2026-12-18 16:55:19,47290a3c-1341-4128-96ca-9b23dad6c843,C01161,133,bus,interrompu,TRAVAUX,Bus N43 : Travaux - Arrêt(s) non desservi(s),2026-11-02 23:22,2027-01-01 07:00
+2026-12-18 16:55:19,47290a3c-1341-4128-96ca-9b23dad6c843,C01251,268,bus,interrompu,TRAVAUX,Bus N43 : Travaux - Arrêt(s) non desservi(s),2026-11-02 23:22,2027-01-01 07:00
+2026-12-18 16:55:19,47290a3c-1341-4128-96ca-9b23dad6c843,C01308,368,bus,interrompu,TRAVAUX,Bus N43 : Travaux - Arrêt(s) non desservi(s),2026-11-02 23:22,2027-01-01 07:00
+2026-12-18 16:55:19,47290a3c-1341-4128-96ca-9b23dad6c843,C01309,370,bus,interrompu,TRAVAUX,Bus N43 : Travaux - Arrêt(s) non desservi(s),2026-11-02 23:22,2027-01-01 07:00
+2026-12-18 16:55:19,47290a3c-1341-4128-96ca-9b23dad6c843,C01406,N43,bus,interrompu,TRAVAUX,Bus N43 : Travaux - Arrêt(s) non desservi(s),2026-11-02 23:22,2027-01-01 07:00
+2026-12-18 16:55:19,47f034e0-01bb-418a-9f78-446ae237bd82,C01161,133,bus,interrompu,TRAVAUX,Bus 133 : Travaux - Arrêt(s) non desservi(s),2026-10-31 04:00,2027-02-27 03:00
+2026-12-18 16:55:19,485ec7da-d146-4f8b-8ee5-532dc5d75e68,C01167,141,bus,interrompu,TRAVAUX,Bus 263 : Travaux - Arrêt(s) non desservi(s),2026-12-07 16:42,2026-12-19 04:00
+2026-12-18 16:55:19,485ec7da-d146-4f8b-8ee5-532dc5d75e68,C02314,263,bus,interrompu,TRAVAUX,Bus 263 : Travaux - Arrêt(s) non desservi(s),2026-12-07 16:42,2026-12-19 04:00
+2026-12-18 16:55:19,4a734ac8-b07d-4bc0-8e1d-d0f1b82ed69a,C01111,76,bus,interrompu,TRAVAUX,Bus 76 : Travaux - Arrêt(s) non desservi(s),2026-10-12 21:51,2027-01-02 04:00
+2026-12-18 16:55:19,4b9c3e0f-15e6-4fbf-bcf2-703bdac68376,C01099,63,bus,interrompu,TRAVAUX,Bus 63 : Travaux - Arrêt(s) non desservi(s),2026-12-17 11:56,2026-12-19 04:59
+2026-12-18 16:55:19,4b9c3e0f-15e6-4fbf-bcf2-703bdac68376,C01115,83,bus,interrompu,TRAVAUX,Bus 63 : Travaux - Arrêt(s) non desservi(s),2026-12-17 11:56,2026-12-19 04:59
+2026-12-18 16:55:19,4b9c3e0f-15e6-4fbf-bcf2-703bdac68376,C01116,84,bus,interrompu,TRAVAUX,Bus 63 : Travaux - Arrêt(s) non desservi(s),2026-12-17 11:56,2026-12-19 04:59
+2026-12-18 16:55:19,4b9c3e0f-15e6-4fbf-bcf2-703bdac68376,C01125,94,bus,interrompu,TRAVAUX,Bus 63 : Travaux - Arrêt(s) non desservi(s),2026-12-17 11:56,2026-12-19 04:59
+2026-12-18 16:55:19,4bfe9f57-5b49-48f8-9a97-7d387b41c767,C00731,5409,bus,interrompu,PERTURBATION,Territoire Mantois - Festivités Limay,2026-12-18 08:30,2026-12-21 16:00
+2026-12-18 16:55:19,4e0dd61a-45ca-4467-b163-86b677ee8f5a,C01407,N22,bus,interrompu,TRAVAUX,Bus N22 : Travaux - Arrêt(s) non desservi(s),2026-12-04 22:45,2026-12-19 07:00
+2026-12-18 16:55:19,4fd7fa04-e503-4436-bc04-b7c218475c1f,C01203,182,bus,interrompu,TRAVAUX,Bus 182 : Travaux - Arrêt(s) non desservi(s),2026-12-10 09:45,2028-01-03 03:00
+2026-12-18 16:55:19,4ff3f815-236c-4d7d-93f4-963349fa593d,C01093,56,bus,interrompu,TRAVAUX,Bus 318 : Travaux - Arrêt(s) non desservi(s),2026-12-16 06:42,2027-02-03 04:30
+2026-12-18 16:55:19,4ff3f815-236c-4d7d-93f4-963349fa593d,C01281,318,bus,interrompu,TRAVAUX,Bus 318 : Travaux - Arrêt(s) non desservi(s),2026-12-16 06:42,2027-02-03 04:30
+2026-12-18 16:55:19,4ff3f815-236c-4d7d-93f4-963349fa593d,C01288,325,bus,interrompu,TRAVAUX,Bus 318 : Travaux - Arrêt(s) non desservi(s),2026-12-16 06:42,2027-02-03 04:30
+2026-12-18 16:55:19,4ff3f815-236c-4d7d-93f4-963349fa593d,C01399,N33,bus,interrompu,TRAVAUX,Bus 318 : Travaux - Arrêt(s) non desservi(s),2026-12-16 06:42,2027-02-03 04:30
+2026-12-18 16:55:19,4ff3f815-236c-4d7d-93f4-963349fa593d,C01415,N11,bus,interrompu,TRAVAUX,Bus 318 : Travaux - Arrêt(s) non desservi(s),2026-12-16 06:42,2027-02-03 04:30
+2026-12-18 16:55:19,53234320-6b80-41b4-9391-9b2b7598cf54,C01144,115,bus,interrompu,TRAVAUX,Bus 115 : Travaux - Arrêt(s) non desservi(s),2026-12-18 04:00,2026-12-19 03:30
+2026-12-18 16:55:19,53234320-6b80-41b4-9391-9b2b7598cf54,C01147,118,bus,interrompu,TRAVAUX,Bus 115 : Travaux - Arrêt(s) non desservi(s),2026-12-18 04:00,2026-12-19 03:30
+2026-12-18 16:55:19,53234320-6b80-41b4-9391-9b2b7598cf54,C01153,124,bus,interrompu,TRAVAUX,Bus 115 : Travaux - Arrêt(s) non desservi(s),2026-12-18 04:00,2026-12-19 03:30
+2026-12-18 16:55:19,532cfcf6-c729-40f5-b4be-7bff00d421dd,C01110,75,bus,interrompu,TRAVAUX,Bus 75 : Travaux - Arrêt(s) non desservi(s),2026-04-25 07:35,2027-01-01 03:30
+2026-12-18 16:55:19,54b1a9e0-2a51-4b49-9f2b-6b7701242aba,C01095,58,bus,interrompu,TRAVAUX,Bus 58 : Travaux - Arrêt(s) non desservi(s),2026-10-23 10:03,2026-12-22 03:30
+2026-12-18 16:55:19,55b8dea4-5c02-4bab-a38d-8a5a2fa6c542,C01170,145,bus,interrompu,TRAVAUX,Bus 318 : Travaux - Arrêt(s) non desservi(s),2026-12-07 06:00,2027-02-27 04:30
+2026-12-18 16:55:19,55b8dea4-5c02-4bab-a38d-8a5a2fa6c542,C01281,318,bus,interrompu,TRAVAUX,Bus 318 : Travaux - Arrêt(s) non desservi(s),2026-12-07 06:00,2027-02-27 04:30
+2026-12-18 16:55:19,55b8dea4-5c02-4bab-a38d-8a5a2fa6c542,C02713,245,bus,interrompu,TRAVAUX,Bus 318 : Travaux - Arrêt(s) non desservi(s),2026-12-07 06:00,2027-02-27 04:30
+2026-12-18 16:55:19,57dba7bf-9900-46e9-99dd-db3e7e15a1e2,C01083,38,bus,interrompu,PERTURBATION,Bus 38 : Incident sur la voie publique - Arrêt(s) non desservi(s),2026-10-27 13:30,2027-01-01 03:30
+2026-12-18 16:55:19,59929e0d-cf3f-4c13-9496-e03980c512c3,C01119,87,bus,interrompu,TRAVAUX,Bus 87 : Travaux - Arrêt(s) non desservi(s),2026-12-18 08:19,2026-12-18 18:00
+2026-12-18 16:55:19,59929e0d-cf3f-4c13-9496-e03980c512c3,C01122,91,bus,interrompu,TRAVAUX,Bus 87 : Travaux - Arrêt(s) non desservi(s),2026-12-18 08:19,2026-12-18 18:00
+2026-12-18 16:55:19,5bb819ab-6f9a-419b-999e-d0a2ed719d29,C01071,TVM,bus,interrompu,TRAVAUX,Bus N62 : Travaux - Arrêt(s) non desservi(s),2026-07-19 01:49,2027-01-01 12:58
+2026-12-18 16:55:19,5bb819ab-6f9a-419b-999e-d0a2ed719d29,C01403,N62,bus,interrompu,TRAVAUX,Bus N62 : Travaux - Arrêt(s) non desservi(s),2026-07-19 01:49,2027-01-01 12:58
+2026-12-18 16:55:19,5c753be1-c359-4fc6-932e-3eb6e55b0eef,C01231,217,bus,interrompu,TRAVAUX,Bus 217 : Travaux - Arrêt(s) non desservi(s),2026-12-03 14:20,2027-02-28 20:00
+2026-12-18 16:55:19,5f2efdb5-981e-4389-a665-713c7db31604,C01111,76,bus,interrompu,TRAVAUX,Bus 76 : Travaux - Arrêt(s) non desservi(s),2026-11-04 18:00,2027-06-01 03:30
+2026-12-18 16:55:19,610d882b-11ce-439a-9db6-88362947d76b,C00346,409,bus,interrompu,TRAVAUX,Bus 119 : Travaux - Arrêt(s) non desservi(s),2026-11-08 21:30,2026-12-19 02:00
+2026-12-18 16:55:19,610d882b-11ce-439a-9db6-88362947d76b,C01148,119,bus,interrompu,TRAVAUX,Bus 119 : Travaux - Arrêt(s) non desservi(s),2026-11-08 21:30,2026-12-19 02:00
+2026-12-18 16:55:19,610d882b-11ce-439a-9db6-88362947d76b,C01282,319,bus,interrompu,TRAVAUX,Bus 119 : Travaux - Arrêt(s) non desservi(s),2026-11-08 21:30,2026-12-19 02:00
+2026-12-18 16:55:19,610d882b-11ce-439a-9db6-88362947d76b,C01837,J,bus,interrompu,TRAVAUX,Bus 119 : Travaux - Arrêt(s) non desservi(s),2026-11-08 21:30,2026-12-19 02:00
+2026-12-18 16:55:19,610d882b-11ce-439a-9db6-88362947d76b,C02502,V,bus,interrompu,TRAVAUX,Bus 119 : Travaux - Arrêt(s) non desservi(s),2026-11-08 21:30,2026-12-19 02:00
+2026-12-18 16:55:19,613cc0a8-682a-4cc6-aaea-46b3096f1a42,C01369,595,bus,interrompu,TRAVAUX,Bus 595 : Travaux - Arrêt(s) non desservi(s),2026-08-20 06:00,2026-12-31 23:59
+2026-12-18 16:55:19,61bff927-3490-40bb-b184-443f2a4abda2,C01613,5427,bus,interrompu,TRAVAUX,Territoire Mantois - Travaux Mantes-la-Jolie,2026-08-31 05:15,2027-10-31 23:59
+2026-12-18 16:55:19,6418a70b-a7bb-43f1-81dd-833d10b3ae9e,C01167,141,bus,interrompu,TRAVAUX,Bus 141 : Travaux - Arrêt(s) non desservi(s),2026-12-07 15:51,2026-12-19 03:00
+2026-12-18 16:55:19,6418a70b-a7bb-43f1-81dd-833d10b3ae9e,C02314,263,bus,interrompu,TRAVAUX,Bus 141 : Travaux - Arrêt(s) non desservi(s),2026-12-07 15:51,2026-12-19 03:00
+2026-12-18 16:55:19,65e80eea-8beb-421a-948d-27bca3d5ee32,C01116,84,bus,interrompu,TRAVAUX,Bus 84 : Travaux - Arrêt(s) non desservi(s),2026-12-02 20:00,2027-02-22 06:40
+2026-12-18 16:55:19,66539cba-f490-4cce-afc8-a7591012594d,C00740,5422,bus,interrompu,TRAVAUX,Territoire Mantois - Travaux Boulevard Calmette et Carnot Mantes-la-Jolie,2026-10-05 03:01,2026-12-20 23:59
+2026-12-18 16:55:19,66539cba-f490-4cce-afc8-a7591012594d,C00755,5438,bus,interrompu,TRAVAUX,Territoire Mantois - Travaux Boulevard Calmette et Carnot Mantes-la-Jolie,2026-10-05 03:01,2026-12-20 23:59
+2026-12-18 16:55:19,66539cba-f490-4cce-afc8-a7591012594d,C00761,5458,bus,interrompu,TRAVAUX,Territoire Mantois - Travaux Boulevard Calmette et Carnot Mantes-la-Jolie,2026-10-05 03:01,2026-12-20 23:59
+2026-12-18 16:55:19,66539cba-f490-4cce-afc8-a7591012594d,C01607,5425,bus,interrompu,TRAVAUX,Territoire Mantois - Travaux Boulevard Calmette et Carnot Mantes-la-Jolie,2026-10-05 03:01,2026-12-20 23:59
+2026-12-18 16:55:19,66539cba-f490-4cce-afc8-a7591012594d,C02249,7820,bus,interrompu,TRAVAUX,Territoire Mantois - Travaux Boulevard Calmette et Carnot Mantes-la-Jolie,2026-10-05 03:01,2026-12-20 23:59
+2026-12-18 16:55:19,67c1bdb5-350b-4a51-991a-702c2fe11ec8,C01163,137,bus,interrompu,TRAVAUX,Bus N51 : Travaux - Arrêt(s) non desservi(s),2026-11-02 03:27,2027-01-01 07:00
+2026-12-18 16:55:19,67c1bdb5-350b-4a51-991a-702c2fe11ec8,C01394,N51,bus,interrompu,TRAVAUX,Bus N51 : Travaux - Arrêt(s) non desservi(s),2026-11-02 03:27,2027-01-01 07:00
+2026-12-18 16:55:19,67fb477e-1a3e-4986-88de-28eba64e4b0e,C01211,190,bus,interrompu,PERTURBATION,Bus 191 : Manifestation - Arrêt(s) non desservi(s),2026-12-18 04:00,2026-12-21 03:00
+2026-12-18 16:55:19,67fb477e-1a3e-4986-88de-28eba64e4b0e,C01212,191,bus,interrompu,PERTURBATION,Bus 191 : Manifestation - Arrêt(s) non desservi(s),2026-12-18 04:00,2026-12-21 03:00
+2026-12-18 16:55:19,67fb477e-1a3e-4986-88de-28eba64e4b0e,C01357,CLAM,bus,interrompu,PERTURBATION,Bus 191 : Manifestation - Arrêt(s) non desservi(s),2026-12-18 04:00,2026-12-21 03:00
+2026-12-18 16:55:19,67fb477e-1a3e-4986-88de-28eba64e4b0e,C01403,N62,bus,interrompu,PERTURBATION,Bus 191 : Manifestation - Arrêt(s) non desservi(s),2026-12-18 04:00,2026-12-21 03:00
+2026-12-18 16:55:19,6a6258de-4e9a-42b7-a9ec-f8934a1b3b18,C01183,160,bus,interrompu,TRAVAUX,Bus 304 : Travaux - Arrêt(s) non desservi(s),2026-11-24 14:54,2027-05-15 03:30
+2026-12-18 16:55:19,6a6258de-4e9a-42b7-a9ec-f8934a1b3b18,C01185,163,bus,interrompu,TRAVAUX,Bus 304 : Travaux - Arrêt(s) non desservi(s),2026-11-24 14:54,2027-05-15 03:30
+2026-12-18 16:55:19,6a6258de-4e9a-42b7-a9ec-f8934a1b3b18,C01275,304,bus,interrompu,TRAVAUX,Bus 304 : Travaux - Arrêt(s) non desservi(s),2026-11-24 14:54,2027-05-15 03:30
+2026-12-18 16:55:19,6a6258de-4e9a-42b7-a9ec-f8934a1b3b18,C01409,N53,bus,interrompu,TRAVAUX,Bus 304 : Travaux - Arrêt(s) non desservi(s),2026-11-24 14:54,2027-05-15 03:30
+2026-12-18 16:55:19,6a6258de-4e9a-42b7-a9ec-f8934a1b3b18,C02000,259,bus,interrompu,TRAVAUX,Bus 304 : Travaux - Arrêt(s) non desservi(s),2026-11-24 14:54,2027-05-15 03:30
+2026-12-18 16:55:19,6fd8548b-0795-4ba5-8903-1b3c756f98e5,C01165,139,bus,interrompu,TRAVAUX,Bus 173 : Travaux - Arrêt(s) non desservi(s),2026-06-08 20:15,2027-01-01 04:30
+2026-12-18 16:55:19,6fd8548b-0795-4ba5-8903-1b3c756f98e5,C01194,173,bus,interrompu,TRAVAUX,Bus 173 : Travaux - Arrêt(s) non desservi(s),2026-06-08 20:15,2027-01-01 04:30
+2026-12-18 16:55:19,6fd8548b-0795-4ba5-8903-1b3c756f98e5,C01238,239,bus,interrompu,TRAVAUX,Bus 173 : Travaux - Arrêt(s) non desservi(s),2026-06-08 20:15,2027-01-01 04:30
+2026-12-18 16:55:19,7123b3f2-ac7f-4e2f-87a6-b64465c76384,C01134,105,bus,interrompu,TRAVAUX,Bus 105 : Travaux - Arrêt(s) non desservi(s),2026-11-21 12:07,2028-04-21 03:07
+2026-12-18 16:55:19,71da75c6-031e-4c9f-aed4-341f38c5d0ba,C01475,1205,bus,interrompu,TRAVAUX,Réseau Cergy Pontoise Confluence : Déviation ligne 1205 vers gare de Poissy jusqu'à nouvel ordre en raison des difficultés de circulation Bd Robespierre à Poissy,2026-12-18 16:00,2026-12-18 19:30
+2026-12-18 16:55:19,7749dcdc-de84-4bc5-8c08-fbda5d4d3762,C01224,210,bus,interrompu,TRAVAUX,Bus 210 : Travaux - Arrêt(s) non desservi(s),2026-12-14 04:00,2026-12-19 18:00
+2026-12-18 16:55:19,7b79eed8-96a5-4d50-b677-492c022405a8,C01193,172,bus,interrompu,TRAVAUX,Bus 184 : Travaux - Arrêt(s) non desservi(s),2026-12-01 04:00,2026-12-21 03:30
+2026-12-18 16:55:19,7b79eed8-96a5-4d50-b677-492c022405a8,C01205,184,bus,interrompu,TRAVAUX,Bus 184 : Travaux - Arrêt(s) non desservi(s),2026-12-01 04:00,2026-12-21 03:30
+2026-12-18 16:55:19,7b79eed8-96a5-4d50-b677-492c022405a8,C01213,192,bus,interrompu,TRAVAUX,Bus 184 : Travaux - Arrêt(s) non desservi(s),2026-12-01 04:00,2026-12-21 03:30
+2026-12-18 16:55:19,7b79eed8-96a5-4d50-b677-492c022405a8,C01401,N21,bus,interrompu,TRAVAUX,Bus 184 : Travaux - Arrêt(s) non desservi(s),2026-12-01 04:00,2026-12-21 03:30
+2026-12-18 16:55:19,7baf432c-8087-451b-a2b2-465dadd0f5dd,C00265,1602,bus,interrompu,TRAVAUX,Bus 368 : Travaux - Arrêt(s) non desservi(s),2026-12-06 03:00,2027-02-23 03:30
+2026-12-18 16:55:19,7baf432c-8087-451b-a2b2-465dadd0f5dd,C01253,270,bus,interrompu,TRAVAUX,Bus 368 : Travaux - Arrêt(s) non desservi(s),2026-12-06 03:00,2027-02-23 03:30
+2026-12-18 16:55:19,7baf432c-8087-451b-a2b2-465dadd0f5dd,C01308,368,bus,interrompu,TRAVAUX,Bus 368 : Travaux - Arrêt(s) non desservi(s),2026-12-06 03:00,2027-02-23 03:30
+2026-12-18 16:55:19,7baf432c-8087-451b-a2b2-465dadd0f5dd,C01431,TàD,bus,interrompu,TRAVAUX,Bus 368 : Travaux - Arrêt(s) non desservi(s),2026-12-06 03:00,2027-02-23 03:30
+2026-12-18 16:55:19,7bdd4355-ffec-490c-8472-98e97e98ad99,C01144,115,bus,interrompu,TRAVAUX,Bus 118 : Travaux - Arrêt(s) non desservi(s),2026-12-18 05:00,2026-12-19 04:30
+2026-12-18 16:55:19,7bdd4355-ffec-490c-8472-98e97e98ad99,C01147,118,bus,interrompu,TRAVAUX,Bus 118 : Travaux - Arrêt(s) non desservi(s),2026-12-18 05:00,2026-12-19 04:30
+2026-12-18 16:55:19,7bdd4355-ffec-490c-8472-98e97e98ad99,C01153,124,bus,interrompu,TRAVAUX,Bus 118 : Travaux - Arrêt(s) non desservi(s),2026-12-18 05:00,2026-12-19 04:30
+2026-12-18 16:55:19,7cf85bf2-3b5c-45cb-8a26-cee620c6704f,C01215,195,bus,interrompu,TRAVAUX,Bus 195 : Travaux - Arrêt(s) non desservi(s),2026-10-01 16:50,2027-06-26 04:00
+2026-12-18 16:55:19,7cf85bf2-3b5c-45cb-8a26-cee620c6704f,C01319,394,bus,interrompu,TRAVAUX,Bus 195 : Travaux - Arrêt(s) non desservi(s),2026-10-01 16:50,2027-06-26 04:00
+2026-12-18 16:55:19,7d227dea-23ad-4e6a-9cec-eb98673e4e38,C01286,322,bus,interrompu,TRAVAUX,Bus 322 : Travaux - Arrêt(s) non desservi(s),2026-12-17 03:00,2027-12-06 03:30
+2026-12-18 16:55:19,7fb76169-a182-4e03-b0a1-a40338286af9,C00670,4518,bus,interrompu,TRAVAUX,Bus 285 : Travaux - Arrêt(s) non desservi(s),2026-11-29 19:30,2032-01-01 02:30
+2026-12-18 16:55:19,7fb76169-a182-4e03-b0a1-a40338286af9,C01262,285,bus,interrompu,TRAVAUX,Bus 285 : Travaux - Arrêt(s) non desservi(s),2026-11-29 19:30,2032-01-01 02:30
+2026-12-18 16:55:19,7fb76169-a182-4e03-b0a1-a40338286af9,C01407,N22,bus,interrompu,TRAVAUX,Bus 285 : Travaux - Arrêt(s) non desservi(s),2026-11-29 19:30,2032-01-01 02:30
+2026-12-18 16:55:19,7fb76169-a182-4e03-b0a1-a40338286af9,C01636,N131,bus,interrompu,TRAVAUX,Bus 285 : Travaux - Arrêt(s) non desservi(s),2026-11-29 19:30,2032-01-01 02:30
+2026-12-18 16:55:19,7fb76169-a182-4e03-b0a1-a40338286af9,C01645,N139,bus,interrompu,TRAVAUX,Bus 285 : Travaux - Arrêt(s) non desservi(s),2026-11-29 19:30,2032-01-01 02:30
+2026-12-18 16:55:19,7fb76169-a182-4e03-b0a1-a40338286af9,C01821,486,bus,interrompu,TRAVAUX,Bus 285 : Travaux - Arrêt(s) non desservi(s),2026-11-29 19:30,2032-01-01 02:30
+2026-12-18 16:55:19,7fb76169-a182-4e03-b0a1-a40338286af9,C02725,9112,bus,interrompu,TRAVAUX,Bus 285 : Travaux - Arrêt(s) non desservi(s),2026-11-29 19:30,2032-01-01 02:30
+2026-12-18 16:55:19,7feb3ef6-c178-455d-9993-e19a068f958b,C01403,N62,bus,interrompu,PERTURBATION,Bus N62 : Manifestation - Arrêt(s) non desservi(s),2026-12-18 16:00,2026-12-18 23:59
+2026-12-18 16:55:19,8053319f-9a2c-4aa5-a229-3fafcba0c960,C01190,169,bus,interrompu,TRAVAUX,Bus 169 : Travaux - Arrêt(s) non desservi(s),2026-12-17 07:05,2027-03-31 18:00
+2026-12-18 16:55:19,8053319f-9a2c-4aa5-a229-3fafcba0c960,C01319,394,bus,interrompu,TRAVAUX,Bus 169 : Travaux - Arrêt(s) non desservi(s),2026-12-17 07:05,2027-03-31 18:00
+2026-12-18 16:55:19,817dbad6-2a4c-4f43-b80d-a9fbdc4772d9,C01154,125,bus,interrompu,TRAVAUX,Bus 25 : Travaux - Arrêt(s) non desservi(s),2026-12-02 16:37,2027-02-05 23:59
+2026-12-18 16:55:19,817dbad6-2a4c-4f43-b80d-a9fbdc4772d9,C01201,180,bus,interrompu,TRAVAUX,Bus 25 : Travaux - Arrêt(s) non desservi(s),2026-12-02 16:37,2027-02-05 23:59
+2026-12-18 16:55:19,817dbad6-2a4c-4f43-b80d-a9fbdc4772d9,C02243,25,bus,interrompu,TRAVAUX,Bus 25 : Travaux - Arrêt(s) non desservi(s),2026-12-02 16:37,2027-02-05 23:59
+2026-12-18 16:55:19,82d943bb-9ca2-46cd-81a5-59ff8cc6dcfd,C02437,209,bus,interrompu,TRAVAUX,Bus 209 : Travaux - Arrêt(s) non desservi(s),2026-11-19 07:28,2027-02-19 07:28
+2026-12-18 16:55:19,85dafc0d-f8db-46b6-a6fb-02803587a15b,C02714,202,bus,interrompu,TRAVAUX,Bus 202 : Travaux - Arrêt(s) non desservi(s),2026-10-14 04:30,2027-01-01 03:30
+2026-12-18 16:55:19,87a55ff3-ee97-4557-9e35-12737231f443,C01184,162,bus,interrompu,TRAVAUX,Bus 187 : Travaux - Arrêt(s) non desservi(s),2026-12-07 03:30,2026-12-18 19:00
+2026-12-18 16:55:19,87a55ff3-ee97-4557-9e35-12737231f443,C01205,184,bus,interrompu,TRAVAUX,Bus 187 : Travaux - Arrêt(s) non desservi(s),2026-12-07 03:30,2026-12-18 19:00
+2026-12-18 16:55:19,87a55ff3-ee97-4557-9e35-12737231f443,C01208,187,bus,interrompu,TRAVAUX,Bus 187 : Travaux - Arrêt(s) non desservi(s),2026-12-07 03:30,2026-12-18 19:00
+2026-12-18 16:55:19,87a55ff3-ee97-4557-9e35-12737231f443,C01359,V3,bus,interrompu,TRAVAUX,Bus 187 : Travaux - Arrêt(s) non desservi(s),2026-12-07 03:30,2026-12-18 19:00
+2026-12-18 16:55:19,87a55ff3-ee97-4557-9e35-12737231f443,C01401,N21,bus,interrompu,TRAVAUX,Bus 187 : Travaux - Arrêt(s) non desservi(s),2026-12-07 03:30,2026-12-18 19:00
+2026-12-18 16:55:19,87a55ff3-ee97-4557-9e35-12737231f443,C02288,193,bus,interrompu,TRAVAUX,Bus 187 : Travaux - Arrêt(s) non desservi(s),2026-12-07 03:30,2026-12-18 19:00
+2026-12-18 16:55:19,87b5b9b9-73d2-4a16-9453-34e0cac48002,C01094,57,bus,interrompu,TRAVAUX,Bus 57 : Travaux - Arrêt(s) non desservi(s),2026-12-13 12:16,2027-02-01 03:21
+2026-12-18 16:55:19,889265d6-08f1-405a-a894-2faac8ff6597,C01217,197,bus,interrompu,PERTURBATION,Bus 391 : Incident sur la voie publique - Arrêt(s) non desservi(s),2026-12-08 15:09,2027-01-01 03:00
+2026-12-18 16:55:19,889265d6-08f1-405a-a894-2faac8ff6597,C01317,391,bus,interrompu,PERTURBATION,Bus 391 : Incident sur la voie publique - Arrêt(s) non desservi(s),2026-12-08 15:09,2027-01-01 03:00
+2026-12-18 16:55:19,889265d6-08f1-405a-a894-2faac8ff6597,C01418,N14,bus,interrompu,PERTURBATION,Bus 391 : Incident sur la voie publique - Arrêt(s) non desservi(s),2026-12-08 15:09,2027-01-01 03:00
+2026-12-18 16:55:19,889265d6-08f1-405a-a894-2faac8ff6597,C02659,N123,bus,interrompu,PERTURBATION,Bus 391 : Incident sur la voie publique - Arrêt(s) non desservi(s),2026-12-08 15:09,2027-01-01 03:00
+2026-12-18 16:55:19,8b3176e8-1b99-11f1-a4ee-0a58a9feac02,C00773,1237,bus,interrompu,TRAVAUX,Réseau Cergy Pontoise Confluence : Perturbation et modification d'itinéraire ligne 1237 jusqu'à nouvel ordre à compter du 9 mars 2026 en raison de l'effondrement d'un mur à Vauréal.,2026-03-09 05:01,2027-09-01 23:00
+2026-12-18 16:55:19,8b4afb19-69a1-4b52-98b7-6f4147287957,C01378,8,metro,interrompu,TRAVAUX,Métro 8 : Travaux de rénovation - Arrêt non desservi,2026-12-07 17:47,2027-04-23 04:30
+2026-12-18 16:55:19,8c49c0e3-9a2e-440f-90d0-614e53df61f9,C01211,190,bus,interrompu,PERTURBATION,Bus 191 : Manifestation - Arrêt(s) non desservi(s),2026-12-18 04:00,2026-12-21 03:00
+2026-12-18 16:55:19,8c49c0e3-9a2e-440f-90d0-614e53df61f9,C01212,191,bus,interrompu,PERTURBATION,Bus 191 : Manifestation - Arrêt(s) non desservi(s),2026-12-18 04:00,2026-12-21 03:00
+2026-12-18 16:55:19,8c49c0e3-9a2e-440f-90d0-614e53df61f9,C01357,CLAM,bus,interrompu,PERTURBATION,Bus 191 : Manifestation - Arrêt(s) non desservi(s),2026-12-18 04:00,2026-12-21 03:00
+2026-12-18 16:55:19,8c49c0e3-9a2e-440f-90d0-614e53df61f9,C01403,N62,bus,interrompu,PERTURBATION,Bus 191 : Manifestation - Arrêt(s) non desservi(s),2026-12-18 04:00,2026-12-21 03:00
+2026-12-18 16:55:19,8cf45dd4-228d-4e66-a897-f7fcc7a4dcee,C01099,63,bus,interrompu,TRAVAUX,Bus 84 : Travaux - Arrêt(s) non desservi(s),2026-12-14 04:09,2026-12-19 04:09
+2026-12-18 16:55:19,8cf45dd4-228d-4e66-a897-f7fcc7a4dcee,C01115,83,bus,interrompu,TRAVAUX,Bus 84 : Travaux - Arrêt(s) non desservi(s),2026-12-14 04:09,2026-12-19 04:09
+2026-12-18 16:55:19,8cf45dd4-228d-4e66-a897-f7fcc7a4dcee,C01116,84,bus,interrompu,TRAVAUX,Bus 84 : Travaux - Arrêt(s) non desservi(s),2026-12-14 04:09,2026-12-19 04:09
+2026-12-18 16:55:19,8cf45dd4-228d-4e66-a897-f7fcc7a4dcee,C01125,94,bus,interrompu,TRAVAUX,Bus 84 : Travaux - Arrêt(s) non desservi(s),2026-12-14 04:09,2026-12-19 04:09
+2026-12-18 16:55:19,909d6afd-305a-44b3-982d-8fa42bf7682b,C01193,172,bus,interrompu,PERTURBATION,Bus 172 : Accident sur la voie publique - Arrêt(s) non desservi(s),2026-12-18 11:28,2026-12-18 19:00
+2026-12-18 16:55:19,909d6afd-305a-44b3-982d-8fa42bf7682b,C01205,184,bus,interrompu,PERTURBATION,Bus 172 : Accident sur la voie publique - Arrêt(s) non desservi(s),2026-12-18 11:28,2026-12-18 19:00
+2026-12-18 16:55:19,909d6afd-305a-44b3-982d-8fa42bf7682b,C01213,192,bus,interrompu,PERTURBATION,Bus 172 : Accident sur la voie publique - Arrêt(s) non desservi(s),2026-12-18 11:28,2026-12-18 19:00
+2026-12-18 16:55:19,909d6afd-305a-44b3-982d-8fa42bf7682b,C01401,N21,bus,interrompu,PERTURBATION,Bus 172 : Accident sur la voie publique - Arrêt(s) non desservi(s),2026-12-18 11:28,2026-12-18 19:00
+2026-12-18 16:55:19,90e4c6ce-6931-4f27-b7ed-dc06c09d84fe,C01281,318,bus,interrompu,TRAVAUX,Bus 318 : Travaux - Arrêt(s) non desservi(s),2026-11-09 04:50,2027-02-27 02:16
+2026-12-18 16:55:19,969e0a46-d357-4b2a-8703-479d6a30a2bb,C01275,304,bus,interrompu,TRAVAUX,Bus 378 : Travaux - Arrêt(s) non desservi(s),2026-12-18 15:03,2027-06-01 04:30
+2026-12-18 16:55:19,969e0a46-d357-4b2a-8703-479d6a30a2bb,C01311,378,bus,interrompu,TRAVAUX,Bus 378 : Travaux - Arrêt(s) non desservi(s),2026-12-18 15:03,2027-06-01 04:30
+2026-12-18 16:55:19,96f90231-49f7-4e1c-a0dc-17ac47a98fe6,C00288,5437,bus,interrompu,TRAVAUX,Territoire Matois - Travaux Jean Jaurès Gargenville,2026-11-10 01:52,2027-12-31 23:59
+2026-12-18 16:55:19,96f90231-49f7-4e1c-a0dc-17ac47a98fe6,C00737,5479,bus,interrompu,TRAVAUX,Territoire Matois - Travaux Jean Jaurès Gargenville,2026-11-10 01:52,2027-12-31 23:59
+2026-12-18 16:55:19,96f90231-49f7-4e1c-a0dc-17ac47a98fe6,C00738,5480,bus,interrompu,TRAVAUX,Territoire Matois - Travaux Jean Jaurès Gargenville,2026-11-10 01:52,2027-12-31 23:59
+2026-12-18 16:55:19,96f90231-49f7-4e1c-a0dc-17ac47a98fe6,C00748,5451,bus,interrompu,TRAVAUX,Territoire Matois - Travaux Jean Jaurès Gargenville,2026-11-10 01:52,2027-12-31 23:59
+2026-12-18 16:55:19,9795fac1-5c49-4b22-b39c-b027baf1ec69,C01073,21,bus,interrompu,TRAVAUX,Bus 21 : Travaux - Arrêt(s) non desservi(s),2026-10-27 14:00,2026-12-22 03:00
+2026-12-18 16:55:19,9ef1c016-82e9-477d-ba2d-240a7b84d1dc,C01134,105,bus,interrompu,TRAVAUX,Bus 105 : Travaux - Arrêt(s) non desservi(s),2026-04-07 10:59,2028-04-07 00:59
+2026-12-18 16:55:19,9feab557-f0aa-4949-a6ff-6c4cdd2ef064,C01286,322,bus,interrompu,TRAVAUX,Bus 322 : Travaux - Arrêt(s) non desservi(s),2026-12-17 03:30,2028-06-01 03:30
+2026-12-18 16:55:19,a1626a29-9a44-4889-9052-5e4c8172f376,C01949,5401,bus,interrompu,TRAVAUX,Territoire Mantois - Travaux Mantes-la-Jolie,2026-11-12 15:35,2026-12-20 23:59
+2026-12-18 16:55:19,a26cf613-ec7e-47f7-84c5-3de595b509d2,C01211,190,bus,interrompu,PERTURBATION,Bus 190 : Manifestation - Arrêt(s) non desservi(s),2026-12-18 04:00,2026-12-21 04:00
+2026-12-18 16:55:19,a27ef4f4-6bff-47e6-8f5e-3bc5fc3440f0,C01329,CHARONNE,bus,interrompu,TRAVAUX,Bus CHARONN : Travaux - Arrêt(s) non desservi(s),2026-06-13 17:49,2027-02-01 01:00
+2026-12-18 16:55:19,a32c1e0d-181b-4ce8-ac70-46c199732522,C01099,63,bus,interrompu,TRAVAUX,Bus 94 : Travaux - Arrêt(s) non desservi(s),2026-12-14 04:10,2026-12-19 04:10
+2026-12-18 16:55:19,a32c1e0d-181b-4ce8-ac70-46c199732522,C01115,83,bus,interrompu,TRAVAUX,Bus 94 : Travaux - Arrêt(s) non desservi(s),2026-12-14 04:10,2026-12-19 04:10
+2026-12-18 16:55:19,a32c1e0d-181b-4ce8-ac70-46c199732522,C01116,84,bus,interrompu,TRAVAUX,Bus 94 : Travaux - Arrêt(s) non desservi(s),2026-12-14 04:10,2026-12-19 04:10
+2026-12-18 16:55:19,a32c1e0d-181b-4ce8-ac70-46c199732522,C01125,94,bus,interrompu,TRAVAUX,Bus 94 : Travaux - Arrêt(s) non desservi(s),2026-12-14 04:10,2026-12-19 04:10
+2026-12-18 16:55:19,a4a9d8fa-7b1a-41a0-b550-5d9acbcc65cb,C01234,234,bus,interrompu,TRAVAUX,Bus 234 : Travaux - Arrêt(s) non desservi(s),2026-02-02 19:26,2027-01-01 03:14
+2026-12-18 16:55:19,a780acfe-7cd3-46f8-a4fe-141ec894099d,C01088,47,bus,interrompu,TRAVAUX,Bus 47 : Travaux - Arrêt(s) non desservi(s),2026-11-09 11:25,2027-02-09 03:00
+2026-12-18 16:55:19,a800895d-f5a3-42fc-baa5-215cd1ff0fde,C01200,179,bus,interrompu,PERTURBATION,Bus 195 : Manifestation - Arrêt(s) non desservi(s),2026-12-18 15:43,2026-12-18 23:59
+2026-12-18 16:55:19,a800895d-f5a3-42fc-baa5-215cd1ff0fde,C01215,195,bus,interrompu,PERTURBATION,Bus 195 : Manifestation - Arrêt(s) non desservi(s),2026-12-18 15:43,2026-12-18 23:59
+2026-12-18 16:55:19,a800895d-f5a3-42fc-baa5-215cd1ff0fde,C01316,390,bus,interrompu,PERTURBATION,Bus 195 : Manifestation - Arrêt(s) non desservi(s),2026-12-18 15:43,2026-12-18 23:59
+2026-12-18 16:55:19,a800895d-f5a3-42fc-baa5-215cd1ff0fde,C01403,N62,bus,interrompu,PERTURBATION,Bus 195 : Manifestation - Arrêt(s) non desservi(s),2026-12-18 15:43,2026-12-18 23:59
+2026-12-18 16:55:19,a800895d-f5a3-42fc-baa5-215cd1ff0fde,C01658,415,bus,interrompu,PERTURBATION,Bus 195 : Manifestation - Arrêt(s) non desservi(s),2026-12-18 15:43,2026-12-18 23:59
+2026-12-18 16:55:19,a870dbe8-bfa1-43f4-88ca-4a3fe25e4b83,C01209,188,bus,interrompu,TRAVAUX,Bus 391 : Travaux - Arrêt(s) non desservi(s),2026-12-08 15:09,2027-01-01 03:00
+2026-12-18 16:55:19,a870dbe8-bfa1-43f4-88ca-4a3fe25e4b83,C01314,388,bus,interrompu,TRAVAUX,Bus 391 : Travaux - Arrêt(s) non desservi(s),2026-12-08 15:09,2027-01-01 03:00
+2026-12-18 16:55:19,a870dbe8-bfa1-43f4-88ca-4a3fe25e4b83,C01317,391,bus,interrompu,TRAVAUX,Bus 391 : Travaux - Arrêt(s) non desservi(s),2026-12-08 15:09,2027-01-01 03:00
+2026-12-18 16:55:19,a98ccfac-9368-488e-be21-0299eba5c474,C01077,27,bus,interrompu,TRAVAUX,Bus 27 : Travaux - Arrêt(s) non desservi(s),2026-10-01 04:00,2026-12-22 03:00
+2026-12-18 16:55:19,aa7d3242-7e06-4c27-be95-b2c747f8dd5c,C01185,163,bus,interrompu,TRAVAUX,Bus 277 : Travaux - Arrêt(s) non desservi(s),2026-12-05 06:30,2026-12-28 03:00
+2026-12-18 16:55:19,aa7d3242-7e06-4c27-be95-b2c747f8dd5c,C01257,276,bus,interrompu,TRAVAUX,Bus 277 : Travaux - Arrêt(s) non desservi(s),2026-12-05 06:30,2026-12-28 03:00
+2026-12-18 16:55:19,aa7d3242-7e06-4c27-be95-b2c747f8dd5c,C01307,367,bus,interrompu,TRAVAUX,Bus 277 : Travaux - Arrêt(s) non desservi(s),2026-12-05 06:30,2026-12-28 03:00
+2026-12-18 16:55:19,aa7d3242-7e06-4c27-be95-b2c747f8dd5c,C02744,277,bus,interrompu,TRAVAUX,Bus 277 : Travaux - Arrêt(s) non desservi(s),2026-12-05 06:30,2026-12-28 03:00
+2026-12-18 16:55:19,aa7d3242-7e06-4c27-be95-b2c747f8dd5c,C02745,363,bus,interrompu,TRAVAUX,Bus 277 : Travaux - Arrêt(s) non desservi(s),2026-12-05 06:30,2026-12-28 03:00
+2026-12-18 16:55:19,ab821c16-9e84-424c-8ae8-b47a3d0883a4,C01094,57,bus,interrompu,TRAVAUX,Bus 57 : Travaux - Arrêt(s) non desservi(s),2026-11-21 20:00,2027-02-01 03:30
+2026-12-18 16:55:19,ab821c16-9e84-424c-8ae8-b47a3d0883a4,C01229,215,bus,interrompu,TRAVAUX,Bus 57 : Travaux - Arrêt(s) non desservi(s),2026-11-21 20:00,2027-02-01 03:30
+2026-12-18 16:55:19,abd0444f-1a3d-452b-b1d7-faf728d688ca,C01161,133,bus,interrompu,TRAVAUX,Bus 133 : Travaux - Arrêt(s) non desservi(s),2026-10-31 04:00,2027-02-27 03:00
+2026-12-18 16:55:19,ae87ae3f-a6af-41a5-bb4b-3499d2aa3ca7,C01163,137,bus,interrompu,TRAVAUX,Bus N51 : Travaux - Arrêt(s) non desservi(s),2026-11-02 03:27,2027-01-01 07:00
+2026-12-18 16:55:19,ae87ae3f-a6af-41a5-bb4b-3499d2aa3ca7,C01394,N51,bus,interrompu,TRAVAUX,Bus N51 : Travaux - Arrêt(s) non desservi(s),2026-11-02 03:27,2027-01-01 07:00
+2026-12-18 16:55:19,af7948db-7637-4264-a6cb-7414e72601aa,C01419,N13,bus,interrompu,TRAVAUX,Bus N13 : Travaux - Arrêt(s) non desservi(s),2026-09-25 22:45,2030-12-31 07:00
+2026-12-18 16:55:19,afe3c224-c7f4-4be3-b833-4664fdcd278a,C00731,5409,bus,interrompu,TRAVAUX,"Territoire Mantois - Travaux rue Gambetta, Mantes-la-Jolie",2026-10-16 15:23,2027-09-30 23:59
+2026-12-18 16:55:19,afe3c224-c7f4-4be3-b833-4664fdcd278a,C00733,5455,bus,interrompu,TRAVAUX,"Territoire Mantois - Travaux rue Gambetta, Mantes-la-Jolie",2026-10-16 15:23,2027-09-30 23:59
+2026-12-18 16:55:19,afe3c224-c7f4-4be3-b833-4664fdcd278a,C00741,5486,bus,interrompu,TRAVAUX,"Territoire Mantois - Travaux rue Gambetta, Mantes-la-Jolie",2026-10-16 15:23,2027-09-30 23:59
+2026-12-18 16:55:19,afe3c224-c7f4-4be3-b833-4664fdcd278a,C01605,5406,bus,interrompu,TRAVAUX,"Territoire Mantois - Travaux rue Gambetta, Mantes-la-Jolie",2026-10-16 15:23,2027-09-30 23:59
+2026-12-18 16:55:19,afe3c224-c7f4-4be3-b833-4664fdcd278a,C01796,5413,bus,interrompu,TRAVAUX,"Territoire Mantois - Travaux rue Gambetta, Mantes-la-Jolie",2026-10-16 15:23,2027-09-30 23:59
+2026-12-18 16:55:19,afe3c224-c7f4-4be3-b833-4664fdcd278a,C01949,5401,bus,interrompu,TRAVAUX,"Territoire Mantois - Travaux rue Gambetta, Mantes-la-Jolie",2026-10-16 15:23,2027-09-30 23:59
+2026-12-18 16:55:19,b2a2c520-7432-4afb-865d-73895535a001,C01225,211,bus,interrompu,TRAVAUX,Bus 211 : Travaux - Arrêt(s) non desservi(s),2026-11-16 06:45,2027-07-17 01:30
+2026-12-18 16:55:19,b2aa223d-f053-463a-ab98-167d078ddf64,C00774,1207,bus,interrompu,TRAVAUX,Réseau Cergy Pontoise Confluence : Déviation ligne 1207 à compter du 26 novembre 2026 et jusqu'à nouvel ordre - Fermeture rue d'Ecancourt à Jouy le Moutier,2026-11-26 12:13,2026-12-28 23:59
+2026-12-18 16:55:19,b2b7f7ef-83b0-426e-980a-c4b96ecea758,C01134,105,bus,interrompu,TRAVAUX,Bus 105 : Travaux - Arrêt(s) non desservi(s),2026-12-18 08:00,2026-12-18 17:00
+2026-12-18 16:55:19,b2eb5f45-a614-418c-a517-5fa96134de63,C01306,366,bus,interrompu,TRAVAUX,Bus 366 : Travaux - Arrêt(s) non desservi(s),2026-12-17 04:30,2027-01-01 03:30
+2026-12-18 16:55:19,b352190e-bda2-4db0-af38-eae6f28a30a8,C01418,N14,bus,interrompu,TRAVAUX,Bus N14 : Travaux - Arrêt(s) non desservi(s),2026-08-01 22:45,2030-12-31 07:00
+2026-12-18 16:55:19,b38a4b60-dee9-4d1e-8d14-a4c8dc5751a1,C01186,164,bus,interrompu,TRAVAUX,Bus 164 : Travaux - Arrêt(s) non desservi(s),2026-11-20 04:00,2027-01-09 04:00
+2026-12-18 16:55:19,b4ba8051-931c-42e2-a1e2-4cd9a5d3a72c,C01286,322,bus,interrompu,TRAVAUX,Bus 322 : Travaux - Arrêt(s) non desservi(s),2026-11-02 04:30,2027-02-06 03:30
+2026-12-18 16:55:19,b4d42baa-76f3-4c88-ae99-ed95b105cbfa,C01287,323,bus,interrompu,TRAVAUX,Bus 323 : Travaux - Arrêt(s) non desservi(s),2026-10-23 13:46,2026-12-19 04:00
+2026-12-18 16:55:19,b84a9cda-28a6-4548-9259-ac3e63e049a3,C01073,21,bus,interrompu,TRAVAUX,Bus N13 : Travaux - Arrêt(s) non desservi(s),2026-11-02 03:46,2027-01-01 07:00
+2026-12-18 16:55:19,b84a9cda-28a6-4548-9259-ac3e63e049a3,C01083,38,bus,interrompu,TRAVAUX,Bus N13 : Travaux - Arrêt(s) non desservi(s),2026-11-02 03:46,2027-01-01 07:00
+2026-12-18 16:55:19,b84a9cda-28a6-4548-9259-ac3e63e049a3,C01095,58,bus,interrompu,TRAVAUX,Bus N13 : Travaux - Arrêt(s) non desservi(s),2026-11-02 03:46,2027-01-01 07:00
+2026-12-18 16:55:19,b84a9cda-28a6-4548-9259-ac3e63e049a3,C01106,70,bus,interrompu,TRAVAUX,Bus N13 : Travaux - Arrêt(s) non desservi(s),2026-11-02 03:46,2027-01-01 07:00
+2026-12-18 16:55:19,b84a9cda-28a6-4548-9259-ac3e63e049a3,C01127,96,bus,interrompu,TRAVAUX,Bus N13 : Travaux - Arrêt(s) non desservi(s),2026-11-02 03:46,2027-01-01 07:00
+2026-12-18 16:55:19,b84a9cda-28a6-4548-9259-ac3e63e049a3,C01392,N24,bus,interrompu,TRAVAUX,Bus N13 : Travaux - Arrêt(s) non desservi(s),2026-11-02 03:46,2027-01-01 07:00
+2026-12-18 16:55:19,b84a9cda-28a6-4548-9259-ac3e63e049a3,C01401,N21,bus,interrompu,TRAVAUX,Bus N13 : Travaux - Arrêt(s) non desservi(s),2026-11-02 03:46,2027-01-01 07:00
+2026-12-18 16:55:19,b84a9cda-28a6-4548-9259-ac3e63e049a3,C01418,N14,bus,interrompu,TRAVAUX,Bus N13 : Travaux - Arrêt(s) non desservi(s),2026-11-02 03:46,2027-01-01 07:00
+2026-12-18 16:55:19,b84a9cda-28a6-4548-9259-ac3e63e049a3,C01419,N13,bus,interrompu,TRAVAUX,Bus N13 : Travaux - Arrêt(s) non desservi(s),2026-11-02 03:46,2027-01-01 07:00
+2026-12-18 16:55:19,b84a9cda-28a6-4548-9259-ac3e63e049a3,C01420,N12,bus,interrompu,TRAVAUX,Bus N13 : Travaux - Arrêt(s) non desservi(s),2026-11-02 03:46,2027-01-01 07:00
+2026-12-18 16:55:19,b8edaf23-5f44-424a-afd2-86ad09e7556e,C01108,73,bus,interrompu,TRAVAUX,Bus 73 : Travaux - Arrêt(s) non desservi(s),2026-12-07 03:00,2026-12-19 04:00
+2026-12-18 16:55:19,bbab6fc8-4ee6-4e76-b92e-6f52730463a3,C01369,595,bus,interrompu,TRAVAUX,Bus 595 : Travaux - Arrêt(s) non desservi(s),2026-08-20 05:00,2026-12-31 23:59
+2026-12-18 16:55:19,bebbf03f-bba2-4967-aeea-1db376ad86a7,C01073,21,bus,interrompu,TRAVAUX,Bus 70 : Travaux - Arrêt(s) non desservi(s),2026-11-30 07:09,2027-03-03 03:09
+2026-12-18 16:55:19,bebbf03f-bba2-4967-aeea-1db376ad86a7,C01077,27,bus,interrompu,TRAVAUX,Bus 70 : Travaux - Arrêt(s) non desservi(s),2026-11-30 07:09,2027-03-03 03:09
+2026-12-18 16:55:19,bebbf03f-bba2-4967-aeea-1db376ad86a7,C01083,38,bus,interrompu,TRAVAUX,Bus 70 : Travaux - Arrêt(s) non desservi(s),2026-11-30 07:09,2027-03-03 03:09
+2026-12-18 16:55:19,bebbf03f-bba2-4967-aeea-1db376ad86a7,C01095,58,bus,interrompu,TRAVAUX,Bus 70 : Travaux - Arrêt(s) non desservi(s),2026-11-30 07:09,2027-03-03 03:09
+2026-12-18 16:55:19,bebbf03f-bba2-4967-aeea-1db376ad86a7,C01106,70,bus,interrompu,TRAVAUX,Bus 70 : Travaux - Arrêt(s) non desservi(s),2026-11-30 07:09,2027-03-03 03:09
+2026-12-18 16:55:19,bebbf03f-bba2-4967-aeea-1db376ad86a7,C01119,87,bus,interrompu,TRAVAUX,Bus 70 : Travaux - Arrêt(s) non desservi(s),2026-11-30 07:09,2027-03-03 03:09
+2026-12-18 16:55:19,bebbf03f-bba2-4967-aeea-1db376ad86a7,C01127,96,bus,interrompu,TRAVAUX,Bus 70 : Travaux - Arrêt(s) non desservi(s),2026-11-30 07:09,2027-03-03 03:09
+2026-12-18 16:55:19,bebbf03f-bba2-4967-aeea-1db376ad86a7,C01401,N21,bus,interrompu,TRAVAUX,Bus 70 : Travaux - Arrêt(s) non desservi(s),2026-11-30 07:09,2027-03-03 03:09
+2026-12-18 16:55:19,bebbf03f-bba2-4967-aeea-1db376ad86a7,C01418,N14,bus,interrompu,TRAVAUX,Bus 70 : Travaux - Arrêt(s) non desservi(s),2026-11-30 07:09,2027-03-03 03:09
+2026-12-18 16:55:19,bebbf03f-bba2-4967-aeea-1db376ad86a7,C01419,N13,bus,interrompu,TRAVAUX,Bus 70 : Travaux - Arrêt(s) non desservi(s),2026-11-30 07:09,2027-03-03 03:09
+2026-12-18 16:55:19,bebbf03f-bba2-4967-aeea-1db376ad86a7,C01420,N12,bus,interrompu,TRAVAUX,Bus 70 : Travaux - Arrêt(s) non desservi(s),2026-11-30 07:09,2027-03-03 03:09
+2026-12-18 16:55:19,c1f1b6a4-1a09-4aba-8819-188802b57d10,C01174,150,bus,interrompu,PERTURBATION,Bus 150 : Manifestation - Arrêt(s) non desservi(s),2026-12-18 14:00,2026-12-18 22:00
+2026-12-18 16:55:19,c1f1b6a4-1a09-4aba-8819-188802b57d10,C01176,152,bus,interrompu,PERTURBATION,Bus 150 : Manifestation - Arrêt(s) non desservi(s),2026-12-18 14:00,2026-12-18 22:00
+2026-12-18 16:55:19,c1f1b6a4-1a09-4aba-8819-188802b57d10,C01191,170,bus,interrompu,PERTURBATION,Bus 150 : Manifestation - Arrêt(s) non desservi(s),2026-12-18 14:00,2026-12-18 22:00
+2026-12-18 16:55:19,c1f1b6a4-1a09-4aba-8819-188802b57d10,C01241,249,bus,interrompu,PERTURBATION,Bus 150 : Manifestation - Arrêt(s) non desservi(s),2026-12-18 14:00,2026-12-18 22:00
+2026-12-18 16:55:19,c1f1b6a4-1a09-4aba-8819-188802b57d10,C01396,N42,bus,interrompu,PERTURBATION,Bus 150 : Manifestation - Arrêt(s) non desservi(s),2026-12-18 14:00,2026-12-18 22:00
+2026-12-18 16:55:19,c2e624e2-c71e-4fad-8b43-411e779bb336,C01200,179,bus,interrompu,PERTURBATION,Bus 179 : Manifestation - Arrêt(s) non desservi(s),2026-12-18 15:42,2026-12-18 23:59
+2026-12-18 16:55:19,c2e624e2-c71e-4fad-8b43-411e779bb336,C01215,195,bus,interrompu,PERTURBATION,Bus 179 : Manifestation - Arrêt(s) non desservi(s),2026-12-18 15:42,2026-12-18 23:59
+2026-12-18 16:55:19,c2e624e2-c71e-4fad-8b43-411e779bb336,C01403,N62,bus,interrompu,PERTURBATION,Bus 179 : Manifestation - Arrêt(s) non desservi(s),2026-12-18 15:42,2026-12-18 23:59
+2026-12-18 16:55:19,c2e624e2-c71e-4fad-8b43-411e779bb336,C01658,415,bus,interrompu,PERTURBATION,Bus 179 : Manifestation - Arrêt(s) non desservi(s),2026-12-18 15:42,2026-12-18 23:59
+2026-12-18 16:55:19,c2e624e2-c71e-4fad-8b43-411e779bb336,C01688,6177,bus,interrompu,PERTURBATION,Bus 179 : Manifestation - Arrêt(s) non desservi(s),2026-12-18 15:42,2026-12-18 23:59
+2026-12-18 16:55:19,c426bd7e-0dec-4bf2-b615-a0626da7e2db,C01234,234,bus,interrompu,TRAVAUX,Bus 248 : Travaux - Arrêt(s) non desservi(s),2026-10-19 04:00,2026-12-19 03:00
+2026-12-18 16:55:19,c426bd7e-0dec-4bf2-b615-a0626da7e2db,C01289,330,bus,interrompu,TRAVAUX,Bus 248 : Travaux - Arrêt(s) non desservi(s),2026-10-19 04:00,2026-12-19 03:00
+2026-12-18 16:55:19,c426bd7e-0dec-4bf2-b615-a0626da7e2db,C01696,248,bus,interrompu,TRAVAUX,Bus 248 : Travaux - Arrêt(s) non desservi(s),2026-10-19 04:00,2026-12-19 03:00
+2026-12-18 16:55:19,cc5e5493-50b7-476f-aafc-d9b29bcf2dbd,C01200,179,bus,interrompu,PERTURBATION,Bus 179 : Manifestation - Arrêt(s) non desservi(s),2026-12-18 15:42,2026-12-18 23:59
+2026-12-18 16:55:19,cc5e5493-50b7-476f-aafc-d9b29bcf2dbd,C01215,195,bus,interrompu,PERTURBATION,Bus 179 : Manifestation - Arrêt(s) non desservi(s),2026-12-18 15:42,2026-12-18 23:59
+2026-12-18 16:55:19,cc5e5493-50b7-476f-aafc-d9b29bcf2dbd,C01403,N62,bus,interrompu,PERTURBATION,Bus 179 : Manifestation - Arrêt(s) non desservi(s),2026-12-18 15:42,2026-12-18 23:59
+2026-12-18 16:55:19,cc5e5493-50b7-476f-aafc-d9b29bcf2dbd,C01658,415,bus,interrompu,PERTURBATION,Bus 179 : Manifestation - Arrêt(s) non desservi(s),2026-12-18 15:42,2026-12-18 23:59
+2026-12-18 16:55:19,cc5e5493-50b7-476f-aafc-d9b29bcf2dbd,C01688,6177,bus,interrompu,PERTURBATION,Bus 179 : Manifestation - Arrêt(s) non desservi(s),2026-12-18 15:42,2026-12-18 23:59
+2026-12-18 16:55:19,cc631602-671b-490d-aa86-d60c6811e7e2,C02437,209,bus,interrompu,TRAVAUX,Bus 209 : Travaux - Arrêt(s) non desservi(s),2026-09-20 14:34,2027-02-19 04:09
+2026-12-18 16:55:19,ccde04b2-30dc-4023-bb77-ba1bb625951a,C01093,56,bus,interrompu,TRAVAUX,Bus 325 : Travaux - Arrêt(s) non desservi(s),2026-12-15 17:31,2027-02-06 03:00
+2026-12-18 16:55:19,ccde04b2-30dc-4023-bb77-ba1bb625951a,C01281,318,bus,interrompu,TRAVAUX,Bus 325 : Travaux - Arrêt(s) non desservi(s),2026-12-15 17:31,2027-02-06 03:00
+2026-12-18 16:55:19,ccde04b2-30dc-4023-bb77-ba1bb625951a,C01288,325,bus,interrompu,TRAVAUX,Bus 325 : Travaux - Arrêt(s) non desservi(s),2026-12-15 17:31,2027-02-06 03:00
+2026-12-18 16:55:19,ccde04b2-30dc-4023-bb77-ba1bb625951a,C01399,N33,bus,interrompu,TRAVAUX,Bus 325 : Travaux - Arrêt(s) non desservi(s),2026-12-15 17:31,2027-02-06 03:00
+2026-12-18 16:55:19,ccde04b2-30dc-4023-bb77-ba1bb625951a,C01415,N11,bus,interrompu,TRAVAUX,Bus 325 : Travaux - Arrêt(s) non desservi(s),2026-12-15 17:31,2027-02-06 03:00
+2026-12-18 16:55:19,cd6ed753-0d14-4d2e-a5e7-95a8f9e29a39,C01112,80,bus,interrompu,TRAVAUX,Bus 80 : Travaux - Arrêt(s) non desservi(s),2026-10-27 11:31,2027-01-01 03:30
+2026-12-18 16:55:19,ce9ba659-79f3-4a54-b3ab-718af97ef24a,C01106,70,bus,interrompu,TRAVAUX,Bus 70 : Travaux - Arrêt(s) non desservi(s),2026-10-17 12:39,2026-12-22 03:00
+2026-12-18 16:55:19,cf3a5857-c72b-4110-8005-83d03f872b05,C01212,191,bus,interrompu,TRAVAUX,Bus 323 : Travaux - Arrêt(s) non desservi(s),2026-10-23 13:39,2026-12-19 04:00
+2026-12-18 16:55:19,cf3a5857-c72b-4110-8005-83d03f872b05,C01287,323,bus,interrompu,TRAVAUX,Bus 323 : Travaux - Arrêt(s) non desservi(s),2026-10-23 13:39,2026-12-19 04:00
+2026-12-18 16:55:19,cf3a5857-c72b-4110-8005-83d03f872b05,C01366,AMIBUS,bus,interrompu,TRAVAUX,Bus 323 : Travaux - Arrêt(s) non desservi(s),2026-10-23 13:39,2026-12-19 04:00
+2026-12-18 16:55:19,d2a3bd14-efd1-4db1-ae3d-e373169aeb0d,C01073,21,bus,interrompu,TRAVAUX,Bus N21 : Travaux - Arrêt(s) non desservi(s),2026-12-12 22:45,2031-12-31 08:00
+2026-12-18 16:55:19,d2a3bd14-efd1-4db1-ae3d-e373169aeb0d,C01083,38,bus,interrompu,TRAVAUX,Bus N21 : Travaux - Arrêt(s) non desservi(s),2026-12-12 22:45,2031-12-31 08:00
+2026-12-18 16:55:19,d2a3bd14-efd1-4db1-ae3d-e373169aeb0d,C01095,58,bus,interrompu,TRAVAUX,Bus N21 : Travaux - Arrêt(s) non desservi(s),2026-12-12 22:45,2031-12-31 08:00
+2026-12-18 16:55:19,d2a3bd14-efd1-4db1-ae3d-e373169aeb0d,C01106,70,bus,interrompu,TRAVAUX,Bus N21 : Travaux - Arrêt(s) non desservi(s),2026-12-12 22:45,2031-12-31 08:00
+2026-12-18 16:55:19,d2a3bd14-efd1-4db1-ae3d-e373169aeb0d,C01127,96,bus,interrompu,TRAVAUX,Bus N21 : Travaux - Arrêt(s) non desservi(s),2026-12-12 22:45,2031-12-31 08:00
+2026-12-18 16:55:19,d2a3bd14-efd1-4db1-ae3d-e373169aeb0d,C01401,N21,bus,interrompu,TRAVAUX,Bus N21 : Travaux - Arrêt(s) non desservi(s),2026-12-12 22:45,2031-12-31 08:00
+2026-12-18 16:55:19,d2a3bd14-efd1-4db1-ae3d-e373169aeb0d,C01418,N14,bus,interrompu,TRAVAUX,Bus N21 : Travaux - Arrêt(s) non desservi(s),2026-12-12 22:45,2031-12-31 08:00
+2026-12-18 16:55:19,d2a3bd14-efd1-4db1-ae3d-e373169aeb0d,C01419,N13,bus,interrompu,TRAVAUX,Bus N21 : Travaux - Arrêt(s) non desservi(s),2026-12-12 22:45,2031-12-31 08:00
+2026-12-18 16:55:19,d2a3bd14-efd1-4db1-ae3d-e373169aeb0d,C01420,N12,bus,interrompu,TRAVAUX,Bus N21 : Travaux - Arrêt(s) non desservi(s),2026-12-12 22:45,2031-12-31 08:00
+2026-12-18 16:55:19,d57bf9d8-15b4-4512-8b28-c18fcbcd2cb1,C00725,5421,bus,interrompu,TRAVAUX,Territoire Mantois - travaux Méricourt,2026-11-10 03:24,2026-12-20 23:59
+2026-12-18 16:55:19,d6f17ec2-80ae-4473-8330-54b1e57227a7,C01154,125,bus,interrompu,PERTURBATION,Bus 125 : Incident sur la voie publique - Arrêt(s) non desservi(s),2026-12-12 10:56,2027-12-31 23:59
+2026-12-18 16:55:19,d6f17ec2-80ae-4473-8330-54b1e57227a7,C01201,180,bus,interrompu,PERTURBATION,Bus 125 : Incident sur la voie publique - Arrêt(s) non desservi(s),2026-12-12 10:56,2027-12-31 23:59
+2026-12-18 16:55:19,d6f17ec2-80ae-4473-8330-54b1e57227a7,C02243,25,bus,interrompu,PERTURBATION,Bus 125 : Incident sur la voie publique - Arrêt(s) non desservi(s),2026-12-12 10:56,2027-12-31 23:59
+2026-12-18 16:55:19,d859ff7f-5ada-45e1-816c-16edf95dd470,C01122,91,bus,interrompu,TRAVAUX,Bus 91 : Travaux - Arrêt(s) non desservi(s),2026-11-04 04:00,2027-01-01 03:00
+2026-12-18 16:55:19,d8ce0313-c25a-48a9-8324-ac4b38122b7a,C00731,5409,bus,interrompu,TRAVAUX,Territoire Mantois - Travaux arrêts Petite Auberge et Cité Tibaldi,2026-12-07 03:07,2027-02-28 23:59
+2026-12-18 16:55:19,d8ce0313-c25a-48a9-8324-ac4b38122b7a,C00751,5469,bus,interrompu,TRAVAUX,Territoire Mantois - Travaux arrêts Petite Auberge et Cité Tibaldi,2026-12-07 03:07,2027-02-28 23:59
+2026-12-18 16:55:19,d91982e4-c94e-41cb-bfce-d008b20760ad,C01185,163,bus,interrompu,TRAVAUX,Bus 277 : Travaux - Arrêt(s) non desservi(s),2026-12-05 06:30,2026-12-28 03:00
+2026-12-18 16:55:19,d91982e4-c94e-41cb-bfce-d008b20760ad,C01257,276,bus,interrompu,TRAVAUX,Bus 277 : Travaux - Arrêt(s) non desservi(s),2026-12-05 06:30,2026-12-28 03:00
+2026-12-18 16:55:19,d91982e4-c94e-41cb-bfce-d008b20760ad,C01307,367,bus,interrompu,TRAVAUX,Bus 277 : Travaux - Arrêt(s) non desservi(s),2026-12-05 06:30,2026-12-28 03:00
+2026-12-18 16:55:19,d91982e4-c94e-41cb-bfce-d008b20760ad,C02744,277,bus,interrompu,TRAVAUX,Bus 277 : Travaux - Arrêt(s) non desservi(s),2026-12-05 06:30,2026-12-28 03:00
+2026-12-18 16:55:19,daeeb36d-9116-442c-b298-d5adb451748a,C01306,366,bus,interrompu,TRAVAUX,Bus 366 : Travaux - Arrêt(s) non desservi(s),2026-12-17 04:30,2027-01-01 03:30
+2026-12-18 16:55:19,db5e46ed-49ad-4228-abdb-7c3b9dc8a70d,C01378,8,metro,interrompu,PERTURBATION,Métro 8 : Bagage oublié dans un train - Trafic interrompu,2026-12-18 16:41,2026-12-19 04:30
+2026-12-18 16:55:19,db838612-c920-4483-adc6-6522b38fed36,C01257,276,bus,interrompu,TRAVAUX,Bus 367 : Travaux - Arrêt(s) non desservi(s),2026-12-14 10:46,2026-12-19 03:30
+2026-12-18 16:55:19,db838612-c920-4483-adc6-6522b38fed36,C01307,367,bus,interrompu,TRAVAUX,Bus 367 : Travaux - Arrêt(s) non desservi(s),2026-12-14 10:46,2026-12-19 03:30
+2026-12-18 16:55:19,dbb81cb4-b9cf-4176-8d18-cc0e8b440df0,C01208,187,bus,interrompu,TRAVAUX,Bus 187 : Travaux - Arrêt(s) non desservi(s),2026-12-13 08:02,2026-12-18 19:02
+2026-12-18 16:55:19,dc5dd33a-57e7-4240-83b8-8ea75d1c0b54,C01073,21,bus,interrompu,TRAVAUX,Bus N14 : Travaux - Arrêt(s) non desservi(s),2026-12-12 23:36,2032-01-01 07:00
+2026-12-18 16:55:19,dc5dd33a-57e7-4240-83b8-8ea75d1c0b54,C01083,38,bus,interrompu,TRAVAUX,Bus N14 : Travaux - Arrêt(s) non desservi(s),2026-12-12 23:36,2032-01-01 07:00
+2026-12-18 16:55:19,dc5dd33a-57e7-4240-83b8-8ea75d1c0b54,C01095,58,bus,interrompu,TRAVAUX,Bus N14 : Travaux - Arrêt(s) non desservi(s),2026-12-12 23:36,2032-01-01 07:00
+2026-12-18 16:55:19,dc5dd33a-57e7-4240-83b8-8ea75d1c0b54,C01106,70,bus,interrompu,TRAVAUX,Bus N14 : Travaux - Arrêt(s) non desservi(s),2026-12-12 23:36,2032-01-01 07:00
+2026-12-18 16:55:19,dc5dd33a-57e7-4240-83b8-8ea75d1c0b54,C01127,96,bus,interrompu,TRAVAUX,Bus N14 : Travaux - Arrêt(s) non desservi(s),2026-12-12 23:36,2032-01-01 07:00
+2026-12-18 16:55:19,dc5dd33a-57e7-4240-83b8-8ea75d1c0b54,C01401,N21,bus,interrompu,TRAVAUX,Bus N14 : Travaux - Arrêt(s) non desservi(s),2026-12-12 23:36,2032-01-01 07:00
+2026-12-18 16:55:19,dc5dd33a-57e7-4240-83b8-8ea75d1c0b54,C01418,N14,bus,interrompu,TRAVAUX,Bus N14 : Travaux - Arrêt(s) non desservi(s),2026-12-12 23:36,2032-01-01 07:00
+2026-12-18 16:55:19,dc5dd33a-57e7-4240-83b8-8ea75d1c0b54,C01419,N13,bus,interrompu,TRAVAUX,Bus N14 : Travaux - Arrêt(s) non desservi(s),2026-12-12 23:36,2032-01-01 07:00
+2026-12-18 16:55:19,dc5dd33a-57e7-4240-83b8-8ea75d1c0b54,C01420,N12,bus,interrompu,TRAVAUX,Bus N14 : Travaux - Arrêt(s) non desservi(s),2026-12-12 23:36,2032-01-01 07:00
+2026-12-18 16:55:19,e179a409-0e94-4182-ab2d-78bf9ceb2f6e,C01392,N24,bus,interrompu,TRAVAUX,Bus N24 : Travaux - Arrêt(s) non desservi(s),2026-08-01 23:21,2027-01-01 07:00
+2026-12-18 16:55:19,e234c895-5665-45c8-ab42-64df5af47c0c,C00557,436,bus,interrompu,PERTURBATION,Bus 106 : Accident sur la voie publique - Arrêt(s) non desservi(s),2026-12-18 15:52,2026-12-18 16:57
+2026-12-18 16:55:19,e234c895-5665-45c8-ab42-64df5af47c0c,C01135,106,bus,interrompu,PERTURBATION,Bus 106 : Accident sur la voie publique - Arrêt(s) non desservi(s),2026-12-18 15:52,2026-12-18 16:57
+2026-12-18 16:55:19,e234c895-5665-45c8-ab42-64df5af47c0c,C01139,110,bus,interrompu,PERTURBATION,Bus 106 : Accident sur la voie publique - Arrêt(s) non desservi(s),2026-12-18 15:52,2026-12-18 16:57
+2026-12-18 16:55:19,e234c895-5665-45c8-ab42-64df5af47c0c,C01145,116,bus,interrompu,PERTURBATION,Bus 106 : Accident sur la voie publique - Arrêt(s) non desservi(s),2026-12-18 15:52,2026-12-18 16:57
+2026-12-18 16:55:19,e234c895-5665-45c8-ab42-64df5af47c0c,C01634,N130,bus,interrompu,PERTURBATION,Bus 106 : Accident sur la voie publique - Arrêt(s) non desservi(s),2026-12-18 15:52,2026-12-18 16:57
+2026-12-18 16:55:19,e234c895-5665-45c8-ab42-64df5af47c0c,C01853,E,bus,interrompu,PERTURBATION,Bus 106 : Accident sur la voie publique - Arrêt(s) non desservi(s),2026-12-18 15:52,2026-12-18 16:57
+2026-12-18 16:55:19,e325cc8c-7840-455e-b454-35eb03a5e17c,C01401,N21,bus,interrompu,TRAVAUX,Bus N21 : Travaux - Arrêt(s) non desservi(s),2026-08-01 22:45,2030-12-31 07:00
+2026-12-18 16:55:19,e3fad1e9-e272-4ea0-b489-8385b3b49101,C01281,318,bus,interrompu,TRAVAUX,Bus 245 : Travaux - Arrêt(s) non desservi(s),2026-12-15 19:29,2027-02-27 03:29
+2026-12-18 16:55:19,e3fad1e9-e272-4ea0-b489-8385b3b49101,C02713,245,bus,interrompu,TRAVAUX,Bus 245 : Travaux - Arrêt(s) non desservi(s),2026-12-15 19:29,2027-02-27 03:29
+2026-12-18 16:55:19,e5b84863-73b5-410c-8cb6-58d99eca13fc,C01234,234,bus,interrompu,TRAVAUX,Bus 234 : Travaux - Arrêt(s) non desservi(s),2026-12-06 19:38,2026-12-19 01:00
+2026-12-18 16:55:19,e5dfcfa8-1b34-4f4b-bac7-2a90123fc448,C00292,6411,bus,interrompu,TRAVAUX,Bus 272 : Travaux - Arrêt(s) non desservi(s),2026-12-02 03:00,2026-12-19 03:00
+2026-12-18 16:55:19,e5dfcfa8-1b34-4f4b-bac7-2a90123fc448,C00298,6401,bus,interrompu,TRAVAUX,Bus 272 : Travaux - Arrêt(s) non desservi(s),2026-12-02 03:00,2026-12-19 03:00
+2026-12-18 16:55:19,e5dfcfa8-1b34-4f4b-bac7-2a90123fc448,C00309,6464,bus,interrompu,TRAVAUX,Bus 272 : Travaux - Arrêt(s) non desservi(s),2026-12-02 03:00,2026-12-19 03:00
+2026-12-18 16:55:19,e5dfcfa8-1b34-4f4b-bac7-2a90123fc448,C01254,272,bus,interrompu,TRAVAUX,Bus 272 : Travaux - Arrêt(s) non desservi(s),2026-12-02 03:00,2026-12-19 03:00
+2026-12-18 16:55:19,e5dfcfa8-1b34-4f4b-bac7-2a90123fc448,C01392,N24,bus,interrompu,TRAVAUX,Bus 272 : Travaux - Arrêt(s) non desservi(s),2026-12-02 03:00,2026-12-19 03:00
+2026-12-18 16:55:19,e662ff1d-fa15-40ca-bf40-0e1756d24450,C01200,179,bus,interrompu,PERTURBATION,Bus 195 : Manifestation - Arrêt(s) non desservi(s),2026-12-18 15:44,2026-12-18 23:59
+2026-12-18 16:55:19,e662ff1d-fa15-40ca-bf40-0e1756d24450,C01215,195,bus,interrompu,PERTURBATION,Bus 195 : Manifestation - Arrêt(s) non desservi(s),2026-12-18 15:44,2026-12-18 23:59
+2026-12-18 16:55:19,e662ff1d-fa15-40ca-bf40-0e1756d24450,C01316,390,bus,interrompu,PERTURBATION,Bus 195 : Manifestation - Arrêt(s) non desservi(s),2026-12-18 15:44,2026-12-18 23:59
+2026-12-18 16:55:19,e662ff1d-fa15-40ca-bf40-0e1756d24450,C01403,N62,bus,interrompu,PERTURBATION,Bus 195 : Manifestation - Arrêt(s) non desservi(s),2026-12-18 15:44,2026-12-18 23:59
+2026-12-18 16:55:19,e662ff1d-fa15-40ca-bf40-0e1756d24450,C01658,415,bus,interrompu,PERTURBATION,Bus 195 : Manifestation - Arrêt(s) non desservi(s),2026-12-18 15:44,2026-12-18 23:59
+2026-12-18 16:55:19,e80e9785-1070-454c-bc8c-0189855e1411,C01249,261,bus,interrompu,TRAVAUX,Bus 261 : Travaux - Arrêt(s) non desservi(s),2026-12-05 03:30,2026-12-21 17:00
+2026-12-18 16:55:19,e9363590-80f4-491f-9aee-d191819026d2,C01374,4,metro,interrompu,TRAVAUX,Métro 4 : Travaux de rénovation - Arrêt non desservi,2026-10-11 18:00,2026-12-20 04:30
+2026-12-18 16:55:19,e982238d-affa-4c8b-a06f-36eab664f90b,C00344,7,bus,interrompu,PERTURBATION,Bus N21 : Difficultés de circulation - Arrêt(s) non desservi(s),2026-12-06 22:45,2027-07-01 07:00
+2026-12-18 16:55:19,e982238d-affa-4c8b-a06f-36eab664f90b,C01213,192,bus,interrompu,PERTURBATION,Bus N21 : Difficultés de circulation - Arrêt(s) non desservi(s),2026-12-06 22:45,2027-07-01 07:00
+2026-12-18 16:55:19,e982238d-affa-4c8b-a06f-36eab664f90b,C01401,N21,bus,interrompu,PERTURBATION,Bus N21 : Difficultés de circulation - Arrêt(s) non desservi(s),2026-12-06 22:45,2027-07-01 07:00
+2026-12-18 16:55:19,e98c21c6-7200-4564-90ba-5a44ed789b27,C01073,21,bus,interrompu,TRAVAUX,Bus 96 : Travaux - Arrêt(s) non desservi(s),2026-12-02 18:36,2028-01-01 03:00
+2026-12-18 16:55:19,e98c21c6-7200-4564-90ba-5a44ed789b27,C01083,38,bus,interrompu,TRAVAUX,Bus 96 : Travaux - Arrêt(s) non desservi(s),2026-12-02 18:36,2028-01-01 03:00
+2026-12-18 16:55:19,e98c21c6-7200-4564-90ba-5a44ed789b27,C01095,58,bus,interrompu,TRAVAUX,Bus 96 : Travaux - Arrêt(s) non desservi(s),2026-12-02 18:36,2028-01-01 03:00
+2026-12-18 16:55:19,e98c21c6-7200-4564-90ba-5a44ed789b27,C01106,70,bus,interrompu,TRAVAUX,Bus 96 : Travaux - Arrêt(s) non desservi(s),2026-12-02 18:36,2028-01-01 03:00
+2026-12-18 16:55:19,e98c21c6-7200-4564-90ba-5a44ed789b27,C01127,96,bus,interrompu,TRAVAUX,Bus 96 : Travaux - Arrêt(s) non desservi(s),2026-12-02 18:36,2028-01-01 03:00
+2026-12-18 16:55:19,e98c21c6-7200-4564-90ba-5a44ed789b27,C01401,N21,bus,interrompu,TRAVAUX,Bus 96 : Travaux - Arrêt(s) non desservi(s),2026-12-02 18:36,2028-01-01 03:00
+2026-12-18 16:55:19,e98c21c6-7200-4564-90ba-5a44ed789b27,C01418,N14,bus,interrompu,TRAVAUX,Bus 96 : Travaux - Arrêt(s) non desservi(s),2026-12-02 18:36,2028-01-01 03:00
+2026-12-18 16:55:19,e98c21c6-7200-4564-90ba-5a44ed789b27,C01419,N13,bus,interrompu,TRAVAUX,Bus 96 : Travaux - Arrêt(s) non desservi(s),2026-12-02 18:36,2028-01-01 03:00
+2026-12-18 16:55:19,e98c21c6-7200-4564-90ba-5a44ed789b27,C01420,N12,bus,interrompu,TRAVAUX,Bus 96 : Travaux - Arrêt(s) non desservi(s),2026-12-02 18:36,2028-01-01 03:00
+2026-12-18 16:55:19,eae99d3d-f451-4bf9-bb45-db5cb5b8b92f,C02713,245,bus,interrompu,TRAVAUX,Bus 245 : Travaux - Arrêt(s) non desservi(s),2026-12-15 19:53,2027-02-27 03:30
+2026-12-18 16:55:19,eef92a8d-d63e-426c-a9c7-0a8e7617acf4,C01094,57,bus,interrompu,TRAVAUX,Bus 57 : Travaux - Arrêt(s) non desservi(s),2026-08-12 17:36,2027-02-01 03:30
+2026-12-18 16:55:19,ef4431fb-fbfc-432f-9505-e0322af527a5,C02288,193,bus,interrompu,TRAVAUX,Bus 193 : Travaux - Arrêt(s) non desservi(s),2026-12-07 03:30,2026-12-18 20:00
+2026-12-18 16:55:19,efe86d6f-2be2-42f3-97f9-bbfac6a95551,C01236,237,bus,interrompu,TRAVAUX,Bus 237 : Travaux - Arrêt(s) non desservi(s),2026-12-18 08:03,2027-01-09 04:30
+2026-12-18 16:55:19,f04cd843-e50a-4786-87ea-23ff07680bca,C01188,166,bus,interrompu,TRAVAUX,Bus 166 : Travaux - Arrêt(s) non desservi(s),2026-12-08 07:08,2026-12-22 01:08
+2026-12-18 16:55:19,f04e8a2d-21e9-44ee-89c4-1c9c321f9d7b,C01115,83,bus,interrompu,TRAVAUX,Bus 83 : Travaux - Arrêt(s) non desservi(s),2026-12-14 04:00,2026-12-19 03:00
+2026-12-18 16:55:19,f29c6848-c4d0-4f49-a9be-f61576f6555c,C01161,133,bus,interrompu,TRAVAUX,Bus 133 : Travaux - Arrêt(s) non desservi(s),2026-10-31 04:00,2027-02-27 03:00
+2026-12-18 16:55:19,f39b1208-7303-48d5-83eb-141a3b2b6c90,C01134,105,bus,interrompu,TRAVAUX,Bus 322 : Travaux - Arrêt(s) non desservi(s),2026-12-14 03:30,2028-06-01 03:30
+2026-12-18 16:55:19,f39b1208-7303-48d5-83eb-141a3b2b6c90,C01158,129,bus,interrompu,TRAVAUX,Bus 322 : Travaux - Arrêt(s) non desservi(s),2026-12-14 03:30,2028-06-01 03:30
+2026-12-18 16:55:19,f39b1208-7303-48d5-83eb-141a3b2b6c90,C01286,322,bus,interrompu,TRAVAUX,Bus 322 : Travaux - Arrêt(s) non desservi(s),2026-12-14 03:30,2028-06-01 03:30
+2026-12-18 16:55:19,f39b1208-7303-48d5-83eb-141a3b2b6c90,C01397,N23,bus,interrompu,TRAVAUX,Bus 322 : Travaux - Arrêt(s) non desservi(s),2026-12-14 03:30,2028-06-01 03:30
+2026-12-18 16:55:19,f3de4803-894f-44a8-9a09-78486ea6b6c5,C01403,N62,bus,interrompu,PERTURBATION,Bus N62 : Manifestation - Arrêt(s) non desservi(s),2026-12-18 16:00,2026-12-18 23:59
+2026-12-18 16:55:19,f5b9f22f-9321-4ddd-b4aa-a8b58b482d80,C01150,121,bus,interrompu,TRAVAUX,Bus 121 : Travaux - Arrêt(s) non desservi(s),2026-10-14 04:30,2027-01-01 03:30
+2026-12-18 16:55:19,f93927f2-fdba-4133-9ce2-104e01930a6e,C01154,125,bus,interrompu,TRAVAUX,Bus 180 : Travaux - Arrêt(s) non desservi(s),2026-11-18 15:54,2027-02-06 03:00
+2026-12-18 16:55:19,f93927f2-fdba-4133-9ce2-104e01930a6e,C01201,180,bus,interrompu,TRAVAUX,Bus 180 : Travaux - Arrêt(s) non desservi(s),2026-11-18 15:54,2027-02-06 03:00
+2026-12-18 16:55:19,f93927f2-fdba-4133-9ce2-104e01930a6e,C02243,25,bus,interrompu,TRAVAUX,Bus 180 : Travaux - Arrêt(s) non desservi(s),2026-11-18 15:54,2027-02-06 03:00
+2026-12-18 16:55:19,fc3a2877-f3a8-469e-b451-0df4148243cc,C01203,182,bus,interrompu,TRAVAUX,Bus 182 : Travaux - Arrêt(s) non desservi(s),2026-12-10 09:46,2028-01-03 03:00
+2026-12-18 16:55:19,fc4c9c46-2e43-4df9-8f35-d12c08252184,C01110,75,bus,interrompu,TRAVAUX,Bus 75 : Travaux - Arrêt(s) non desservi(s),2026-12-10 14:50,2028-12-11 04:50
+2026-12-18 16:55:19,fc99119d-e47a-4eab-958d-172b4a05119b,C02714,202,bus,interrompu,TRAVAUX,Bus 202 : Travaux - Arrêt(s) non desservi(s),2026-10-14 04:30,2027-01-01 03:30
+2026-12-18 16:55:19,ff040180-7f2f-4eb1-89f5-aa38c4f43df8,C00766,1238,bus,interrompu,TRAVAUX,"Réseau Cergy Pontoise Confluence : Report arrêt ""Les Plants"" lignes 1207 vers Vauréal et 1238 vers Menucourt à compter du mercredi 7 octobre 2026 et jusqu'à nouvel ordre en raison des travaux en cours",2026-10-07 05:00,2026-12-31 23:59
+2026-12-18 16:55:19,ff040180-7f2f-4eb1-89f5-aa38c4f43df8,C00774,1207,bus,interrompu,TRAVAUX,"Réseau Cergy Pontoise Confluence : Report arrêt ""Les Plants"" lignes 1207 vers Vauréal et 1238 vers Menucourt à compter du mercredi 7 octobre 2026 et jusqu'à nouvel ordre en raison des travaux en cours",2026-10-07 05:00,2026-12-31 23:59
+2026-12-18 16:55:19,0031ac27-d3f8-4489-ba5a-b1bdfeaf0fb0,C02730,6426,bus,perturbé,PERTURBATION,"⚠🚍 Lignes 6425, 6426 - du lundi 23 novembre au vendredi 18 décembre 2026",2026-11-21 00:00,2026-12-19 02:00
+2026-12-18 16:55:19,0031ac27-d3f8-4489-ba5a-b1bdfeaf0fb0,C02731,6425,bus,perturbé,PERTURBATION,"⚠🚍 Lignes 6425, 6426 - du lundi 23 novembre au vendredi 18 décembre 2026",2026-11-21 00:00,2026-12-19 02:00
+2026-12-18 16:55:19,01f99d35-d01e-4a66-9ba9-210f8b063d00,C01755,6421,bus,perturbé,PERTURBATION,⚠🚍 Ligne 6421 - vendredi 18 décembre 2026,2026-12-18 16:18,2026-12-18 20:00
+2026-12-18 16:55:19,02371e41-f860-46ed-955a-211fd5d6c6b9,C00261,1621,bus,perturbé,PERTURBATION,Ligne 1621 - Vendredi 18 décembre 2026,2026-12-16 11:36,2026-12-18 23:59
+2026-12-18 16:55:19,04603782-fcf6-4e56-b0ac-0bd8a956e0b6,C01806,3702,bus,perturbé,PERTURBATION,Terminus ligne 3702 rue Gaillardon,2026-06-09 15:00,2027-12-31 17:00
+2026-12-18 16:55:19,0496944c-bea4-40b8-ae1b-b4fd6d975eda,C00882,3605,bus,perturbé,PERTURBATION,Rue du Pré Rigot - le Mée sur Seine -> Melun,2026-11-16 04:00,2027-06-30 23:00
+2026-12-18 16:55:19,0496944c-bea4-40b8-ae1b-b4fd6d975eda,C02283,3657,bus,perturbé,PERTURBATION,Rue du Pré Rigot - le Mée sur Seine -> Melun,2026-11-16 04:00,2027-06-30 23:00
+2026-12-18 16:55:19,06048c9a-f9dd-43f0-a81a-3abaf87f84e6,C01549,702,bus,perturbé,PERTURBATION,Terres d'Envol - Ligne 702 - Travaux,2026-08-28 12:00,2027-03-01 01:00
+2026-12-18 16:55:19,069e3b58-a100-4652-a91d-931c8ac359f7,C02537,6515,bus,perturbé,PERTURBATION,⚠🚍 Ligne 6515 - vendredi 18 décembre 2026,2026-12-18 15:50,2026-12-18 21:00
+2026-12-18 16:55:19,0755a993-397f-4907-a3cf-28767012b1fb,C01624,4244,bus,perturbé,TRAVAUX,"⚠️🚍 #InfoTrafic - Lignes 4214, 4244 – Du lundi 30 novembre 2026 jusqu'à la fin des travaux",2026-11-30 00:00,2027-01-01 23:59
+2026-12-18 16:55:19,0755a993-397f-4907-a3cf-28767012b1fb,C01627,4214,bus,perturbé,TRAVAUX,"⚠️🚍 #InfoTrafic - Lignes 4214, 4244 – Du lundi 30 novembre 2026 jusqu'à la fin des travaux",2026-11-30 00:00,2027-01-01 23:59
+2026-12-18 16:55:19,07b91fb0-30c8-49c2-a68c-38e300a311a6,C01571,5154,bus,perturbé,TRAVAUX,Travaux : L'arrêt Rond-point Châteaufort est déplacé temporairement à l'arrêt La perruche uniquement en direction de la gare de Saint-Quentin-en-Yvelines.,2026-10-19 05:00,2027-07-31 23:59
+2026-12-18 16:55:19,07b91fb0-30c8-49c2-a68c-38e300a311a6,C02201,9111,bus,perturbé,TRAVAUX,Travaux : L'arrêt Rond-point Châteaufort est déplacé temporairement à l'arrêt La perruche uniquement en direction de la gare de Saint-Quentin-en-Yvelines.,2026-10-19 05:00,2027-07-31 23:59
+2026-12-18 16:55:19,08549bbf-1212-4e83-b86e-56a8f37a8889,C02144,6427,bus,perturbé,PERTURBATION,⚠🚍 Ligne 6427 - vendredi 18 décembre 2026,2026-12-18 14:27,2026-12-18 20:30
+2026-12-18 16:55:19,08e4ab65-c025-4a57-bee3-0243195a42ba,C01714,4240,bus,perturbé,PERTURBATION,⚠️🚍#InfoTrafic - Ligne 4240 - Samedi 19 décembre 2026 - A partir de 07h00.,2026-12-17 11:08,2026-12-20 01:59
+2026-12-18 16:55:19,0904ae82-996c-4fe6-a470-2805ff7af2c1,C00550,3121,bus,perturbé,PERTURBATION,⚠🚍 Ligne 3121 - vendredi 18 décembre 2026,2026-12-18 16:09,2026-12-18 20:00
+2026-12-18 16:55:19,0a61fbd8-e7e9-484f-a8f0-a16beedb7037,C00309,6464,bus,perturbé,PERTURBATION,"⚠🚍 Ligne 6464, 6466 - du lundi 16 novembre au vendredi 18 décembre 2026",2026-11-21 00:00,2026-12-19 02:00
+2026-12-18 16:55:19,0a61fbd8-e7e9-484f-a8f0-a16beedb7037,C00311,6466,bus,perturbé,PERTURBATION,"⚠🚍 Ligne 6464, 6466 - du lundi 16 novembre au vendredi 18 décembre 2026",2026-11-21 00:00,2026-12-19 02:00
+2026-12-18 16:55:19,0d129169-5e72-4b45-870c-a836ba5c91fa,C00875,3604,bus,perturbé,PERTURBATION,Melun_arrêt Thiers Pouillot Supprimé,2026-09-22 04:00,2026-12-31 23:00
+2026-12-18 16:55:19,0d129169-5e72-4b45-870c-a836ba5c91fa,C00881,3601,bus,perturbé,PERTURBATION,Melun_arrêt Thiers Pouillot Supprimé,2026-09-22 04:00,2026-12-31 23:00
+2026-12-18 16:55:19,0d4ebb75-d3f6-45ca-8239-d138b04e20f7,C01386,3B,metro,perturbé,PERTURBATION,Métro 3B : Incident d'exploitation - Trafic perturbé,2026-12-18 13:40,2026-12-19 04:30
+2026-12-18 16:55:19,0f11aa16-a464-454d-8f94-f9ef4a4947b7,C00281,6503,bus,perturbé,TRAVAUX,"⚠️🚍#Infotrafic - Lignes 6501, 6502, 6503, 6505, 6536 - A partir du 22 septembre 2026",2026-09-22 07:53,2027-03-31 23:59
+2026-12-18 16:55:19,0f11aa16-a464-454d-8f94-f9ef4a4947b7,C00285,6536,bus,perturbé,TRAVAUX,"⚠️🚍#Infotrafic - Lignes 6501, 6502, 6503, 6505, 6536 - A partir du 22 septembre 2026",2026-09-22 07:53,2027-03-31 23:59
+2026-12-18 16:55:19,0f11aa16-a464-454d-8f94-f9ef4a4947b7,C02565,6501,bus,perturbé,TRAVAUX,"⚠️🚍#Infotrafic - Lignes 6501, 6502, 6503, 6505, 6536 - A partir du 22 septembre 2026",2026-09-22 07:53,2027-03-31 23:59
+2026-12-18 16:55:19,0f11aa16-a464-454d-8f94-f9ef4a4947b7,C02566,6502,bus,perturbé,TRAVAUX,"⚠️🚍#Infotrafic - Lignes 6501, 6502, 6503, 6505, 6536 - A partir du 22 septembre 2026",2026-09-22 07:53,2027-03-31 23:59
+2026-12-18 16:55:19,0f11aa16-a464-454d-8f94-f9ef4a4947b7,C02567,6505,bus,perturbé,TRAVAUX,"⚠️🚍#Infotrafic - Lignes 6501, 6502, 6503, 6505, 6536 - A partir du 22 septembre 2026",2026-09-22 07:53,2027-03-31 23:59
+2026-12-18 16:55:19,102a497f-b0da-4d77-ba38-900f708553a1,C02725,9112,bus,perturbé,PERTURBATION,⚠️🚍#InfoTrafic - Ligne 9112 - Du 24 avril 2026 jusqu’à la fin des travaux,2026-04-24 16:48,2027-01-01 20:00
+2026-12-18 16:55:19,1207bbab-ba89-45a9-a5b8-2388b6477d8b,C00796,3403,bus,perturbé,PERTURBATION,Arrêt Paul Jozon : info desserte janvier 2027,2026-12-15 16:00,2027-01-31 23:00
+2026-12-18 16:55:19,1207bbab-ba89-45a9-a5b8-2388b6477d8b,C01947,3408,bus,perturbé,PERTURBATION,Arrêt Paul Jozon : info desserte janvier 2027,2026-12-15 16:00,2027-01-31 23:00
+2026-12-18 16:55:19,1207bbab-ba89-45a9-a5b8-2388b6477d8b,C02721,3418,bus,perturbé,PERTURBATION,Arrêt Paul Jozon : info desserte janvier 2027,2026-12-15 16:00,2027-01-31 23:00
+2026-12-18 16:55:19,12631641-3d34-40ee-aecb-84998aa6b0d2,C02884,3650,bus,perturbé,PERTURBATION,Arrêt Rue de l'Industrie déplacé,2026-10-02 16:00,2028-10-05 20:00
+2026-12-18 16:55:19,12d6dc81-940b-4f3a-a776-9bc0be16637f,C01482,6227,bus,perturbé,PERTURBATION,Bus 6227_Albert 1er Rueil Ville_4 déc au 18 dec 26,2026-12-04 05:00,2026-12-18 23:59
+2026-12-18 16:55:19,13baaef1-6ccd-4864-a69f-ec8fe2569012,C01527,5104,bus,perturbé,PERTURBATION,📆 18/12/2026,2026-12-18 14:48,2026-12-18 20:59
+2026-12-18 16:55:19,13efc3d0-f217-4a76-9ff1-ea0051670afb,C00982,4403,bus,perturbé,PERTURBATION,Travaux Rue Reverseleux à Etampes,2026-08-01 04:00,2027-01-19 23:00
+2026-12-18 16:55:19,13efc3d0-f217-4a76-9ff1-ea0051670afb,C00983,4405,bus,perturbé,PERTURBATION,Travaux Rue Reverseleux à Etampes,2026-08-01 04:00,2027-01-19 23:00
+2026-12-18 16:55:19,13efc3d0-f217-4a76-9ff1-ea0051670afb,C02057,4406,bus,perturbé,PERTURBATION,Travaux Rue Reverseleux à Etampes,2026-08-01 04:00,2027-01-19 23:00
+2026-12-18 16:55:19,17279158-aaea-4366-b9d3-2979b279b52b,C00669,4280,bus,perturbé,TRAVAUX,⚠️🚍 #InfoTrafic - Ligne 4280 – A partir du mercredi 30 septembre 2026 jusqu’à la fin des travaux,2026-09-30 17:23,2026-12-31 23:59
+2026-12-18 16:55:19,17ea1b9e-afb6-42ac-a378-be6a71b6a4cd,C02518,3112,bus,perturbé,PERTURBATION,⚠🚍 Ligne 3112 - jeudi 17 décembre 2026,2026-12-17 18:05,2026-12-18 20:00
+2026-12-18 16:55:19,1842047a-132b-4bcc-8996-26a46b08257a,C00632,2234,bus,perturbé,PERTURBATION,MLV-L2234 Tvx cours du Danube du 14 au 18-12-26,2026-12-14 08:00,2026-12-18 17:00
+2026-12-18 16:55:19,192644b8-6387-45ee-a0a6-e44a2f98643c,C01234,234,bus,perturbé,PERTURBATION,Bus 234 - travaux sur la chaussée : service perturbé du 18/12 au 08/01,2026-12-18 04:00,2027-01-08 02:00
+2026-12-18 16:55:19,192eb583-59a8-46e5-8db9-e85187678ff6,C00927,2340,bus,perturbé,PERTURBATION,Travaux - Arrêts Vernelle reportés,2026-11-02 00:01,2026-12-18 23:59
+2026-12-18 16:55:19,192eb583-59a8-46e5-8db9-e85187678ff6,C00939,2354,bus,perturbé,PERTURBATION,Travaux - Arrêts Vernelle reportés,2026-11-02 00:01,2026-12-18 23:59
+2026-12-18 16:55:19,1bcc0f41-b7b7-4614-85a7-f88742e9c926,C01134,105,bus,perturbé,PERTURBATION,Arrêts non desservis direction Pavillons-sous-Bois,2026-04-30 22:00,2028-04-06 23:00
+2026-12-18 16:55:19,1c5b1480-7378-4aa3-bd2a-f9cbfd298c3a,C00161,6306,bus,perturbé,PERTURBATION,Travaux - ligne 6306 - du 30/11/26 au 18/12/2026,2026-10-30 04:00,2026-12-18 23:00
+2026-12-18 16:55:19,1c64d7b2-5c3f-430d-84a2-8734b8b7cc74,C00261,1621,bus,perturbé,TRAVAUX,⚠️🚍 Ligne 1621 -  Du lundi 5 octobre 2026 jusqu'à la fin des travaux,2026-09-17 07:30,2027-01-08 23:59
+2026-12-18 16:55:19,1e5860f1-a3e4-4972-8037-1f6c4c6e6965,C02267,T'bus 3,bus,perturbé,PERTURBATION,Terres d'Envol - Ligne T'BUS 3 - Travaux,2026-12-07 00:00,2026-12-19 00:00
+2026-12-18 16:55:19,1f44dd62-2b03-4e8b-ade3-68fb8b595c22,C00498,5363,bus,perturbé,PERTURBATION,Changement des Horaires de la ligne 5363,2026-09-09 10:00,2027-01-30 00:00
+2026-12-18 16:55:19,20d98213-56cf-4f65-8dd0-dd08c073b1ac,C00485,1520,bus,perturbé,PERTURBATION,Montmorency_ Perturbation _ Ligne 1520 & TàD,2026-12-10 06:00,2026-12-21 18:00
+2026-12-18 16:55:19,20d98213-56cf-4f65-8dd0-dd08c073b1ac,C02422,TàD,bus,perturbé,PERTURBATION,Montmorency_ Perturbation _ Ligne 1520 & TàD,2026-12-10 06:00,2026-12-21 18:00
+2026-12-18 16:55:19,240384c7-5bce-4beb-8911-1d752dc86f1e,C02567,6505,bus,perturbé,TRAVAUX,⚠🚍 Ligne 6505 - A partir du lundi 19 octobre 2026,2026-10-17 00:00,2027-06-01 23:59
+2026-12-18 16:55:19,24bd2fa0-62f4-11f0-a39e-0a58a9feac02,C02239,6246,bus,perturbé,PERTURBATION,Bus 6246 et 6287_du 28-7/2025  au 30/6/2027,2025-07-28 05:00,2027-06-30 23:59
+2026-12-18 16:55:19,258ed543-1fae-4af9-9d95-c734f119045b,C00181,5230,bus,perturbé,PERTURBATION,Travaux Emancé 5230 changement de tracé,2026-11-02 03:00,2027-12-31 22:00
+2026-12-18 16:55:19,2b01703f-be72-49c9-9490-dc8130c4127d,C00012,3107,bus,perturbé,PERTURBATION,⚠🚍 Ligne 3107 - jeudi 17 décembre 2026,2026-12-17 18:02,2026-12-18 20:00
+2026-12-18 16:55:19,2b09e45a-e112-4f9a-b960-840c901a6f8e,C02107,3137,bus,perturbé,PERTURBATION,⚠🚍 Ligne 3137 - jeudi 17 décembre 2026,2026-12-17 17:42,2026-12-18 20:00
+2026-12-18 16:55:19,2b8d90db-f7f8-41e3-b788-124cb5c1e119,C02155,4615,bus,perturbé,TRAVAUX,4615 - Travaux av. du Pr. Salvador Allende à Massy (du 26/10/26 au 30/06/27),2026-10-23 15:52,2027-06-30 23:59
+2026-12-18 16:55:19,2be11e04-437f-411f-8072-f0d060d5dfc4,C02149,6417,bus,perturbé,PERTURBATION,⚠🚍 Ligne 6417 - vendredi 18 décembre 2026,2026-12-18 14:31,2026-12-18 20:30
+2026-12-18 16:55:19,2d6fcae0-b89e-11f0-9ae7-0a58a9feac02,C01278,310,bus,perturbé,PERTURBATION,⚠️🚍#Infotrafic - Ligne 310 - Du 22 septembre 2025 au 8 janvier 2027,2025-11-03 11:08,2027-01-08 23:59
+2026-12-18 16:55:19,2f1e6d4d-ceed-455f-bf60-6fca2a329296,C01574,602,bus,perturbé,PERTURBATION,⚠🚍 Ligne 602 - vendredi 18 décembre 2026,2026-12-18 16:43,2026-12-18 20:00
+2026-12-18 16:55:19,2ff24373-961c-4aa3-8cb9-1d3f524f3019,C01110,75,bus,perturbé,PERTURBATION,Bus 75 - travaux aux abords des points d'arrêts : service perturbé du 14/09 au 01/07,2026-09-14 04:00,2027-07-01 02:00
+2026-12-18 16:55:19,3051de6f-8291-49eb-9a25-45e3529181ee,C02519,3113,bus,perturbé,PERTURBATION,⚠🚍 Ligne 3113 - jeudi 17 décembre 2026,2026-12-17 18:07,2026-12-18 20:00
+2026-12-18 16:55:19,30520a0e-dcf7-4ce0-907c-cd47b664b7e5,C01870,5115,bus,perturbé,PERTURBATION,📆 18/12/2026,2026-12-18 14:14,2026-12-18 20:59
+2026-12-18 16:55:19,317fad40-5f39-4cd8-a376-fb4ac7587cc4,C01433,TàD,bus,perturbé,PERTURBATION,"⚠️🚍Ligne 1627, TàD - Du mardi 27 octobre 2026 jusqu’à la fin des travaux de 21h00 à 05h00",2026-10-27 15:42,2027-01-31 23:59
+2026-12-18 16:55:19,317fad40-5f39-4cd8-a376-fb4ac7587cc4,C02059,1627,bus,perturbé,PERTURBATION,"⚠️🚍Ligne 1627, TàD - Du mardi 27 octobre 2026 jusqu’à la fin des travaux de 21h00 à 05h00",2026-10-27 15:42,2027-01-31 23:59
+2026-12-18 16:55:19,3249b551-d1e8-4d18-be20-c2f73f0fe8f5,C00556,435,bus,perturbé,PERTURBATION,BUS 435 : TRAVAUX AVENUE CHARLES DE GAULLE A SUCY,2026-12-18 15:40,2027-12-26 23:00
+2026-12-18 16:55:19,343df261-4409-4278-bc9b-cb259b1bee9d,C00879,3602,bus,perturbé,PERTURBATION,Melun - Déviation Avenue Thiers,2026-12-16 01:00,2027-03-31 23:00
+2026-12-18 16:55:19,343df261-4409-4278-bc9b-cb259b1bee9d,C00883,3606,bus,perturbé,PERTURBATION,Melun - Déviation Avenue Thiers,2026-12-16 01:00,2027-03-31 23:00
+2026-12-18 16:55:19,34bba7ab-33dd-4784-9e64-adb195151666,C02142,6434,bus,perturbé,PERTURBATION,⚠🚍 Ligne 6434 - vendredi 18 décembre 2026,2026-12-18 16:29,2026-12-18 20:00
+2026-12-18 16:55:19,3652a8c0-44d8-4335-b5b8-7e6940c51579,C02070,2411,bus,perturbé,PERTURBATION,BOULEURS-Travaux Pont RD33,2026-10-26 01:00,2026-12-18 23:00
+2026-12-18 16:55:19,3697a65c-d286-4509-92b1-da3a8b25b0f2,C00789,3441,bus,perturbé,PERTURBATION,Perturbations sur votre ligne,2026-11-02 17:00,2026-12-31 23:00
+2026-12-18 16:55:19,37824903-0464-4ea2-94e0-88dd2703b96a,C02455,2280,bus,perturbé,PERTURBATION,MLV-L2280 travaux RD10P à St-Thibault des Vignes,2026-11-02 07:00,2027-02-12 19:00
+2026-12-18 16:55:19,378d830e-e6ac-410b-98d8-87f3ddd5ca0b,C00837,3751,bus,perturbé,PERTURBATION,Réau-Travaux RD57,2026-09-14 03:00,2027-02-28 17:00
+2026-12-18 16:55:19,397421f1-7f76-4645-b0c7-c206b3c140f0,C01575,603,bus,perturbé,PERTURBATION,⚠🚍 Ligne 603 - vendredi 18 décembre 2026,2026-12-18 16:40,2026-12-18 20:00
+2026-12-18 16:55:19,3d5713d8-aa72-4a8f-9d10-5fecb7ac4445,C00426,7818,bus,perturbé,TRAVAUX,Travaux :L'arrêt Lavoir est déplacé 100mètres vers Allée du Château et l'arrêt Haut Village est reporté vers la Route de Marcq jusqu'au 28 février 2027.,2026-08-05 16:24,2027-02-28 23:59
+2026-12-18 16:55:19,3d5713d8-aa72-4a8f-9d10-5fecb7ac4445,C02637,5234,bus,perturbé,TRAVAUX,Travaux :L'arrêt Lavoir est déplacé 100mètres vers Allée du Château et l'arrêt Haut Village est reporté vers la Route de Marcq jusqu'au 28 février 2027.,2026-08-05 16:24,2027-02-28 23:59
+2026-12-18 16:55:19,3d6244b8-c261-4690-bdcd-76326c4872f2,C00386,4230,bus,perturbé,TRAVAUX,"⚠️🚍#InfoTrafic - Lignes 4230, 4231, 4134 - Samedi 19 décembre 2026",2026-12-17 11:03,2026-12-20 01:59
+2026-12-18 16:55:19,3d6244b8-c261-4690-bdcd-76326c4872f2,C00985,4231,bus,perturbé,TRAVAUX,"⚠️🚍#InfoTrafic - Lignes 4230, 4231, 4134 - Samedi 19 décembre 2026",2026-12-17 11:03,2026-12-20 01:59
+2026-12-18 16:55:19,3d6244b8-c261-4690-bdcd-76326c4872f2,C02878,4234,bus,perturbé,TRAVAUX,"⚠️🚍#InfoTrafic - Lignes 4230, 4231, 4134 - Samedi 19 décembre 2026",2026-12-17 11:03,2026-12-20 01:59
+2026-12-18 16:55:19,3e7287d6-8f35-43ec-aed3-9986f8c2c29d,C01581,613,bus,perturbé,PERTURBATION,⚠🚍 Ligne 613 - vendredi 18 décembre 2026,2026-12-18 16:38,2026-12-18 20:00
+2026-12-18 16:55:19,3f5c240e-e002-4453-9e4a-c1ec68d1434e,C00661,7720,bus,perturbé,PERTURBATION,tilleuls   Meaux,2026-12-18 16:45,2026-12-18 17:20
+2026-12-18 16:55:19,4202a1c3-7d09-4c4b-94ee-2b8816916505,C02732,T14,tram,perturbé,PERTURBATION,Tramway T14 : Trafic ralenti sur toute la ligne,2026-12-18 16:35,2026-12-18 18:00
+2026-12-18 16:55:19,430ed1fc-2ad1-4801-9a5a-39a1c213e0b0,C00876,3609,bus,perturbé,PERTURBATION,Rue du Pré Rigot - le Mée sur Seine -> Foch 11 nov,2026-11-16 04:00,2027-06-30 23:00
+2026-12-18 16:55:19,430ed1fc-2ad1-4801-9a5a-39a1c213e0b0,C00883,3606,bus,perturbé,PERTURBATION,Rue du Pré Rigot - le Mée sur Seine -> Foch 11 nov,2026-11-16 04:00,2027-06-30 23:00
+2026-12-18 16:55:19,43f4646b-5f7f-452b-8628-6444dda588ca,C01983,5235,bus,perturbé,PERTURBATION,ligne 5235/5240 et TàD Travaux,2026-07-20 01:00,2027-01-29 23:00
+2026-12-18 16:55:19,43f4646b-5f7f-452b-8628-6444dda588ca,C01985,5240,bus,perturbé,PERTURBATION,ligne 5235/5240 et TàD Travaux,2026-07-20 01:00,2027-01-29 23:00
+2026-12-18 16:55:19,4435b5b2-de67-4ecb-9e7d-d06bbde5e1de,C00818,3431,bus,perturbé,PERTURBATION,Travaux sur votre ligne,2026-11-11 07:00,2026-12-19 23:00
+2026-12-18 16:55:19,462a5e4c-ebc0-4138-899c-fd91c22095d0,C01210,189,bus,perturbé,PERTURBATION,"Bus N62, 189, 394 - travaux aux abords des points d'arrêts : arrêt reporté du 26/08 au 01/04",2026-08-26 04:00,2027-04-01 02:00
+2026-12-18 16:55:19,462a5e4c-ebc0-4138-899c-fd91c22095d0,C01319,394,bus,perturbé,PERTURBATION,"Bus N62, 189, 394 - travaux aux abords des points d'arrêts : arrêt reporté du 26/08 au 01/04",2026-08-26 04:00,2027-04-01 02:00
+2026-12-18 16:55:19,462a5e4c-ebc0-4138-899c-fd91c22095d0,C01403,N62,bus,perturbé,PERTURBATION,"Bus N62, 189, 394 - travaux aux abords des points d'arrêts : arrêt reporté du 26/08 au 01/04",2026-08-26 04:00,2027-04-01 02:00
+2026-12-18 16:55:19,49616540-a087-42b9-bbcf-593062bbfe0e,C00819,3503,bus,perturbé,PERTURBATION,"Arrêt ""Eglise"" Moncourt-Fromonville 9/11/2026",2026-11-09 13:26,2027-01-04 23:00
+2026-12-18 16:55:19,49616540-a087-42b9-bbcf-593062bbfe0e,C00830,3536,bus,perturbé,PERTURBATION,"Arrêt ""Eglise"" Moncourt-Fromonville 9/11/2026",2026-11-09 13:26,2027-01-04 23:00
+2026-12-18 16:55:19,496eadb0-d362-435b-b78e-116368368039,C00106,6521,bus,perturbé,TRAVAUX,⚠🚍#InfoTrafic - Ligne 6521 - Du 05 novembre au 18 décembre 2026,2026-11-04 10:13,2026-12-18 23:59
+2026-12-18 16:55:19,497e39fc-90dd-485c-ad63-7b00ecb32bad,C00552,431,bus,perturbé,PERTURBATION,BUS 431 434 435 : TRAVAUX RUE M BERTEAUX SUCY,2026-10-13 14:00,2027-07-23 17:00
+2026-12-18 16:55:19,497e39fc-90dd-485c-ad63-7b00ecb32bad,C00555,434,bus,perturbé,PERTURBATION,BUS 431 434 435 : TRAVAUX RUE M BERTEAUX SUCY,2026-10-13 14:00,2027-07-23 17:00
+2026-12-18 16:55:19,497e39fc-90dd-485c-ad63-7b00ecb32bad,C00556,435,bus,perturbé,PERTURBATION,BUS 431 434 435 : TRAVAUX RUE M BERTEAUX SUCY,2026-10-13 14:00,2027-07-23 17:00
+2026-12-18 16:55:19,4a0ae6fd-01c7-445c-ae40-c2f3c16d27a4,C00048,6140,bus,perturbé,PERTURBATION,⚠🚍 Ligne 6140 - vendredi 18 décembre 2026,2026-12-18 16:22,2026-12-18 20:30
+2026-12-18 16:55:19,4aff5211-ae0e-4ece-ace5-dab20214da4f,C00606,1303,bus,perturbé,TRAVAUX,⚠🚍#InfoTrafic - Ligne 1303 - Du lundi 14 septembre jusqu'à la fin des travaux,2026-09-14 06:00,2026-12-31 23:59
+2026-12-18 16:55:19,4b468d90-4ee2-4f0d-89d2-fd2669b9c4d5,C00602,4120,bus,perturbé,TRAVAUX,⚠️🚍#InfoTrafic - Ligne 4120 - Du 1er septembre 2026 au 31 décembre 2027,2026-08-30 14:33,2028-01-01 20:00
+2026-12-18 16:55:19,4bb3d409-4221-4159-9bdd-873c1310e7c5,C00887,3612,bus,perturbé,PERTURBATION,Melun - Fermeture Eugène Gonon,2026-10-26 04:00,2027-03-31 23:55
+2026-12-18 16:55:19,4bd8a293-52d9-47da-86fe-af8ed19972f1,C00376,4116,bus,perturbé,PERTURBATION,⚠️🚍#Infotrafic - Ligne 4116 - A partir du mercredi 18 novembre 2026 jusqu'à nouvel ordre,2026-11-18 10:37,2027-01-31 23:59
+2026-12-18 16:55:19,50f859fa-991f-4c52-b0bf-853f14980658,C00137,5211,bus,perturbé,PERTURBATION,travaux Saint-Germain en laye - 5211,2026-11-03 05:00,2026-12-18 22:00
+2026-12-18 16:55:19,51b7c40e-6551-4cda-af1a-b81c926d9f8c,C00599,4135,bus,perturbé,PERTURBATION,⚠🚍 Ligne 4135 - vendredi 18 décembre 2026,2026-12-18 12:52,2026-12-18 20:00
+2026-12-18 16:55:19,51f9908a-0426-11f0-8747-0a58a9feac02,C02491,Soir,bus,perturbé,PERTURBATION,Fonctionnement du bus de soirée,2025-03-18 19:20,2030-07-31 23:00
+2026-12-18 16:55:19,532b78b0-1b34-43aa-956c-504253243b4e,C00887,3612,bus,perturbé,PERTURBATION,Melun - Travaux avenue de la libération,2026-11-23 04:00,2027-02-19 23:00
+2026-12-18 16:55:19,53e46903-5bff-419f-b161-dfae0811f667,C00007,282,bus,perturbé,PERTURBATION,⚠🚍Ligne 282 - 24 septembre 2026 au 29 janvier 2027 : 8 Mai 1945 reporté.,2026-09-24 09:17,2027-01-30 02:00
+2026-12-18 16:55:19,55dfcecc-6460-427e-8c05-e5a6a392d444,C00365,4160,bus,perturbé,TRAVAUX,⚠️🚍#Infotrafic - Ligne 4160 - A partir du mercredi 18 novembre 2026 jusqu'à nouvel ordre,2026-11-19 08:29,2026-12-31 23:59
+2026-12-18 16:55:19,56ae264a-9b9b-482e-88a1-ec063be24e56,C00838,3755,bus,perturbé,PERTURBATION,Réau-Travaux RD57,2026-09-14 03:00,2027-02-28 17:00
+2026-12-18 16:55:19,56ae264a-9b9b-482e-88a1-ec063be24e56,C00839,3754,bus,perturbé,PERTURBATION,Réau-Travaux RD57,2026-09-14 03:00,2027-02-28 17:00
+2026-12-18 16:55:19,5844e62a-0aea-4190-bf5f-31474d2ae70d,C00669,4280,bus,perturbé,TRAVAUX,⚠️🚍#InfoTrafic - Ligne 4280 - A partir du mercredi 1er juillet 2026.  Jusqu’à la fin des travaux (trajet S6 du matin et de l’après-midi),2026-07-01 13:15,2026-12-31 20:00
+2026-12-18 16:55:19,5893b9d1-abce-4adb-b261-9666112b3f85,C01738,K,train,perturbé,PERTURBATION,Ligne K : du 14 au 18/12 - horaires modifiés à partir de 20h,2026-12-14 04:30,2026-12-18 23:30
+2026-12-18 16:55:19,589fdd6f-466c-4a14-99ef-e6dc0542e3ad,C00017,3118,bus,perturbé,PERTURBATION,"⚠🚍 Lignes N142, 3115, 3118 - du lundi 2 novembre 2026 jusqu'à la fin des travaux",2026-11-02 11:32,2027-01-31 23:59
+2026-12-18 16:55:19,589fdd6f-466c-4a14-99ef-e6dc0542e3ad,C00020,3115,bus,perturbé,PERTURBATION,"⚠🚍 Lignes N142, 3115, 3118 - du lundi 2 novembre 2026 jusqu'à la fin des travaux",2026-11-02 11:32,2027-01-31 23:59
+2026-12-18 16:55:19,589fdd6f-466c-4a14-99ef-e6dc0542e3ad,C01640,N142,bus,perturbé,PERTURBATION,"⚠🚍 Lignes N142, 3115, 3118 - du lundi 2 novembre 2026 jusqu'à la fin des travaux",2026-11-02 11:32,2027-01-31 23:59
+2026-12-18 16:55:19,58f1fce1-3a90-4fc9-84de-6ecf5b84359b,C00154,6321,bus,perturbé,PERTURBATION,Travaux - ligne 6321 - du 14/11/26 au 18/12/26,2026-11-14 04:00,2026-12-18 23:00
+2026-12-18 16:55:19,58fce2ef-3db9-4103-a0cd-0700232a3418,C00815,34,bus,perturbé,PERTURBATION,TRAVAUX - jusqu'au 18/12/2026  - EXP34,2026-11-16 15:12,2027-01-29 23:00
+2026-12-18 16:55:19,59a051ed-ae61-46d5-822f-53a39eadefb6,C01785,1110,bus,perturbé,PERTURBATION,Travaux à Génicourt,2026-11-02 00:00,2026-12-31 23:00
+2026-12-18 16:55:19,59a051ed-ae61-46d5-822f-53a39eadefb6,C01786,1112,bus,perturbé,PERTURBATION,Travaux à Génicourt,2026-11-02 00:00,2026-12-31 23:00
+2026-12-18 16:55:19,59a051ed-ae61-46d5-822f-53a39eadefb6,C01789,1134,bus,perturbé,PERTURBATION,Travaux à Génicourt,2026-11-02 00:00,2026-12-31 23:00
+2026-12-18 16:55:19,59f47976-0de1-4b78-aa10-c7b6b600ec32,C01669,3705,bus,perturbé,PERTURBATION,Cesson -Travaux rue de la Maison Blanche,2026-11-10 16:00,2026-12-31 17:00
+2026-12-18 16:55:19,5a8dbecc-cbd8-42cd-996b-501ebb3c369d,C02540,6519,bus,perturbé,PERTURBATION,"⚠🚍 Lignes 6519, L112, L114 - Jusqu'à la fin des travaux",2026-11-16 16:39,2028-02-01 02:00
+2026-12-18 16:55:19,5bcbf901-250e-414a-b240-54596afad125,C00882,3605,bus,perturbé,PERTURBATION,Ligne 3605 - changement d'horaires,2026-11-16 04:00,2026-12-31 23:30
+2026-12-18 16:55:19,5cfa6fca-1803-43ac-8d26-f662eaa8d4f7,C01482,6227,bus,perturbé,PERTURBATION,Bus 6227_Tx Aménagement T1_27 oct au 18 déc 2026,2026-10-27 05:00,2026-12-18 23:59
+2026-12-18 16:55:19,5e768d92-50cd-4da0-85c6-908d3c5b423d,C00330,6404,bus,perturbé,PERTURBATION,⚠🚍 Ligne 6404 - vendredi 18 décembre 2026,2026-12-18 14:21,2026-12-18 20:00
+2026-12-18 16:55:19,5ead4244-0225-4a7f-85a5-6125845545ce,C01531,5106,bus,perturbé,PERTURBATION,📆 18/12/2026,2026-12-18 12:35,2026-12-18 20:59
+2026-12-18 16:55:19,5ee43ae7-e127-4b26-a18c-bc2d7051037b,C01739,J,train,perturbé,PERTURBATION,Ligne J: adaptation de l’offre de transport,2026-12-18 03:00,2027-01-03 03:00
+2026-12-18 16:55:19,5fc70b5e-f077-4d5e-bea7-b1fce1978957,C02702,2161,bus,perturbé,TRAVAUX,⚠️🚍#InfoTrafic - Ligne 2161 - Du 1er septembre 2026 jusqu’à la fin des travaux,2026-09-02 11:29,2026-12-31 23:59
+2026-12-18 16:55:19,60881944-1ea8-494b-b0e1-f1db013a3dee,C01476,6428,bus,perturbé,PERTURBATION,⚠🚍#InfoTrafic - Ligne 6428 - À partir du 28 septembre 2026 jusqu’à fin des travaux,2026-09-26 09:00,2026-12-31 23:59
+2026-12-18 16:55:19,6305a58a-ce21-444d-a67c-b5406ea16717,C00297,6403,bus,perturbé,PERTURBATION,⚠🚍 Ligne 6403 - vendredi 18 décembre 2026,2026-12-17 17:00,2026-12-18 20:00
+2026-12-18 16:55:19,6517e43c-ea11-4e5c-abe9-c473a5d6e1b2,C01659,1301,bus,perturbé,PERTURBATION,"⚠️🚍 Lignes 1301, 1302 - Modification des horaires",2026-10-01 19:25,2027-01-03 23:59
+2026-12-18 16:55:19,6517e43c-ea11-4e5c-abe9-c473a5d6e1b2,C01660,1302,bus,perturbé,PERTURBATION,"⚠️🚍 Lignes 1301, 1302 - Modification des horaires",2026-10-01 19:25,2027-01-03 23:59
+2026-12-18 16:55:19,655fd1c9-e844-403a-96b7-40ac20509668,C00007,282,bus,perturbé,PERTURBATION,⚠🚍 Ligne 282 - jeudi 27 août 2026,2026-08-27 03:00,2027-01-29 00:00
+2026-12-18 16:55:19,65bfa83b-6523-47c6-afdd-c3d2a32ae701,C00009,3103,bus,perturbé,PERTURBATION,⚠️🚍#InfoTrafic - Ligne 3103 - Du mardi 10 novembre 2026 jusqu'à nouvel ordre,2026-11-10 10:17,2026-12-31 23:59
+2026-12-18 16:55:19,668df462-18ee-4f51-9adc-972c94626169,C00669,4280,bus,perturbé,TRAVAUX,⚠️🚍#InfoTrafic - Ligne 4280 - A partir du mercredi 1er juillet 2026.  Jusqu’à la fin des travaux (trajet S55),2026-07-01 13:23,2026-12-31 20:00
+2026-12-18 16:55:19,6781f852-534f-4b5d-9f26-a4927ad9a3b2,C02216,5123,bus,perturbé,PERTURBATION,📆 18/12/2026,2026-12-18 12:38,2026-12-18 20:59
+2026-12-18 16:55:19,679aa7aa-36c7-40dd-b227-bba9d63061b0,C00923,2421,bus,perturbé,PERTURBATION,BUSSIERES Rue de la Mairie fermée à la circulation,2025-09-15 13:00,2027-01-29 23:00
+2026-12-18 16:55:19,679aa7aa-36c7-40dd-b227-bba9d63061b0,C02160,2482,bus,perturbé,PERTURBATION,BUSSIERES Rue de la Mairie fermée à la circulation,2025-09-15 13:00,2027-01-29 23:00
+2026-12-18 16:55:19,67a38035-74e4-48aa-881d-be94d7f869b8,C00948,2317,bus,perturbé,PERTURBATION,Meaux  Guillaume  apollinaire,2026-12-18 16:20,2026-12-18 17:15
+2026-12-18 16:55:19,68089a34-e2a5-4797-97ff-16108ba4b3f6,C00803,3106,bus,perturbé,TRAVAUX,"⚠️🚍#Infotrafic - Lignes 3106, 3124, 3130, 3137 - Du 02 juillet 2026 jusqu’à la fin des travaux",2026-06-30 14:20,2026-12-31 20:00
+2026-12-18 16:55:19,68089a34-e2a5-4797-97ff-16108ba4b3f6,C01045,3124,bus,perturbé,TRAVAUX,"⚠️🚍#Infotrafic - Lignes 3106, 3124, 3130, 3137 - Du 02 juillet 2026 jusqu’à la fin des travaux",2026-06-30 14:20,2026-12-31 20:00
+2026-12-18 16:55:19,68089a34-e2a5-4797-97ff-16108ba4b3f6,C02107,3137,bus,perturbé,TRAVAUX,"⚠️🚍#Infotrafic - Lignes 3106, 3124, 3130, 3137 - Du 02 juillet 2026 jusqu’à la fin des travaux",2026-06-30 14:20,2026-12-31 20:00
+2026-12-18 16:55:19,68089a34-e2a5-4797-97ff-16108ba4b3f6,C02121,3130,bus,perturbé,TRAVAUX,"⚠️🚍#Infotrafic - Lignes 3106, 3124, 3130, 3137 - Du 02 juillet 2026 jusqu’à la fin des travaux",2026-06-30 14:20,2026-12-31 20:00
+2026-12-18 16:55:19,6daca9b7-066d-44f8-a0a0-16b6af3fb885,C01728,D,rer,perturbé,PERTURBATION,RER D : Juvisy - Malesherbes : suppression,2026-12-18 16:27,2026-12-18 17:35
+2026-12-18 16:55:19,6dbf0a73-5690-400e-a194-f564d5a85771,C01298,350,bus,perturbé,PERTURBATION,Bus 350 - difficultés de circulation : service perturbé jusqu'à nouvel ordre.,2026-12-18 16:40,2026-12-19 02:00
+2026-12-18 16:55:19,6e98cdbb-2ed6-4250-b6e1-26a5a1664639,C01319,394,bus,perturbé,PERTURBATION,Ligne 394 - travaux sur la chaussée : Arrêt Gare de Clamart non desservi.,2026-11-30 04:00,2027-04-01 02:00
+2026-12-18 16:55:19,706fec88-6e08-468b-957b-0d8e249f5724,C02437,209,bus,perturbé,TRAVAUX,⚠️🚍#InfoTrafic - Ligne 209 - Du lundi 21 septembre 2026 au vendredi 19 février 2027,2026-09-21 14:17,2027-02-19 23:59
+2026-12-18 16:55:19,72e5d24c-0d88-11f1-b327-0a58a9feac02,C02641,Soir,bus,perturbé,PERTURBATION,Fonctionnement du bus de soirée,2025-03-03 06:00,2028-12-31 23:00
+2026-12-18 16:55:19,7313cf16-2f27-4763-b5c2-0b7cf5d9e0e4,C00556,435,bus,perturbé,PERTURBATION,BUS 435 : TRAVAUX RUE DE MAROLLES A BOISSY,2026-12-18 15:00,2027-02-26 22:00
+2026-12-18 16:55:19,740571f9-514e-4d30-87c5-6d2de7a9910c,C01176,152,bus,perturbé,PERTURBATION,Bus 152 - travaux aux abords des points d'arrêts : service perturbé du 20/11 au 01/01,2026-11-20 04:00,2027-01-01 02:00
+2026-12-18 16:55:19,7430371a-c3b7-4e56-bb9b-bcea1897f3cc,C00989,4275,bus,perturbé,TRAVAUX,⚠️🚍#Infotrafic- Ligne 4275 - A partir du 1er septembre 2026,2026-08-30 00:00,2026-12-31 23:59
+2026-12-18 16:55:19,74a262a8-cc31-45c2-aa10-2ba3b3482df1,C01739,J,train,perturbé,PERTURBATION,Ligne J : réduction de l’offre de transport,2026-12-15 07:06,2027-01-05 14:10
+2026-12-18 16:55:19,74ab6730-2854-4c67-9f55-26d7eb9d6b9d,C01575,603,bus,perturbé,PERTURBATION,"⚠🚍 Lignes 603, 623 - du jeudi 17 décembre jusqu'à la fin des travaux",2026-12-17 00:00,2027-12-31 00:00
+2026-12-18 16:55:19,74ab6730-2854-4c67-9f55-26d7eb9d6b9d,C01589,623,bus,perturbé,PERTURBATION,"⚠🚍 Lignes 603, 623 - du jeudi 17 décembre jusqu'à la fin des travaux",2026-12-17 00:00,2027-12-31 00:00
+2026-12-18 16:55:19,7578e6c2-5f81-4b00-904c-89543aa73638,C00418,5101,bus,perturbé,PERTURBATION,📆 18/12/2026,2026-12-18 12:36,2026-12-18 20:59
+2026-12-18 16:55:19,75f205c8-b3ae-43c4-9c2d-84849385b88d,C02360,6456,bus,perturbé,PERTURBATION,⚠️🚍#InfoTrafic - Ligne 6456 - À partir du lundi 2 novembre 2026,2026-10-31 09:00,2027-01-31 23:59
+2026-12-18 16:55:19,76a13cce-8496-4693-baaf-57bfad427e9f,C01553,1111,bus,perturbé,PERTURBATION,Travaux à Mantes-La-Jolie,2026-08-31 15:00,2026-12-31 23:00
+2026-12-18 16:55:19,76a13cce-8496-4693-baaf-57bfad427e9f,C02829,1104,bus,perturbé,PERTURBATION,Travaux à Mantes-La-Jolie,2026-08-31 15:00,2026-12-31 23:00
+2026-12-18 16:55:19,76a13cce-8496-4693-baaf-57bfad427e9f,C02852,1119,bus,perturbé,PERTURBATION,Travaux à Mantes-La-Jolie,2026-08-31 15:00,2026-12-31 23:00
+2026-12-18 16:55:19,79124124-943b-4166-b87d-68369fad0689,C00346,409,bus,perturbé,PERTURBATION,Départ non assuré - Ligne 409 : manque de matériel le vendredi 18 décembre 2026,2026-12-18 15:57,2026-12-18 18:00
+2026-12-18 16:55:19,794f8b83-c22d-403e-a6b3-58d901d493c3,C01372,2,metro,perturbé,PERTURBATION,Métro 2 : Bagage oublié sur un quai - Reprise progressive / trafic reste perturbé,2026-12-18 16:44,2026-12-19 04:30
+2026-12-18 16:55:19,7af9039b-8623-45b8-b30f-849872fe18ff,C00061,5116,bus,perturbé,TRAVAUX,Travaux : L'arrêt Calmette est reporté à l'arrêt Mantes Station dans les deux directions jusqu'à la fin des travaux.,2026-08-05 05:05,2026-12-31 23:59
+2026-12-18 16:55:19,7af9039b-8623-45b8-b30f-849872fe18ff,C00652,7808,bus,perturbé,TRAVAUX,Travaux : L'arrêt Calmette est reporté à l'arrêt Mantes Station dans les deux directions jusqu'à la fin des travaux.,2026-08-05 05:05,2026-12-31 23:59
+2026-12-18 16:55:19,7c8da357-b915-4f4f-b962-eeac7af00571,C01172,147,bus,perturbé,PERTURBATION,Travaux Pont de Bondy,2026-04-30 22:00,2028-04-06 23:00
+2026-12-18 16:55:19,7ccbd541-57ba-4144-aece-3dbab6ba53e8,C00113,6217,bus,perturbé,PERTURBATION,Fermeture Tunnel St-Cloud du 16/11/26 au 31/8/27,2026-11-06 06:00,2027-08-31 23:59
+2026-12-18 16:55:19,7ccbd541-57ba-4144-aece-3dbab6ba53e8,C00122,6283,bus,perturbé,PERTURBATION,Fermeture Tunnel St-Cloud du 16/11/26 au 31/8/27,2026-11-06 06:00,2027-08-31 23:59
+2026-12-18 16:55:19,7ccbd541-57ba-4144-aece-3dbab6ba53e8,C00327,6281,bus,perturbé,PERTURBATION,Fermeture Tunnel St-Cloud du 16/11/26 au 31/8/27,2026-11-06 06:00,2027-08-31 23:59
+2026-12-18 16:55:19,7ccbd541-57ba-4144-aece-3dbab6ba53e8,C00328,6282,bus,perturbé,PERTURBATION,Fermeture Tunnel St-Cloud du 16/11/26 au 31/8/27,2026-11-06 06:00,2027-08-31 23:59
+2026-12-18 16:55:19,7ccbd541-57ba-4144-aece-3dbab6ba53e8,C00408,6211,bus,perturbé,PERTURBATION,Fermeture Tunnel St-Cloud du 16/11/26 au 31/8/27,2026-11-06 06:00,2027-08-31 23:59
+2026-12-18 16:55:19,7ccbd541-57ba-4144-aece-3dbab6ba53e8,C00420,6287,bus,perturbé,PERTURBATION,Fermeture Tunnel St-Cloud du 16/11/26 au 31/8/27,2026-11-06 06:00,2027-08-31 23:59
+2026-12-18 16:55:19,7ccbd541-57ba-4144-aece-3dbab6ba53e8,C00425,6241,bus,perturbé,PERTURBATION,Fermeture Tunnel St-Cloud du 16/11/26 au 31/8/27,2026-11-06 06:00,2027-08-31 23:59
+2026-12-18 16:55:19,7ccbd541-57ba-4144-aece-3dbab6ba53e8,C00692,6201,bus,perturbé,PERTURBATION,Fermeture Tunnel St-Cloud du 16/11/26 au 31/8/27,2026-11-06 06:00,2027-08-31 23:59
+2026-12-18 16:55:19,7ccbd541-57ba-4144-aece-3dbab6ba53e8,C00693,6202,bus,perturbé,PERTURBATION,Fermeture Tunnel St-Cloud du 16/11/26 au 31/8/27,2026-11-06 06:00,2027-08-31 23:59
+2026-12-18 16:55:19,7ccbd541-57ba-4144-aece-3dbab6ba53e8,C00694,6203,bus,perturbé,PERTURBATION,Fermeture Tunnel St-Cloud du 16/11/26 au 31/8/27,2026-11-06 06:00,2027-08-31 23:59
+2026-12-18 16:55:19,7ccbd541-57ba-4144-aece-3dbab6ba53e8,C00695,6204,bus,perturbé,PERTURBATION,Fermeture Tunnel St-Cloud du 16/11/26 au 31/8/27,2026-11-06 06:00,2027-08-31 23:59
+2026-12-18 16:55:19,7ccbd541-57ba-4144-aece-3dbab6ba53e8,C00696,6205,bus,perturbé,PERTURBATION,Fermeture Tunnel St-Cloud du 16/11/26 au 31/8/27,2026-11-06 06:00,2027-08-31 23:59
+2026-12-18 16:55:19,7ccbd541-57ba-4144-aece-3dbab6ba53e8,C00697,6206,bus,perturbé,PERTURBATION,Fermeture Tunnel St-Cloud du 16/11/26 au 31/8/27,2026-11-06 06:00,2027-08-31 23:59
+2026-12-18 16:55:19,7ccbd541-57ba-4144-aece-3dbab6ba53e8,C00698,6207,bus,perturbé,PERTURBATION,Fermeture Tunnel St-Cloud du 16/11/26 au 31/8/27,2026-11-06 06:00,2027-08-31 23:59
+2026-12-18 16:55:19,7ccbd541-57ba-4144-aece-3dbab6ba53e8,C00699,6208,bus,perturbé,PERTURBATION,Fermeture Tunnel St-Cloud du 16/11/26 au 31/8/27,2026-11-06 06:00,2027-08-31 23:59
+2026-12-18 16:55:19,7ccbd541-57ba-4144-aece-3dbab6ba53e8,C00700,6209,bus,perturbé,PERTURBATION,Fermeture Tunnel St-Cloud du 16/11/26 au 31/8/27,2026-11-06 06:00,2027-08-31 23:59
+2026-12-18 16:55:19,7ccbd541-57ba-4144-aece-3dbab6ba53e8,C00701,6210,bus,perturbé,PERTURBATION,Fermeture Tunnel St-Cloud du 16/11/26 au 31/8/27,2026-11-06 06:00,2027-08-31 23:59
+2026-12-18 16:55:19,7ccbd541-57ba-4144-aece-3dbab6ba53e8,C00704,6213,bus,perturbé,PERTURBATION,Fermeture Tunnel St-Cloud du 16/11/26 au 31/8/27,2026-11-06 06:00,2027-08-31 23:59
+2026-12-18 16:55:19,7ccbd541-57ba-4144-aece-3dbab6ba53e8,C00709,6285,bus,perturbé,PERTURBATION,Fermeture Tunnel St-Cloud du 16/11/26 au 31/8/27,2026-11-06 06:00,2027-08-31 23:59
+2026-12-18 16:55:19,7ccbd541-57ba-4144-aece-3dbab6ba53e8,C00710,6286,bus,perturbé,PERTURBATION,Fermeture Tunnel St-Cloud du 16/11/26 au 31/8/27,2026-11-06 06:00,2027-08-31 23:59
+2026-12-18 16:55:19,7ccbd541-57ba-4144-aece-3dbab6ba53e8,C01482,6227,bus,perturbé,PERTURBATION,Fermeture Tunnel St-Cloud du 16/11/26 au 31/8/27,2026-11-06 06:00,2027-08-31 23:59
+2026-12-18 16:55:19,7ccbd541-57ba-4144-aece-3dbab6ba53e8,C01484,6231,bus,perturbé,PERTURBATION,Fermeture Tunnel St-Cloud du 16/11/26 au 31/8/27,2026-11-06 06:00,2027-08-31 23:59
+2026-12-18 16:55:19,7ccbd541-57ba-4144-aece-3dbab6ba53e8,C01489,6216,bus,perturbé,PERTURBATION,Fermeture Tunnel St-Cloud du 16/11/26 au 31/8/27,2026-11-06 06:00,2027-08-31 23:59
+2026-12-18 16:55:19,7ccbd541-57ba-4144-aece-3dbab6ba53e8,C01493,6280,bus,perturbé,PERTURBATION,Fermeture Tunnel St-Cloud du 16/11/26 au 31/8/27,2026-11-06 06:00,2027-08-31 23:59
+2026-12-18 16:55:19,7ccbd541-57ba-4144-aece-3dbab6ba53e8,C01772,6230,bus,perturbé,PERTURBATION,Fermeture Tunnel St-Cloud du 16/11/26 au 31/8/27,2026-11-06 06:00,2027-08-31 23:59
+2026-12-18 16:55:19,7ccbd541-57ba-4144-aece-3dbab6ba53e8,C01868,6240,bus,perturbé,PERTURBATION,Fermeture Tunnel St-Cloud du 16/11/26 au 31/8/27,2026-11-06 06:00,2027-08-31 23:59
+2026-12-18 16:55:19,7ccbd541-57ba-4144-aece-3dbab6ba53e8,C01872,6243,bus,perturbé,PERTURBATION,Fermeture Tunnel St-Cloud du 16/11/26 au 31/8/27,2026-11-06 06:00,2027-08-31 23:59
+2026-12-18 16:55:19,7ccbd541-57ba-4144-aece-3dbab6ba53e8,C01873,6251,bus,perturbé,PERTURBATION,Fermeture Tunnel St-Cloud du 16/11/26 au 31/8/27,2026-11-06 06:00,2027-08-31 23:59
+2026-12-18 16:55:19,7ccbd541-57ba-4144-aece-3dbab6ba53e8,C01934,6284,bus,perturbé,PERTURBATION,Fermeture Tunnel St-Cloud du 16/11/26 au 31/8/27,2026-11-06 06:00,2027-08-31 23:59
+2026-12-18 16:55:19,7ccbd541-57ba-4144-aece-3dbab6ba53e8,C02076,6276,bus,perturbé,PERTURBATION,Fermeture Tunnel St-Cloud du 16/11/26 au 31/8/27,2026-11-06 06:00,2027-08-31 23:59
+2026-12-18 16:55:19,7ccbd541-57ba-4144-aece-3dbab6ba53e8,C02183,6253,bus,perturbé,PERTURBATION,Fermeture Tunnel St-Cloud du 16/11/26 au 31/8/27,2026-11-06 06:00,2027-08-31 23:59
+2026-12-18 16:55:19,7ccbd541-57ba-4144-aece-3dbab6ba53e8,C02184,6254,bus,perturbé,PERTURBATION,Fermeture Tunnel St-Cloud du 16/11/26 au 31/8/27,2026-11-06 06:00,2027-08-31 23:59
+2026-12-18 16:55:19,7ccbd541-57ba-4144-aece-3dbab6ba53e8,C02219,6252,bus,perturbé,PERTURBATION,Fermeture Tunnel St-Cloud du 16/11/26 au 31/8/27,2026-11-06 06:00,2027-08-31 23:59
+2026-12-18 16:55:19,7ccbd541-57ba-4144-aece-3dbab6ba53e8,C02239,6246,bus,perturbé,PERTURBATION,Fermeture Tunnel St-Cloud du 16/11/26 au 31/8/27,2026-11-06 06:00,2027-08-31 23:59
+2026-12-18 16:55:19,7ccbd541-57ba-4144-aece-3dbab6ba53e8,C02286,6214,bus,perturbé,PERTURBATION,Fermeture Tunnel St-Cloud du 16/11/26 au 31/8/27,2026-11-06 06:00,2027-08-31 23:59
+2026-12-18 16:55:19,7ccbd541-57ba-4144-aece-3dbab6ba53e8,C02482,6288,bus,perturbé,PERTURBATION,Fermeture Tunnel St-Cloud du 16/11/26 au 31/8/27,2026-11-06 06:00,2027-08-31 23:59
+2026-12-18 16:55:19,7d5f38f0-ca00-48ac-8dc8-d273c750f7af,C00187,5333,bus,perturbé,PERTURBATION,Nouveaux horaires à partir du 1er septembre 2026,2026-06-26 12:00,2026-12-31 23:00
+2026-12-18 16:55:19,7d5f38f0-ca00-48ac-8dc8-d273c750f7af,C00498,5363,bus,perturbé,PERTURBATION,Nouveaux horaires à partir du 1er septembre 2026,2026-06-26 12:00,2026-12-31 23:00
+2026-12-18 16:55:19,7d5f38f0-ca00-48ac-8dc8-d273c750f7af,C00516,5242,bus,perturbé,PERTURBATION,Nouveaux horaires à partir du 1er septembre 2026,2026-06-26 12:00,2026-12-31 23:00
+2026-12-18 16:55:19,7d5f38f0-ca00-48ac-8dc8-d273c750f7af,C01719,5267,bus,perturbé,PERTURBATION,Nouveaux horaires à partir du 1er septembre 2026,2026-06-26 12:00,2026-12-31 23:00
+2026-12-18 16:55:19,7d5f38f0-ca00-48ac-8dc8-d273c750f7af,C01720,5277,bus,perturbé,PERTURBATION,Nouveaux horaires à partir du 1er septembre 2026,2026-06-26 12:00,2026-12-31 23:00
+2026-12-18 16:55:19,7d5f38f0-ca00-48ac-8dc8-d273c750f7af,C01721,5307,bus,perturbé,PERTURBATION,Nouveaux horaires à partir du 1er septembre 2026,2026-06-26 12:00,2026-12-31 23:00
+2026-12-18 16:55:19,7e21cd8e-ae7f-4cda-80f5-aa3c5b6293b4,C01742,A,rer,perturbé,PERTURBATION,RER A- Adaptation de l'offre de transport du 25/12/26 au 01/01/27,2026-12-18 00:01,2027-01-02 03:00
+2026-12-18 16:55:19,7e537f06-e1f3-483a-ac2d-ac445d90cf2f,C00358,4114,bus,perturbé,TRAVAUX,"⚠️🚍#Infotrafic- Lignes 4114, 4151 et 4161 - Mardi 10 novembre 2026 jusqu'à nouvel ordre",2026-11-10 09:15,2027-01-31 23:59
+2026-12-18 16:55:19,7e537f06-e1f3-483a-ac2d-ac445d90cf2f,C00366,4161,bus,perturbé,TRAVAUX,"⚠️🚍#Infotrafic- Lignes 4114, 4151 et 4161 - Mardi 10 novembre 2026 jusqu'à nouvel ordre",2026-11-10 09:15,2027-01-31 23:59
+2026-12-18 16:55:19,7e537f06-e1f3-483a-ac2d-ac445d90cf2f,C00374,4151,bus,perturbé,TRAVAUX,"⚠️🚍#Infotrafic- Lignes 4114, 4151 et 4161 - Mardi 10 novembre 2026 jusqu'à nouvel ordre",2026-11-10 09:15,2027-01-31 23:59
+2026-12-18 16:55:19,7e5d6965-bc9a-478b-adef-8b72598396fd,C00877,3607,bus,perturbé,PERTURBATION,Arrêt Decourbe déplacé,2026-12-15 10:35,2028-12-15 23:00
+2026-12-18 16:55:19,7e5d6965-bc9a-478b-adef-8b72598396fd,C00878,3608,bus,perturbé,PERTURBATION,Arrêt Decourbe déplacé,2026-12-15 10:35,2028-12-15 23:00
+2026-12-18 16:55:19,7e5d6965-bc9a-478b-adef-8b72598396fd,C00885,3610,bus,perturbé,PERTURBATION,Arrêt Decourbe déplacé,2026-12-15 10:35,2028-12-15 23:00
+2026-12-18 16:55:19,7e5d6965-bc9a-478b-adef-8b72598396fd,C00886,3656,bus,perturbé,PERTURBATION,Arrêt Decourbe déplacé,2026-12-15 10:35,2028-12-15 23:00
+2026-12-18 16:55:19,807d1de1-c27f-4ad7-9afd-d0802d312444,C01234,234,bus,perturbé,PERTURBATION,Arrêts non desservis direction Aubervilliers,2026-04-30 22:00,2027-01-01 03:00
+2026-12-18 16:55:19,8479eda4-66a1-4aaa-aa45-08971649e88a,C01870,5115,bus,perturbé,PERTURBATION,📆 18/12/2026,2026-12-18 14:45,2026-12-18 20:59
+2026-12-18 16:55:19,84a0058d-d154-4f89-8096-22470965f062,C01482,6227,bus,perturbé,PERTURBATION,Bus 6227_Tx Rueil_du 13 oct au 18 déc 2026,2026-10-13 05:30,2026-12-18 23:00
+2026-12-18 16:55:19,84f5ff9e-3ca6-4c5c-9911-8e9bdd13962b,C01161,133,bus,perturbé,PERTURBATION,Bus 133 - travaux sur la chaussée : service perturbé du 31/10 au 27/02,2026-10-31 04:00,2027-02-27 02:00
+2026-12-18 16:55:19,8533946a-4846-4c7c-8493-9fadaf04a124,C00217,1346,bus,perturbé,PERTURBATION,⚠️🚍 Ligne 1346 - Modification des horaires,2026-10-05 06:09,2027-01-31 23:59
+2026-12-18 16:55:19,88537d31-f520-45ae-a5f7-1ad4f8f1d171,C00485,1520,bus,perturbé,PERTURBATION,Ligne 1520 & TàD,2026-10-12 05:00,2026-12-19 23:00
+2026-12-18 16:55:19,88537d31-f520-45ae-a5f7-1ad4f8f1d171,C02422,TàD,bus,perturbé,PERTURBATION,Ligne 1520 & TàD,2026-10-12 05:00,2026-12-19 23:00
+2026-12-18 16:55:19,8935ca16-39f8-4ac3-b05e-bb6558c3728a,C02703,2162,bus,perturbé,TRAVAUX,⚠️🚍#InfoTrafic - Ligne 2162 - Du 1er septembre 2026 jusqu’à la fin des travaux,2026-09-02 10:56,2026-12-31 20:00
+2026-12-18 16:55:19,8a6347e8-5a19-4838-b702-3c8159c207b6,C01993,2427,bus,perturbé,PERTURBATION,2427 - courses non réalisées le 18/12/2026,2026-12-18 15:00,2026-12-18 17:00
+2026-12-18 16:55:19,8c7f235b-22cf-409a-9b0a-27a9c7f79cd7,C00323,4530,bus,perturbé,PERTURBATION,Travaux Bondoufle,2026-12-10 05:00,2026-12-18 22:00
+2026-12-18 16:55:19,8c7f235b-22cf-409a-9b0a-27a9c7f79cd7,C01498,4533,bus,perturbé,PERTURBATION,Travaux Bondoufle,2026-12-10 05:00,2026-12-18 22:00
+2026-12-18 16:55:19,8d24508e-d243-4cb3-819d-f768ef0ef3ce,C00334,6436,bus,perturbé,PERTURBATION,⚠🚍 Ligne K - du lundi 5 janvier au jeudi 31 décembre 2026,2026-01-05 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,8e076380-3434-4ec3-8db4-90ce3c6ecae3,C01616,4201,bus,perturbé,TRAVAUX,"⚠️🚍Lignes 4201, 4242 – À partir du 23 novembre 2026 jusqu'au 30 avril 2027",2026-11-23 06:00,2027-04-30 23:59
+2026-12-18 16:55:19,8e076380-3434-4ec3-8db4-90ce3c6ecae3,C02724,4242,bus,perturbé,TRAVAUX,"⚠️🚍Lignes 4201, 4242 – À partir du 23 novembre 2026 jusqu'au 30 avril 2027",2026-11-23 06:00,2027-04-30 23:59
+2026-12-18 16:55:19,8ead1eed-0f88-4ad0-aca7-831a4abd27b6,C01420,N12,bus,perturbé,PERTURBATION,"Ligne N12 - arrêt Cité - Palais de Justice non desservi jusqu'au 31/12, direction Pont de Sèvres.",2026-06-29 04:00,2027-01-01 02:00
+2026-12-18 16:55:19,8eef7306-f5cb-11ef-96bd-0a58a9feac02,C02750,Soir,bus,perturbé,PERTURBATION,Fonctionnement du bus de soirée,2025-02-26 19:25,2027-07-31 23:59
+2026-12-18 16:55:19,9029c6b6-dfd1-4419-a013-ad3c309e2385,C00577,4119,bus,perturbé,TRAVAUX,"⚠️🚍#InfoTrafic - Lignes 4119, 4131 - Du mercredi 30 septembre 2026 au dimanche 28 février 2027",2026-09-30 06:00,2026-12-28 23:59
+2026-12-18 16:55:19,9029c6b6-dfd1-4419-a013-ad3c309e2385,C00586,4131,bus,perturbé,TRAVAUX,"⚠️🚍#InfoTrafic - Lignes 4119, 4131 - Du mercredi 30 septembre 2026 au dimanche 28 février 2027",2026-09-30 06:00,2026-12-28 23:59
+2026-12-18 16:55:19,9284353c-8c46-429c-90bb-4d37e6a7a0ec,C00340,402,bus,perturbé,TRAVAUX,"Déviation - Ligne 402 : travaux du jeudi 26 février au jeudi 31 décembre 2026, toute la journée.",2026-02-27 09:34,2026-12-31 22:00
+2026-12-18 16:55:19,94045687-c216-4936-bb91-b3015b0d8779,C01532,5143,bus,perturbé,PERTURBATION,📆 18/12/2026,2026-12-18 14:47,2026-12-18 20:59
+2026-12-18 16:55:19,9477563d-a6a7-4845-8619-d38601663152,C01225,211,bus,perturbé,PERTURBATION,⚠🚍 Ligne 211 - du mardi 10 novembre au vendredi 16 juillet 2027,2026-11-10 13:29,2027-07-17 02:00
+2026-12-18 16:55:19,94bb8673-c06a-48dd-9541-fa79c271535f,C00875,3604,bus,perturbé,PERTURBATION,Accès PMR temporairement indisponible,2026-09-25 04:00,2026-12-31 23:00
+2026-12-18 16:55:19,94bb8673-c06a-48dd-9541-fa79c271535f,C00881,3601,bus,perturbé,PERTURBATION,Accès PMR temporairement indisponible,2026-09-25 04:00,2026-12-31 23:00
+2026-12-18 16:55:19,950f4189-1ba8-4071-a291-6ff8ccba48a1,C02059,1627,bus,perturbé,TRAVAUX,⚠️🚍#InfoTrafic - Ligne 27 - Du lundi 13 juillet jusqu'à fin des travaux,2026-07-13 18:40,2026-12-31 23:59
+2026-12-18 16:55:19,955b8a07-5a25-4bfb-9b6a-fe7362713643,C00201,2119,bus,perturbé,TRAVAUX,"⚠️🚍#InfoTrafic - Lignes 2119, 2121 - Du 28 septembre 2026 au 27 février 2027",2026-09-26 06:00,2027-02-27 23:59
+2026-12-18 16:55:19,955b8a07-5a25-4bfb-9b6a-fe7362713643,C00202,2121,bus,perturbé,TRAVAUX,"⚠️🚍#InfoTrafic - Lignes 2119, 2121 - Du 28 septembre 2026 au 27 février 2027",2026-09-26 06:00,2027-02-27 23:59
+2026-12-18 16:55:19,9659361c-ab6f-45a8-8a24-97fac24acca8,C01250,6419,bus,perturbé,TRAVAUX,"⚠🚍Lignes 6412, 6419, 6428, 6432 - Du 8 juillet 2026 jusqu'à la fin des travaux",2026-07-06 06:00,2027-12-31 23:59
+2026-12-18 16:55:19,9659361c-ab6f-45a8-8a24-97fac24acca8,C01473,6412,bus,perturbé,TRAVAUX,"⚠🚍Lignes 6412, 6419, 6428, 6432 - Du 8 juillet 2026 jusqu'à la fin des travaux",2026-07-06 06:00,2027-12-31 23:59
+2026-12-18 16:55:19,9659361c-ab6f-45a8-8a24-97fac24acca8,C01476,6428,bus,perturbé,TRAVAUX,"⚠🚍Lignes 6412, 6419, 6428, 6432 - Du 8 juillet 2026 jusqu'à la fin des travaux",2026-07-06 06:00,2027-12-31 23:59
+2026-12-18 16:55:19,9659361c-ab6f-45a8-8a24-97fac24acca8,C01478,6432,bus,perturbé,TRAVAUX,"⚠🚍Lignes 6412, 6419, 6428, 6432 - Du 8 juillet 2026 jusqu'à la fin des travaux",2026-07-06 06:00,2027-12-31 23:59
+2026-12-18 16:55:19,968820a1-0496-433e-80ef-70fe24a3d9ee,C01530,5107,bus,perturbé,PERTURBATION,📆 18/12/2026,2026-12-18 12:34,2026-12-18 20:59
+2026-12-18 16:55:19,9719454e-bd2b-4a0b-a3e1-e68b728ba129,C00969,4438,bus,perturbé,PERTURBATION,Ligne 4438 - Torfou,2026-11-16 10:00,2027-01-31 23:59
+2026-12-18 16:55:19,989cb7cb-193e-44e2-9688-3289dd10ad44,C02681,3752,bus,perturbé,PERTURBATION,Réau-Travaux RD57,2026-09-14 03:00,2027-02-28 17:00
+2026-12-18 16:55:19,9a213be3-0451-4f73-bb43-5a569f51f832,C00625,2221,bus,perturbé,PERTURBATION,MLV-L2229-2254-2221 report de l'arrêt Mairie n°942,2026-06-03 14:00,2027-06-30 18:00
+2026-12-18 16:55:19,9a213be3-0451-4f73-bb43-5a569f51f832,C00630,2229,bus,perturbé,PERTURBATION,MLV-L2229-2254-2221 report de l'arrêt Mairie n°942,2026-06-03 14:00,2027-06-30 18:00
+2026-12-18 16:55:19,9a213be3-0451-4f73-bb43-5a569f51f832,C02673,2254,bus,perturbé,PERTURBATION,MLV-L2229-2254-2221 report de l'arrêt Mairie n°942,2026-06-03 14:00,2027-06-30 18:00
+2026-12-18 16:55:19,9b797e45-dfa2-4eb1-b1c2-c4af03f35b8b,C00556,435,bus,perturbé,PERTURBATION,BUS 435 : TRAVAUX AVENUE CHARLES DE GAULLES A SUCY,2026-10-27 09:30,2027-02-26 23:30
+2026-12-18 16:55:19,9c4b79b6-6412-432d-80b8-69e0b7676c0e,C00292,6411,bus,perturbé,PERTURBATION,⚠️🚍Argenteuil Boucles de Seine - À partir du 1er septembre 2026,2026-09-01 07:42,2027-07-31 23:59
+2026-12-18 16:55:19,9c4b79b6-6412-432d-80b8-69e0b7676c0e,C00295,6414,bus,perturbé,PERTURBATION,⚠️🚍Argenteuil Boucles de Seine - À partir du 1er septembre 2026,2026-09-01 07:42,2027-07-31 23:59
+2026-12-18 16:55:19,9c4b79b6-6412-432d-80b8-69e0b7676c0e,C00298,6401,bus,perturbé,PERTURBATION,⚠️🚍Argenteuil Boucles de Seine - À partir du 1er septembre 2026,2026-09-01 07:42,2027-07-31 23:59
+2026-12-18 16:55:19,9c4b79b6-6412-432d-80b8-69e0b7676c0e,C00306,6424,bus,perturbé,PERTURBATION,⚠️🚍Argenteuil Boucles de Seine - À partir du 1er septembre 2026,2026-09-01 07:42,2027-07-31 23:59
+2026-12-18 16:55:19,9c4b79b6-6412-432d-80b8-69e0b7676c0e,C00308,6416,bus,perturbé,PERTURBATION,⚠️🚍Argenteuil Boucles de Seine - À partir du 1er septembre 2026,2026-09-01 07:42,2027-07-31 23:59
+2026-12-18 16:55:19,9c4b79b6-6412-432d-80b8-69e0b7676c0e,C00312,6402,bus,perturbé,PERTURBATION,⚠️🚍Argenteuil Boucles de Seine - À partir du 1er septembre 2026,2026-09-01 07:42,2027-07-31 23:59
+2026-12-18 16:55:19,9c4b79b6-6412-432d-80b8-69e0b7676c0e,C00317,6423,bus,perturbé,PERTURBATION,⚠️🚍Argenteuil Boucles de Seine - À partir du 1er septembre 2026,2026-09-01 07:42,2027-07-31 23:59
+2026-12-18 16:55:19,9c4b79b6-6412-432d-80b8-69e0b7676c0e,C00337,6429,bus,perturbé,PERTURBATION,⚠️🚍Argenteuil Boucles de Seine - À partir du 1er septembre 2026,2026-09-01 07:42,2027-07-31 23:59
+2026-12-18 16:55:19,9c4b79b6-6412-432d-80b8-69e0b7676c0e,C01681,6413,bus,perturbé,PERTURBATION,⚠️🚍Argenteuil Boucles de Seine - À partir du 1er septembre 2026,2026-09-01 07:42,2027-07-31 23:59
+2026-12-18 16:55:19,9c8fd2a8-dc2d-40ff-98c2-77a5d9e9250d,C01062,7701,bus,perturbé,PERTURBATION,7701 - courses non réalisées le 18/12/2026,2026-12-18 15:00,2026-12-18 20:00
+2026-12-18 16:55:19,9d6d3da6-ab2a-41e4-94b8-6e779fbb712c,C01619,4204,bus,perturbé,PERTURBATION,⚠️🚍 Ligne 4212 - Vendredi 18 décembre 2026,2026-12-18 15:51,2026-12-18 20:00
+2026-12-18 16:55:19,9def268b-5459-42b5-b855-3bf8b17e3782,C01731,R,train,perturbé,TRAVAUX,Ligne R : modification des horaires des trains décembre.,2026-12-18 03:00,2026-12-19 03:00
+2026-12-18 16:55:19,9f15bce8-6530-4e92-9926-5a591df44284,C00139,1114,bus,perturbé,PERTURBATION,Travaux à Saillancourt,2026-11-03 09:00,2026-12-31 23:00
+2026-12-18 16:55:19,9f15bce8-6530-4e92-9926-5a591df44284,C00142,1131,bus,perturbé,PERTURBATION,Travaux à Saillancourt,2026-11-03 09:00,2026-12-31 23:00
+2026-12-18 16:55:19,9f15bce8-6530-4e92-9926-5a591df44284,C01790,1135,bus,perturbé,PERTURBATION,Travaux à Saillancourt,2026-11-03 09:00,2026-12-31 23:00
+2026-12-18 16:55:19,9f222c00-f46d-11ef-b375-0a58a9feac02,C02489,Soir,bus,perturbé,PERTURBATION,Fonctionnement du bus de soirée,2025-02-26 19:25,2026-12-31 23:59
+2026-12-18 16:55:19,9f222c00-f46d-11ef-b375-0a58a9feac02,C02490,Soir,bus,perturbé,PERTURBATION,Fonctionnement du bus de soirée,2025-02-26 19:25,2026-12-31 23:59
+2026-12-18 16:55:19,9fe24ae9-8681-41c2-88a8-400d7161e5dd,C00644,6543,bus,perturbé,PERTURBATION,⚠🚍 Ligne 6543 - À partir 15 septembre 2026 jusqu'à la fin des travaux,2026-09-15 03:00,2026-12-31 23:59
+2026-12-18 16:55:19,a08fa587-d9ed-475e-88a0-cdd2ba09b5ea,C01234,234,bus,perturbé,PERTURBATION,Bus 234 - travaux sur la chaussée : service perturbé du 18/10 au 19/12,2026-10-18 04:00,2026-12-19 02:00
+2026-12-18 16:55:19,a0b9a1a2-0425-11f0-9201-0a58a9feac02,C02595,Soir,bus,perturbé,PERTURBATION,Fonctionnement du bus de soirée,2025-03-18 19:20,2032-07-31 23:00
+2026-12-18 16:55:19,a0b9a1a2-0425-11f0-9201-0a58a9feac02,C02596,Soir,bus,perturbé,PERTURBATION,Fonctionnement du bus de soirée,2025-03-18 19:20,2032-07-31 23:00
+2026-12-18 16:55:19,a4ee825e-8ada-4e69-a27f-b318c940cbaf,C01444,3438,bus,perturbé,PERTURBATION,perturbation sur votre ligne,2026-12-18 14:05,2026-12-18 22:00
+2026-12-18 16:55:19,a567d4a3-1be1-44ec-b61c-9a20557a3600,C01804,1515,bus,perturbé,PERTURBATION,Vallée de Montmorency - 1515,2026-11-12 15:00,2027-01-31 23:59
+2026-12-18 16:55:19,a6c00c44-242d-40ed-b541-8d084ea41b59,C00948,2317,bus,perturbé,PERTURBATION,Meaux  Guillaume  apollinaire,2026-12-18 16:40,2026-12-18 17:41
+2026-12-18 16:55:19,a6f2c92e-65c9-4c85-be67-5ada44497137,C00592,4110,bus,perturbé,TRAVAUX,"⚠️🚍#Infotrafic - Lignes 4110, 4154, 4155 - Du vendredi 30 avril jusqu'à la fin des travaux",2026-07-10 10:03,2027-02-28 23:59
+2026-12-18 16:55:19,a7b23de1-b34b-4f64-9f45-5e9c604045f7,C00486,1521,bus,perturbé,PERTURBATION,Vallée de Montmorency _ Ligne 1521,2026-11-17 05:00,2026-12-18 19:00
+2026-12-18 16:55:19,a8192bb2-1deb-11f1-940a-0a58a9feac02,C02130,713,bus,perturbé,TRAVAUX,"⚠🚍 Lignes 713, 723 - Du mercredi 5 novembre 2025 au 1er septembre 2027",2026-03-12 09:06,2027-09-01 23:59
+2026-12-18 16:55:19,a8192bb2-1deb-11f1-940a-0a58a9feac02,C02866,723,bus,perturbé,TRAVAUX,"⚠🚍 Lignes 713, 723 - Du mercredi 5 novembre 2025 au 1er septembre 2027",2026-03-12 09:06,2027-09-01 23:59
+2026-12-18 16:55:19,a936d6a9-06a0-4c56-92f8-d4f802938982,C02730,6426,bus,perturbé,PERTURBATION,"⚠🚍 Lignes 6425, 6426 - Du samedi 19 décembre au mardi 6 avril 2027",2026-12-17 09:00,2027-04-06 23:59
+2026-12-18 16:55:19,a936d6a9-06a0-4c56-92f8-d4f802938982,C02731,6425,bus,perturbé,PERTURBATION,"⚠🚍 Lignes 6425, 6426 - Du samedi 19 décembre au mardi 6 avril 2027",2026-12-17 09:00,2027-04-06 23:59
+2026-12-18 16:55:19,a9e82ead-5fa7-45cf-8b09-648d454d0b5a,C01473,6412,bus,perturbé,PERTURBATION,⚠🚍 Ligne 6412 - du lundi 16 novembre au vendredi 18 décembre 2026,2026-11-16 03:00,2026-12-19 02:00
+2026-12-18 16:55:19,ac8bc51e-2e76-4a5f-a183-c6f05dc1e356,C01712,TàD,bus,perturbé,TRAVAUX,"⚠️🚍#InfoTrafic - Lignes 27, Filéo - Du lundi 17 août 2026 jusqu’à la fin des travaux",2026-08-15 09:00,2027-01-31 20:00
+2026-12-18 16:55:19,ac8bc51e-2e76-4a5f-a183-c6f05dc1e356,C02059,1627,bus,perturbé,TRAVAUX,"⚠️🚍#InfoTrafic - Lignes 27, Filéo - Du lundi 17 août 2026 jusqu’à la fin des travaux",2026-08-15 09:00,2027-01-31 20:00
+2026-12-18 16:55:19,ad22bab5-40dd-44d2-86ff-3ce52b5b2dfd,C01622,4202,bus,perturbé,PERTURBATION,⚠️🚍 Ligne 4202 - Vendredi 18 décembre 2026,2026-12-18 16:03,2026-12-18 23:00
+2026-12-18 16:55:19,adbed453-9c8e-4f8b-ac77-f07bb361e9f8,C00199,2117,bus,perturbé,TRAVAUX,⚠️🚍#InfoTrafic - Ligne 2117  - Du 18 octobre 2026 au 28 février 2027,2026-10-18 06:00,2027-02-28 23:59
+2026-12-18 16:55:19,ae8dc0bd-b6c5-4903-950a-d64bd48d68b5,C00299,1510,bus,perturbé,PERTURBATION,Vallée de Montmorency _ Ligne 1510 _ Perturbations,2026-12-08 20:00,2026-12-18 23:00
+2026-12-18 16:55:19,aebf86c4-b684-4b27-9b13-80de31134e4b,C01012,3454,bus,perturbé,PERTURBATION,Evolution de votre ligne 3454,2026-12-15 16:00,2027-01-31 23:00
+2026-12-18 16:55:19,b1c931b5-7dfd-4fde-b757-c4d8e1871917,C01790,1135,bus,perturbé,PERTURBATION,Travaux à Us,2026-09-01 00:00,2026-12-31 23:00
+2026-12-18 16:55:19,b22efa36-a034-4a81-9169-64253a0726f8,C01641,N152,bus,perturbé,PERTURBATION,Travaux à Maisons-Laffitte,2026-07-07 08:00,2027-07-31 23:00
+2026-12-18 16:55:19,b2369580-5619-4b5c-a1c9-846541696b38,C02565,6501,bus,perturbé,TRAVAUX,"⚠🚍 Lignes 6501, 6502 - Du 04 août 2026 au 31 janvier 2027",2026-08-03 17:05,2027-01-31 23:59
+2026-12-18 16:55:19,b2369580-5619-4b5c-a1c9-846541696b38,C02566,6502,bus,perturbé,TRAVAUX,"⚠🚍 Lignes 6501, 6502 - Du 04 août 2026 au 31 janvier 2027",2026-08-03 17:05,2027-01-31 23:59
+2026-12-18 16:55:19,b324151b-e2a8-4d0f-b8c1-a944c2bd47e3,C01742,A,rer,perturbé,PERTURBATION,RER A : Mouvement social local au 18 décembre,2026-12-17 12:43,2026-12-20 02:00
+2026-12-18 16:55:19,b59340cd-2ef7-4851-8e74-24cecf50b1ef,C02246,71,bus,perturbé,PERTURBATION,Bus 71 - travaux sur la chaussée : service perturbé jusqu'à 2h vendredi 18 décembre 2026.,2026-10-26 04:00,2026-12-19 02:00
+2026-12-18 16:55:19,b60f10b9-a024-4716-aad3-e901c2554f9d,C00876,3609,bus,perturbé,PERTURBATION,Rue du Pré Rigot - le Mée sur Seine,2026-11-16 04:00,2027-06-30 23:00
+2026-12-18 16:55:19,b60f10b9-a024-4716-aad3-e901c2554f9d,C00882,3605,bus,perturbé,PERTURBATION,Rue du Pré Rigot - le Mée sur Seine,2026-11-16 04:00,2027-06-30 23:00
+2026-12-18 16:55:19,b60f10b9-a024-4716-aad3-e901c2554f9d,C00883,3606,bus,perturbé,PERTURBATION,Rue du Pré Rigot - le Mée sur Seine,2026-11-16 04:00,2027-06-30 23:00
+2026-12-18 16:55:19,b61fbf11-eed0-4a8a-a087-77d629c0a77d,C00425,6241,bus,perturbé,PERTURBATION,Bus 6241_du 2 fev au 8 janvier 2027,2026-02-02 05:00,2027-01-08 23:59
+2026-12-18 16:55:19,b690145d-2e84-451a-a980-a0e6f02a4423,C01482,6227,bus,perturbé,PERTURBATION,Bus 6227_Tx Casanova R.Malmaison_21 oct_18 dec 26,2026-10-21 05:00,2026-12-18 23:59
+2026-12-18 16:55:19,b6a16d15-1f7f-45e7-845f-ac9d9794fcc5,C02669,2281,bus,perturbé,PERTURBATION,MLV-L2281 travaux RD10P à St-Thibault des Vignes,2026-11-02 06:00,2027-02-12 19:00
+2026-12-18 16:55:19,b7f8f276-001c-4a36-b569-312ae2562774,C00298,6401,bus,perturbé,PERTURBATION,⚠🚍Ligne 6401 - Du 02 au 18 décembre 2026,2026-11-21 00:00,2026-12-19 02:00
+2026-12-18 16:55:19,b807ddb6-48bf-4525-95d2-e8d8a51b7e0a,C01727,C,rer,perturbé,INFORMATION,Métro 4 :  Fermeture  de la station Saint-Michel,2026-12-10 17:15,2026-12-19 19:20
+2026-12-18 16:55:19,b88fef5a-8853-420d-9896-7dae4443c9f9,C01630,4219,bus,perturbé,TRAVAUX,⚠️🚍#InfoTrafic - Ligne 4219 - Du lundi 26 octobre 2026 au samedi 27 février 2027,2026-10-24 09:00,2027-02-27 23:59
+2026-12-18 16:55:19,b9acd874-c6ed-47c5-8359-eadbd92abb84,C00017,3118,bus,perturbé,PERTURBATION,⚠️🚍#InfoTrafic - Ligne 3118 - Du mardi 10 novembre 2026 jusqu'à nouvel ordre,2026-11-10 10:19,2026-12-31 23:59
+2026-12-18 16:55:19,ba9affe9-d903-46d6-a9af-d9ff38002c7d,C01618,4212,bus,perturbé,TRAVAUX,"⚠️🚍#InfoTrafic - Lignes 4212, 4213 - Du 10 au 18 décembre 2026",2026-12-08 09:30,2026-12-18 23:59
+2026-12-18 16:55:19,ba9affe9-d903-46d6-a9af-d9ff38002c7d,C01626,4213,bus,perturbé,TRAVAUX,"⚠️🚍#InfoTrafic - Lignes 4212, 4213 - Du 10 au 18 décembre 2026",2026-12-08 09:30,2026-12-18 23:59
+2026-12-18 16:55:19,bb5365ef-9ae3-4114-98cd-a5439d3c2d3d,C00297,6403,bus,perturbé,PERTURBATION,⚠🚍 Ligne 6403 - vendredi 18 décembre 2026,2026-12-18 14:49,2026-12-18 20:00
+2026-12-18 16:55:19,bde3cb1e-3e53-42ea-8975-3f8a030d58e1,C01669,3705,bus,perturbé,PERTURBATION,Modifications ligne 3705,2026-12-15 09:00,2027-02-19 20:00
+2026-12-18 16:55:19,bdf98544-59ce-40fc-b193-636bae1347b6,C01956,4220,bus,perturbé,TRAVAUX,⚠️🚍#InfoTrafic - Ligne 4220 - A partir du mardi 1er septembre 2026 Jusqu’à la fin des travaux,2026-08-30 09:00,2026-12-31 23:59
+2026-12-18 16:55:19,be169512-01d0-48c1-9544-da3f6c268b35,C01472,9518,bus,perturbé,PERTURBATION,⚠🚍 Ligne 9518 - vendredi 18 décembre 2026,2026-12-18 16:39,2026-12-18 20:00
+2026-12-18 16:55:19,bfa7d52d-70b7-4bb5-9d05-e47bdcdb14c4,C01299,351,bus,perturbé,PERTURBATION,Bus 351 - incident d’exploitation : service perturbé jusqu'à 19h40 vendredi 18 décembre 2026.,2026-12-18 16:33,2026-12-18 19:40
+2026-12-18 16:55:19,c06bf45b-01c4-475e-9ae7-90057c0b9c91,C01526,5122,bus,perturbé,PERTURBATION,📆 18/12/2026,2026-12-18 16:07,2026-12-18 20:59
+2026-12-18 16:55:19,c16f3346-7f4d-44ae-bcbb-64b7424ef7a1,C02835,9517,bus,perturbé,PERTURBATION,Transdev Express Roissy Ligne 9517,2026-07-02 17:00,2026-12-31 23:00
+2026-12-18 16:55:19,c39db90a-87df-11ef-8d26-0a58a9feac02,C02239,6246,bus,perturbé,PERTURBATION,Bus 6246_4 mars 2024 au 31 mars 2027_Tx St Cloud,2024-03-04 05:00,2027-03-31 23:59
+2026-12-18 16:55:19,c49d4325-764d-489f-bb04-ae62f8ffb4bf,C00175,5320,bus,perturbé,PERTURBATION,Travaux à Nogent-le-Roi - Ligne 5320,2026-08-20 12:00,2027-09-06 23:00
+2026-12-18 16:55:19,c56dc51d-ab79-4e9a-bc03-cf1eff38e49b,C01740,L,train,perturbé,PERTURBATION,Ligne L : Mouvement social samedi 19 et dimanche 20 décembre.,2026-12-18 12:03,2026-12-21 03:00
+2026-12-18 16:55:19,c63535cb-36a2-4575-a1ca-b1b71f0e3e09,C01619,4204,bus,perturbé,TRAVAUX,"⚠️🚍#InfoTrafic - Lignes 4204, 4242 - Le dimanche 20 décembre 2026 entre 8h et 16h",2026-12-18 10:09,2026-12-20 16:00
+2026-12-18 16:55:19,c63535cb-36a2-4575-a1ca-b1b71f0e3e09,C02724,4242,bus,perturbé,TRAVAUX,"⚠️🚍#InfoTrafic - Lignes 4204, 4242 - Le dimanche 20 décembre 2026 entre 8h et 16h",2026-12-18 10:09,2026-12-20 16:00
+2026-12-18 16:55:19,c77de824-b6a6-4b97-95b7-2142c5f3e12a,C01742,A,rer,perturbé,PERTURBATION,RER A : Mouvement social local du 19 et 20 décembre,2026-12-18 14:06,2026-12-21 03:00
+2026-12-18 16:55:19,c78e2029-a108-473c-bb79-056c77c8869d,C00201,2119,bus,perturbé,PERTURBATION,⚠🚍 Ligne 2119 - Jusqu'à septembre 2027,2026-12-08 07:21,2027-10-01 02:00
+2026-12-18 16:55:19,c8bd356b-5ad7-4323-9f9a-88f530f289bf,C00191,1611,bus,perturbé,TRAVAUX,⚠️🚍 #InfoTrafic - Ligne 11 - À partir du lundi 21 septembre 2026,2026-09-23 19:49,2027-01-29 23:59
+2026-12-18 16:55:19,c968577f-4ed0-4cda-b6c7-45c303a66402,C00882,3605,bus,perturbé,PERTURBATION,Mise en service de l'arrêt Place de l'Ermitage,2026-08-04 04:00,2027-07-31 23:00
+2026-12-18 16:55:19,cad73518-0486-439b-a934-6bc2ba7447ec,C00685,4223,bus,perturbé,PERTURBATION,⚠️🚍 Ligne 4223 - Vendredi 18 décembre 2026,2026-12-18 15:58,2026-12-18 20:00
+2026-12-18 16:55:19,cad9bf2c-f86e-4ab2-b606-27cffeb305c3,C01728,D,rer,perturbé,PERTURBATION,RER D : adaptation de l’offre de transport - Vacances 2026.,2026-12-17 03:00,2027-01-04 03:00
+2026-12-18 16:55:19,cfc0e322-ead9-4d19-8303-c58af9f973bc,C00356,4118,bus,perturbé,TRAVAUX,⚠️🚍#Infotrafic - Ligne 4118 -  A partir du mercredi 18 novembre 2026 jusqu'à nouvel ordre,2026-11-18 10:15,2027-01-31 23:59
+2026-12-18 16:55:19,d070f816-757a-4db5-871f-4858f320db5a,C02032,3547,bus,perturbé,PERTURBATION,"Modification arrêt ""Général de Gaulle"" - novembre",2026-11-03 13:44,2027-01-29 23:00
+2026-12-18 16:55:19,d17fb443-0f3d-4776-bbcf-4931f67a2c90,C01589,623,bus,perturbé,TRAVAUX,⚠🚍#InfoTrafic - Ligne 623 - Du lundi 27 juillet au samedi 9 janvier 2026,2026-07-25 09:00,2027-01-09 23:59
+2026-12-18 16:55:19,d2a4183f-7579-401d-8ddf-7751b3f936e1,C00689,9115,bus,perturbé,PERTURBATION,Travaux Beaulieu,2026-11-30 14:43,2026-12-18 22:00
+2026-12-18 16:55:19,d2a4183f-7579-401d-8ddf-7751b3f936e1,C02395,9114,bus,perturbé,PERTURBATION,Travaux Beaulieu,2026-11-30 14:43,2026-12-18 22:00
+2026-12-18 16:55:19,d41bb658-0224-4979-aa2d-352c25c153d8,C01737,H,train,perturbé,PERTURBATION,Ligne H : adaptation de l’offre de transport du 24/12 au 01/01,2026-12-14 16:41,2027-01-01 23:50
+2026-12-18 16:55:19,d42543b5-a6d0-43ee-bd4c-957d740eec91,C02636,Tzen4,bus,perturbé,PERTURBATION,⚠️🚍 Ligne TZEN 4,2026-10-26 06:48,2027-01-31 23:59
+2026-12-18 16:55:19,d5be721b-0a8b-4b38-b4aa-5ebf0c6c8e57,C02529,T12,tram,perturbé,PERTURBATION,Départ non assuré - Ligne T12 : panne de tramway le vendredi 18 décembre 2026,2026-12-18 15:53,2026-12-18 18:00
+2026-12-18 16:55:19,d60ac248-11b8-4744-91fa-6e78996fa5a4,C00781,1226,bus,perturbé,PERTURBATION,"Réseau Cergy Pontoise Confluence : A compter du lundi 19 octobre 2026 - Report arrêt ""La Chapelle"" ligne 1226 vers Cergy préfecture et jusqu'à nouvel ordre en raison des travaux en cours",2026-10-19 15:45,2026-12-31 23:59
+2026-12-18 16:55:19,d8fecad0-328f-41fb-ae4a-d3ac546d57fc,C01323,421,bus,perturbé,PERTURBATION,⚠🚍 Ligne 421 - Du lundi 16 novembre à 7h00 jusqu’au vendredi 16 juillet 2027.,2026-11-06 07:00,2027-07-17 02:00
+2026-12-18 16:55:19,dace2f12-3dc8-405a-adad-a62d42b6a765,C01727,C,rer,perturbé,PERTURBATION,Adaptation de l’offre de transport,2026-12-16 17:38,2027-01-01 19:40
+2026-12-18 16:55:19,dafb12b5-c811-4450-b7d0-816d86ba253a,C00573,428,bus,perturbé,PERTURBATION,Valenton  - Travaux rue du colonel Fabien,2025-08-18 07:00,2027-12-31 23:00
+2026-12-18 16:55:19,dafb12b5-c811-4450-b7d0-816d86ba253a,C00574,427,bus,perturbé,PERTURBATION,Valenton  - Travaux rue du colonel Fabien,2025-08-18 07:00,2027-12-31 23:00
+2026-12-18 16:55:19,dafb12b5-c811-4450-b7d0-816d86ba253a,C00594,429,bus,perturbé,PERTURBATION,Valenton  - Travaux rue du colonel Fabien,2025-08-18 07:00,2027-12-31 23:00
+2026-12-18 16:55:19,dafb12b5-c811-4450-b7d0-816d86ba253a,C01751,430,bus,perturbé,PERTURBATION,Valenton  - Travaux rue du colonel Fabien,2025-08-18 07:00,2027-12-31 23:00
+2026-12-18 16:55:19,db0638c3-628b-435b-928d-115eac89801c,C01721,5307,bus,perturbé,PERTURBATION,ERRATUM - 5307,2026-11-12 13:00,2027-01-04 07:00
+2026-12-18 16:55:19,dbf175ce-5ecb-401c-91b1-43968e6b3cba,C00413,5117,bus,perturbé,TRAVAUX,"5117 : Arrêt Métro Pont de Sèvres est temporairement déplacé de 25 mètres, en face du parking à vélos.",2026-10-08 11:05,2027-05-31 23:59
+2026-12-18 16:55:19,e1357498-93cb-4506-be44-e88943c749c6,C02567,6505,bus,perturbé,PERTURBATION,⚠🚍 Ligne 6505 - du lundi 19 octobre au mercredi 30 juin 2027,2026-10-19 00:00,2027-06-30 23:00
+2026-12-18 16:55:19,e505d943-4ab2-4bb8-81af-8ea65ee61a7a,C00043,6124,bus,perturbé,PERTURBATION,"⚠🚍 Lignes 6124, 6134, 6140 - Du 03 décembre 2026 jusqu'à la fin des travaux",2026-12-03 13:53,2027-02-01 02:00
+2026-12-18 16:55:19,e505d943-4ab2-4bb8-81af-8ea65ee61a7a,C00048,6140,bus,perturbé,PERTURBATION,"⚠🚍 Lignes 6124, 6134, 6140 - Du 03 décembre 2026 jusqu'à la fin des travaux",2026-12-03 13:53,2027-02-01 02:00
+2026-12-18 16:55:19,e505d943-4ab2-4bb8-81af-8ea65ee61a7a,C01805,6134,bus,perturbé,PERTURBATION,"⚠🚍 Lignes 6124, 6134, 6140 - Du 03 décembre 2026 jusqu'à la fin des travaux",2026-12-03 13:53,2027-02-01 02:00
+2026-12-18 16:55:19,e614db06-8d3d-4910-9375-2f0e95118726,C02467,TàD 4592,bus,perturbé,PERTURBATION,Travaux - TAD4592,2026-10-12 08:00,2026-12-31 18:00
+2026-12-18 16:55:19,e6d4851a-f6f2-47a1-92a2-eca0f048bb2e,C01618,4212,bus,perturbé,PERTURBATION,⚠️🚍 Ligne 4212 - Vendredi 18 décembre 2026,2026-12-18 14:18,2026-12-18 20:00
+2026-12-18 16:55:19,e79f7fff-2c35-4afa-82a8-fdc03b6e85c4,,,,perturbé,PERTURBATION,Travaux,2026-06-29 16:16,2028-12-31 20:00
+2026-12-18 16:55:19,e8a37ec4-0ddc-45d9-b471-4e6cae68ba75,C01535,5142,bus,perturbé,PERTURBATION,📆 18/12/2026,2026-12-18 14:48,2026-12-18 20:59
+2026-12-18 16:55:19,e8b841b1-660c-42aa-bb0c-3b4c1661f669,C01721,5307,bus,perturbé,PERTURBATION,TRAVAUX LIMOURS -5307,2026-09-15 03:00,2026-12-18 22:00
+2026-12-18 16:55:19,e95d2df3-f2d1-46cb-b121-aa6587a3e251,C00656,2128,bus,perturbé,PERTURBATION,⚠️🚍#InfoTrafic - Ligne 2128 - À partir du 26 octobre 2026,2026-10-29 16:29,2027-01-31 23:59
+2026-12-18 16:55:19,e9accee0-d90a-4475-b318-91bc1fbce13a,C01492,6452,bus,perturbé,TRAVAUX,🚍#InfoTrafic - Ligne 6452 - Du 07 septembre au 18 décembre 2026,2026-09-07 10:29,2026-12-18 23:59
+2026-12-18 16:55:19,ea99d612-0612-4f08-a0e4-482838639a68,C00181,5230,bus,perturbé,PERTURBATION,INFORMATION VOYAGEURS LIGNE 5230,2026-10-12 08:30,2026-12-31 16:30
+2026-12-18 16:55:19,ecb5f381-d48f-460a-a01f-087ddf7a487d,C00062,7806,bus,perturbé,PERTURBATION,Travaux à Boissière  école Ligne 7806,2026-10-05 03:00,2027-04-30 23:00
+2026-12-18 16:55:19,ed500091-cf4c-42cf-ad0e-e3f460bdf918,C01421,N122,bus,perturbé,PERTURBATION,Travaux Gare de Massy Palaiseau Atlantis ligneN122,2026-12-01 00:00,2026-12-31 00:00
+2026-12-18 16:55:19,eda48e80-83e0-4b51-a7f1-4cc08abfdbe2,C01669,3705,bus,perturbé,PERTURBATION,Cesson -Travaux rue de la Maison Blanche,2026-12-11 12:35,2026-12-20 17:00
+2026-12-18 16:55:19,ede5e81a-59f4-4fc4-aa10-bd64a887b34a,C00164,5233,bus,perturbé,PERTURBATION,Travaux rue des corroyés St Arnoult ligne 5233,2026-11-23 03:00,2027-11-14 09:00
+2026-12-18 16:55:19,ee222abf-c391-43ac-8fde-657ce880798f,C01538,5145,bus,perturbé,PERTURBATION,📆 18/12/2026,2026-12-18 14:46,2026-12-18 20:59
+2026-12-18 16:55:19,ee8a20d0-6145-4244-be88-36eae5673a25,C01740,L,train,perturbé,TRAVAUX,"Ligne L : du 14 au 18/12, en semaine",2026-12-18 03:00,2026-12-19 03:00
+2026-12-18 16:55:19,eeb8774c-685d-11f0-a869-0a58a9feac02,C00701,6210,bus,perturbé,PERTURBATION,Bus 6210 et 6284_du 28/7/2025  au 30/6/2027,2025-07-28 05:00,2027-06-30 23:59
+2026-12-18 16:55:19,eeff7190-6c3d-43c1-afe4-40b66dd760f1,C02730,6426,bus,perturbé,PERTURBATION,⚠🚍 Ligne 26 - du lundi 15 décembre au vendredi 31 décembre 2027,2025-12-15 00:00,2027-12-31 23:59
+2026-12-18 16:55:19,efb37956-f459-4a06-abef-05df23f29ded,C00928,2341,bus,perturbé,PERTURBATION,Modification sens circulation,2026-11-02 00:01,2026-12-31 23:59
+2026-12-18 16:55:19,f0518365-d723-4609-92b7-e8b1234bf919,C00306,6424,bus,perturbé,PERTURBATION,⚠🚍 Ligne 34 - du lundi 5 janvier au jeudi 31 décembre 2026,2026-01-05 00:00,2026-12-31 23:59
+2026-12-18 16:55:19,f0613ee5-eefa-4b50-b467-09c403b5d896,C01423,701,bus,perturbé,PERTURBATION,⚠🚍 Ligne 701 - vendredi 18 décembre 2026,2026-12-18 16:36,2026-12-18 20:00
+2026-12-18 16:55:19,f0aa3160-d752-4a77-a70b-5712692394d4,C00633,2253,bus,perturbé,PERTURBATION,L2253 MLV,2026-12-18 15:12,2026-12-18 19:30
+2026-12-18 16:55:19,f0e16374-189c-408a-a861-60f70e2f2e35,C01491,6451,bus,perturbé,TRAVAUX,⚠🚍#InfoTrafic - Ligne 6451 - Du Lundi 07 décembre 2026 au Lundi 30 Aout 2027,2026-11-30 12:53,2027-08-30 23:59
+2026-12-18 16:55:19,f1abd41b-f2c2-43c8-ae39-205d8b82328a,C01134,105,bus,perturbé,PERTURBATION,Bus 105 - travaux sur la chaussée : service perturbé du 06/04 au 07/04,2026-04-06 04:00,2028-04-07 02:00
+2026-12-18 16:55:19,f352aa99-f2ef-40c8-a078-6d96d00aa7b2,C00312,6402,bus,perturbé,PERTURBATION,⚠🚍 Ligne 6402 - vendredi 18 décembre 2026,2026-12-18 15:05,2026-12-18 20:00
+2026-12-18 16:55:19,f6ffc2f8-71df-4e7f-9cd9-c3e1d880d420,C01870,5115,bus,perturbé,PERTURBATION,📆 18/12/2026,2026-12-18 14:14,2026-12-18 20:59
+2026-12-18 16:55:19,f7d9d4a3-9b9d-4d34-a6a4-2533ea5cbc8b,C01740,L,train,perturbé,PERTURBATION,Ligne L : Mouvement social local vendredi 18 décembre,2026-12-17 12:04,2026-12-19 03:00
+2026-12-18 16:55:19,f83dc7ef-54c2-45c2-9814-e3352581107c,C01696,248,bus,perturbé,PERTURBATION,Bus 248 - travaux sur la chaussée : service perturbé du 19/10 au 19/12,2026-10-19 04:00,2026-12-19 02:00
+2026-12-18 16:55:19,f99b6c92-ad44-476b-80e4-8c63466c6d9f,C00901,2374,bus,perturbé,PERTURBATION,Suppression d'arrêts 2374,2026-09-01 00:01,2026-12-31 23:59
+2026-12-18 16:55:19,fa0d2022-083e-429e-8214-97295b5344ed,C01576,604,bus,perturbé,TRAVAUX,⚠🚍#InfoTrafic - Ligne 604 - Du jeudi 10 septembre 2026 au vendredi 19 mars 2027,2026-09-09 09:00,2027-03-19 23:59
+2026-12-18 16:55:19,fc5fc2ca-f260-49bd-897c-f22c31931cbb,C01482,6227,bus,perturbé,PERTURBATION,Bus 6227_Tx arrêt Château_27 oct au 19 fév 2027,2026-10-27 05:00,2027-02-19 23:59
+2026-12-18 16:55:19,fc72fa4d-275b-47e6-9a5b-d47cc10a9658,C01542,5151,bus,perturbé,PERTURBATION,📆 18/12/2026,2026-12-18 14:49,2026-12-18 20:59
+2026-12-18 16:55:19,fd06cfc4-f86e-4437-abb1-2a2936a7d013,C00875,3604,bus,perturbé,PERTURBATION,Ligne 3604 et 3601 : changement d'horaires,2026-10-26 04:00,2026-12-31 23:55
+2026-12-18 16:55:19,fd06cfc4-f86e-4437-abb1-2a2936a7d013,C00881,3601,bus,perturbé,PERTURBATION,Ligne 3604 et 3601 : changement d'horaires,2026-10-26 04:00,2026-12-31 23:55
+2026-12-18 16:55:19,fd3ecf27-93f8-4bc1-9811-dd3709eb0e26,C00298,6401,bus,perturbé,PERTURBATION,⚠🚍 Ligne 6401 - vendredi 18 décembre 2026,2026-12-17 17:00,2026-12-18 23:00
+2026-12-18 16:55:19,feeff54b-e357-4801-8632-4d0f50d4b7db,C01730,P,train,perturbé,PERTURBATION,Ligne P : Adaptation de l'offre de transport du 21/12 au 03/01.,2026-12-14 03:00,2027-01-04 03:00
+2026-12-18 16:55:19,ff118d23-075e-461d-8020-a5fd1bce27c7,C00388,4243,bus,perturbé,PERTURBATION,"⚠️🚍 #InfoTrafic - Lignes 4243, 4273 – À partir du 30 novembre 2026, jusqu'à la fin des travaux",2026-11-28 00:00,2026-12-31 23:59
+2026-12-18 16:55:19,ff118d23-075e-461d-8020-a5fd1bce27c7,C00389,4273,bus,perturbé,PERTURBATION,"⚠️🚍 #InfoTrafic - Lignes 4243, 4273 – À partir du 30 novembre 2026, jusqu'à la fin des travaux",2026-11-28 00:00,2026-12-31 23:59
+2026-12-18 16:55:19,02bc0e78-cdc9-11ef-b1c7-0a58a9feac02,C02735,TàD,bus,info,INFORMATION,Transport à la Demande - Réservation obligatoire,2024-02-06 09:30,2031-12-18 23:59
+2026-12-18 16:55:19,051477c8-beb7-4795-acb1-705665005b42,C00339,401,bus,info,INFORMATION,"Nouveaux horaires lignes 401, 402 et 412 à partir du lundi 4 janvier 2027",2026-12-18 12:06,2027-01-31 23:59
+2026-12-18 16:55:19,051477c8-beb7-4795-acb1-705665005b42,C00340,402,bus,info,INFORMATION,"Nouveaux horaires lignes 401, 402 et 412 à partir du lundi 4 janvier 2027",2026-12-18 12:06,2027-01-31 23:59
+2026-12-18 16:55:19,051477c8-beb7-4795-acb1-705665005b42,C00342,412,bus,info,INFORMATION,"Nouveaux horaires lignes 401, 402 et 412 à partir du lundi 4 janvier 2027",2026-12-18 12:06,2027-01-31 23:59
+2026-12-18 16:55:19,065ca5c7-153c-4de3-be85-34e1be72bfe5,C01043,3204,bus,info,INFORMATION,Indisponibilité des prochains passages en temps réel,2026-10-09 08:17,2027-07-31 23:59
+2026-12-18 16:55:19,065ca5c7-153c-4de3-be85-34e1be72bfe5,C01452,3240,bus,info,INFORMATION,Indisponibilité des prochains passages en temps réel,2026-10-09 08:17,2027-07-31 23:59
+2026-12-18 16:55:19,065ca5c7-153c-4de3-be85-34e1be72bfe5,C01453,3241,bus,info,INFORMATION,Indisponibilité des prochains passages en temps réel,2026-10-09 08:17,2027-07-31 23:59
+2026-12-18 16:55:19,065ca5c7-153c-4de3-be85-34e1be72bfe5,C01454,3243,bus,info,INFORMATION,Indisponibilité des prochains passages en temps réel,2026-10-09 08:17,2027-07-31 23:59
+2026-12-18 16:55:19,065ca5c7-153c-4de3-be85-34e1be72bfe5,C01455,3244,bus,info,INFORMATION,Indisponibilité des prochains passages en temps réel,2026-10-09 08:17,2027-07-31 23:59
+2026-12-18 16:55:19,065ca5c7-153c-4de3-be85-34e1be72bfe5,C01456,3201,bus,info,INFORMATION,Indisponibilité des prochains passages en temps réel,2026-10-09 08:17,2027-07-31 23:59
+2026-12-18 16:55:19,065ca5c7-153c-4de3-be85-34e1be72bfe5,C01457,3242,bus,info,INFORMATION,Indisponibilité des prochains passages en temps réel,2026-10-09 08:17,2027-07-31 23:59
+2026-12-18 16:55:19,065ca5c7-153c-4de3-be85-34e1be72bfe5,C01459,3256,bus,info,INFORMATION,Indisponibilité des prochains passages en temps réel,2026-10-09 08:17,2027-07-31 23:59
+2026-12-18 16:55:19,065ca5c7-153c-4de3-be85-34e1be72bfe5,C01461,3250,bus,info,INFORMATION,Indisponibilité des prochains passages en temps réel,2026-10-09 08:17,2027-07-31 23:59
+2026-12-18 16:55:19,065ca5c7-153c-4de3-be85-34e1be72bfe5,C01462,3257,bus,info,INFORMATION,Indisponibilité des prochains passages en temps réel,2026-10-09 08:17,2027-07-31 23:59
+2026-12-18 16:55:19,065ca5c7-153c-4de3-be85-34e1be72bfe5,C01463,3258,bus,info,INFORMATION,Indisponibilité des prochains passages en temps réel,2026-10-09 08:17,2027-07-31 23:59
+2026-12-18 16:55:19,065ca5c7-153c-4de3-be85-34e1be72bfe5,C01464,3202,bus,info,INFORMATION,Indisponibilité des prochains passages en temps réel,2026-10-09 08:17,2027-07-31 23:59
+2026-12-18 16:55:19,065ca5c7-153c-4de3-be85-34e1be72bfe5,C01467,3252,bus,info,INFORMATION,Indisponibilité des prochains passages en temps réel,2026-10-09 08:17,2027-07-31 23:59
+2026-12-18 16:55:19,065ca5c7-153c-4de3-be85-34e1be72bfe5,C01468,3253,bus,info,INFORMATION,Indisponibilité des prochains passages en temps réel,2026-10-09 08:17,2027-07-31 23:59
+2026-12-18 16:55:19,065ca5c7-153c-4de3-be85-34e1be72bfe5,C01469,3260,bus,info,INFORMATION,Indisponibilité des prochains passages en temps réel,2026-10-09 08:17,2027-07-31 23:59
+2026-12-18 16:55:19,065ca5c7-153c-4de3-be85-34e1be72bfe5,C01499,7704,bus,info,INFORMATION,Indisponibilité des prochains passages en temps réel,2026-10-09 08:17,2027-07-31 23:59
+2026-12-18 16:55:19,065ca5c7-153c-4de3-be85-34e1be72bfe5,C01500,7705,bus,info,INFORMATION,Indisponibilité des prochains passages en temps réel,2026-10-09 08:17,2027-07-31 23:59
+2026-12-18 16:55:19,065ca5c7-153c-4de3-be85-34e1be72bfe5,C01501,3251,bus,info,INFORMATION,Indisponibilité des prochains passages en temps réel,2026-10-09 08:17,2027-07-31 23:59
+2026-12-18 16:55:19,065ca5c7-153c-4de3-be85-34e1be72bfe5,C01502,3262,bus,info,INFORMATION,Indisponibilité des prochains passages en temps réel,2026-10-09 08:17,2027-07-31 23:59
+2026-12-18 16:55:19,065ca5c7-153c-4de3-be85-34e1be72bfe5,C01503,3215,bus,info,INFORMATION,Indisponibilité des prochains passages en temps réel,2026-10-09 08:17,2027-07-31 23:59
+2026-12-18 16:55:19,065ca5c7-153c-4de3-be85-34e1be72bfe5,C01504,3261,bus,info,INFORMATION,Indisponibilité des prochains passages en temps réel,2026-10-09 08:17,2027-07-31 23:59
+2026-12-18 16:55:19,065ca5c7-153c-4de3-be85-34e1be72bfe5,C01505,7707,bus,info,INFORMATION,Indisponibilité des prochains passages en temps réel,2026-10-09 08:17,2027-07-31 23:59
+2026-12-18 16:55:19,065ca5c7-153c-4de3-be85-34e1be72bfe5,C01506,3218,bus,info,INFORMATION,Indisponibilité des prochains passages en temps réel,2026-10-09 08:17,2027-07-31 23:59
+2026-12-18 16:55:19,065ca5c7-153c-4de3-be85-34e1be72bfe5,C01507,3211,bus,info,INFORMATION,Indisponibilité des prochains passages en temps réel,2026-10-09 08:17,2027-07-31 23:59
+2026-12-18 16:55:19,065ca5c7-153c-4de3-be85-34e1be72bfe5,C01508,3212,bus,info,INFORMATION,Indisponibilité des prochains passages en temps réel,2026-10-09 08:17,2027-07-31 23:59
+2026-12-18 16:55:19,065ca5c7-153c-4de3-be85-34e1be72bfe5,C01509,3213,bus,info,INFORMATION,Indisponibilité des prochains passages en temps réel,2026-10-09 08:17,2027-07-31 23:59
+2026-12-18 16:55:19,065ca5c7-153c-4de3-be85-34e1be72bfe5,C01510,3214,bus,info,INFORMATION,Indisponibilité des prochains passages en temps réel,2026-10-09 08:17,2027-07-31 23:59
+2026-12-18 16:55:19,065ca5c7-153c-4de3-be85-34e1be72bfe5,C01512,3249,bus,info,INFORMATION,Indisponibilité des prochains passages en temps réel,2026-10-09 08:17,2027-07-31 23:59
+2026-12-18 16:55:19,065ca5c7-153c-4de3-be85-34e1be72bfe5,C01513,3246,bus,info,INFORMATION,Indisponibilité des prochains passages en temps réel,2026-10-09 08:17,2027-07-31 23:59
+2026-12-18 16:55:19,065ca5c7-153c-4de3-be85-34e1be72bfe5,C01517,3208,bus,info,INFORMATION,Indisponibilité des prochains passages en temps réel,2026-10-09 08:17,2027-07-31 23:59
+2026-12-18 16:55:19,065ca5c7-153c-4de3-be85-34e1be72bfe5,C01518,3207,bus,info,INFORMATION,Indisponibilité des prochains passages en temps réel,2026-10-09 08:17,2027-07-31 23:59
+2026-12-18 16:55:19,065ca5c7-153c-4de3-be85-34e1be72bfe5,C01519,3209,bus,info,INFORMATION,Indisponibilité des prochains passages en temps réel,2026-10-09 08:17,2027-07-31 23:59
+2026-12-18 16:55:19,065ca5c7-153c-4de3-be85-34e1be72bfe5,C01520,TàD 3209,bus,info,INFORMATION,Indisponibilité des prochains passages en temps réel,2026-10-09 08:17,2027-07-31 23:59
+2026-12-18 16:55:19,065ca5c7-153c-4de3-be85-34e1be72bfe5,C01664,3203,bus,info,INFORMATION,Indisponibilité des prochains passages en temps réel,2026-10-09 08:17,2027-07-31 23:59
+2026-12-18 16:55:19,065ca5c7-153c-4de3-be85-34e1be72bfe5,C01724,3210,bus,info,INFORMATION,Indisponibilité des prochains passages en temps réel,2026-10-09 08:17,2027-07-31 23:59
+2026-12-18 16:55:19,065ca5c7-153c-4de3-be85-34e1be72bfe5,C01725,3217,bus,info,INFORMATION,Indisponibilité des prochains passages en temps réel,2026-10-09 08:17,2027-07-31 23:59
+2026-12-18 16:55:19,065ca5c7-153c-4de3-be85-34e1be72bfe5,C01726,3259,bus,info,INFORMATION,Indisponibilité des prochains passages en temps réel,2026-10-09 08:17,2027-07-31 23:59
+2026-12-18 16:55:19,065ca5c7-153c-4de3-be85-34e1be72bfe5,C02056,3245,bus,info,INFORMATION,Indisponibilité des prochains passages en temps réel,2026-10-09 08:17,2027-07-31 23:59
+2026-12-18 16:55:19,065ca5c7-153c-4de3-be85-34e1be72bfe5,C02294,3216,bus,info,INFORMATION,Indisponibilité des prochains passages en temps réel,2026-10-09 08:17,2027-07-31 23:59
+2026-12-18 16:55:19,065ca5c7-153c-4de3-be85-34e1be72bfe5,C02295,TàD,bus,info,INFORMATION,Indisponibilité des prochains passages en temps réel,2026-10-09 08:17,2027-07-31 23:59
+2026-12-18 16:55:19,065ca5c7-153c-4de3-be85-34e1be72bfe5,C02366,3219,bus,info,INFORMATION,Indisponibilité des prochains passages en temps réel,2026-10-09 08:17,2027-07-31 23:59
+2026-12-18 16:55:19,065ca5c7-153c-4de3-be85-34e1be72bfe5,C02432,3254,bus,info,INFORMATION,Indisponibilité des prochains passages en temps réel,2026-10-09 08:17,2027-07-31 23:59
+2026-12-18 16:55:19,065ca5c7-153c-4de3-be85-34e1be72bfe5,C02433,3255,bus,info,INFORMATION,Indisponibilité des prochains passages en temps réel,2026-10-09 08:17,2027-07-31 23:59
+2026-12-18 16:55:19,065ca5c7-153c-4de3-be85-34e1be72bfe5,C02435,3247,bus,info,INFORMATION,Indisponibilité des prochains passages en temps réel,2026-10-09 08:17,2027-07-31 23:59
+2026-12-18 16:55:19,065ca5c7-153c-4de3-be85-34e1be72bfe5,C02436,3248,bus,info,INFORMATION,Indisponibilité des prochains passages en temps réel,2026-10-09 08:17,2027-07-31 23:59
+2026-12-18 16:55:19,065ca5c7-153c-4de3-be85-34e1be72bfe5,C02581,TàD,bus,info,INFORMATION,Indisponibilité des prochains passages en temps réel,2026-10-09 08:17,2027-07-31 23:59
+2026-12-18 16:55:19,065ca5c7-153c-4de3-be85-34e1be72bfe5,C02584,Soir,bus,info,INFORMATION,Indisponibilité des prochains passages en temps réel,2026-10-09 08:17,2027-07-31 23:59
+2026-12-18 16:55:19,065ca5c7-153c-4de3-be85-34e1be72bfe5,C02585,Soir,bus,info,INFORMATION,Indisponibilité des prochains passages en temps réel,2026-10-09 08:17,2027-07-31 23:59
+2026-12-18 16:55:19,08e9d9e1-3096-4129-9cca-3234e57b014c,C02179,A01 PPM,bus,info,INFORMATION,Aérobus d’Aéroport Paris-Beauvais : Procédure de réservation,2026-02-04 11:02,2027-02-27 13:02
+2026-12-18 16:55:19,12c41fc6-e9e8-46d6-9286-a2235f9fc6e2,C00403,5110,bus,info,INFORMATION,ℹ️🚌 Bus et trains au même rythme ! - Dès le 4 janvier 2027,2026-12-16 11:43,2027-01-10 23:59
+2026-12-18 16:55:19,12c41fc6-e9e8-46d6-9286-a2235f9fc6e2,C00416,5112,bus,info,INFORMATION,ℹ️🚌 Bus et trains au même rythme ! - Dès le 4 janvier 2027,2026-12-16 11:43,2027-01-10 23:59
+2026-12-18 16:55:19,12c41fc6-e9e8-46d6-9286-a2235f9fc6e2,C00418,5101,bus,info,INFORMATION,ℹ️🚌 Bus et trains au même rythme ! - Dès le 4 janvier 2027,2026-12-16 11:43,2027-01-10 23:59
+2026-12-18 16:55:19,12c41fc6-e9e8-46d6-9286-a2235f9fc6e2,C01869,5102,bus,info,INFORMATION,ℹ️🚌 Bus et trains au même rythme ! - Dès le 4 janvier 2027,2026-12-16 11:43,2027-01-10 23:59
+2026-12-18 16:55:19,12c41fc6-e9e8-46d6-9286-a2235f9fc6e2,C01870,5115,bus,info,INFORMATION,ℹ️🚌 Bus et trains au même rythme ! - Dès le 4 janvier 2027,2026-12-16 11:43,2027-01-10 23:59
+2026-12-18 16:55:19,12c41fc6-e9e8-46d6-9286-a2235f9fc6e2,C01871,5111,bus,info,INFORMATION,ℹ️🚌 Bus et trains au même rythme ! - Dès le 4 janvier 2027,2026-12-16 11:43,2027-01-10 23:59
+2026-12-18 16:55:19,12c41fc6-e9e8-46d6-9286-a2235f9fc6e2,C02170,5113,bus,info,INFORMATION,ℹ️🚌 Bus et trains au même rythme ! - Dès le 4 janvier 2027,2026-12-16 11:43,2027-01-10 23:59
+2026-12-18 16:55:19,170125dc-1ffe-46d2-8829-fb51df5d2341,C00403,5110,bus,info,INFORMATION,ℹ️🎄 Adaptation des horaires : offre allégée,2026-12-16 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,170125dc-1ffe-46d2-8829-fb51df5d2341,C00416,5112,bus,info,INFORMATION,ℹ️🎄 Adaptation des horaires : offre allégée,2026-12-16 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,170125dc-1ffe-46d2-8829-fb51df5d2341,C00418,5101,bus,info,INFORMATION,ℹ️🎄 Adaptation des horaires : offre allégée,2026-12-16 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,170125dc-1ffe-46d2-8829-fb51df5d2341,C00535,5188,bus,info,INFORMATION,ℹ️🎄 Adaptation des horaires : offre allégée,2026-12-16 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,170125dc-1ffe-46d2-8829-fb51df5d2341,C00536,5189,bus,info,INFORMATION,ℹ️🎄 Adaptation des horaires : offre allégée,2026-12-16 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,170125dc-1ffe-46d2-8829-fb51df5d2341,C00537,5190,bus,info,INFORMATION,ℹ️🎄 Adaptation des horaires : offre allégée,2026-12-16 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,170125dc-1ffe-46d2-8829-fb51df5d2341,C00538,5191,bus,info,INFORMATION,ℹ️🎄 Adaptation des horaires : offre allégée,2026-12-16 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,170125dc-1ffe-46d2-8829-fb51df5d2341,C00539,5192,bus,info,INFORMATION,ℹ️🎄 Adaptation des horaires : offre allégée,2026-12-16 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,170125dc-1ffe-46d2-8829-fb51df5d2341,C00540,5193,bus,info,INFORMATION,ℹ️🎄 Adaptation des horaires : offre allégée,2026-12-16 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,170125dc-1ffe-46d2-8829-fb51df5d2341,C00541,5194,bus,info,INFORMATION,ℹ️🎄 Adaptation des horaires : offre allégée,2026-12-16 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,170125dc-1ffe-46d2-8829-fb51df5d2341,C00542,5195,bus,info,INFORMATION,ℹ️🎄 Adaptation des horaires : offre allégée,2026-12-16 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,170125dc-1ffe-46d2-8829-fb51df5d2341,C00543,5196,bus,info,INFORMATION,ℹ️🎄 Adaptation des horaires : offre allégée,2026-12-16 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,170125dc-1ffe-46d2-8829-fb51df5d2341,C00544,5141,bus,info,INFORMATION,ℹ️🎄 Adaptation des horaires : offre allégée,2026-12-16 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,170125dc-1ffe-46d2-8829-fb51df5d2341,C00545,5140,bus,info,INFORMATION,ℹ️🎄 Adaptation des horaires : offre allégée,2026-12-16 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,170125dc-1ffe-46d2-8829-fb51df5d2341,C00571,5199,bus,info,INFORMATION,ℹ️🎄 Adaptation des horaires : offre allégée,2026-12-16 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,170125dc-1ffe-46d2-8829-fb51df5d2341,C01521,5134,bus,info,INFORMATION,ℹ️🎄 Adaptation des horaires : offre allégée,2026-12-16 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,170125dc-1ffe-46d2-8829-fb51df5d2341,C01522,5121,bus,info,INFORMATION,ℹ️🎄 Adaptation des horaires : offre allégée,2026-12-16 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,170125dc-1ffe-46d2-8829-fb51df5d2341,C01523,5132,bus,info,INFORMATION,ℹ️🎄 Adaptation des horaires : offre allégée,2026-12-16 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,170125dc-1ffe-46d2-8829-fb51df5d2341,C01524,5120,bus,info,INFORMATION,ℹ️🎄 Adaptation des horaires : offre allégée,2026-12-16 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,170125dc-1ffe-46d2-8829-fb51df5d2341,C01526,5122,bus,info,INFORMATION,ℹ️🎄 Adaptation des horaires : offre allégée,2026-12-16 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,170125dc-1ffe-46d2-8829-fb51df5d2341,C01527,5104,bus,info,INFORMATION,ℹ️🎄 Adaptation des horaires : offre allégée,2026-12-16 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,170125dc-1ffe-46d2-8829-fb51df5d2341,C01528,5105,bus,info,INFORMATION,ℹ️🎄 Adaptation des horaires : offre allégée,2026-12-16 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,170125dc-1ffe-46d2-8829-fb51df5d2341,C01530,5107,bus,info,INFORMATION,ℹ️🎄 Adaptation des horaires : offre allégée,2026-12-16 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,170125dc-1ffe-46d2-8829-fb51df5d2341,C01531,5106,bus,info,INFORMATION,ℹ️🎄 Adaptation des horaires : offre allégée,2026-12-16 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,170125dc-1ffe-46d2-8829-fb51df5d2341,C01532,5143,bus,info,INFORMATION,ℹ️🎄 Adaptation des horaires : offre allégée,2026-12-16 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,170125dc-1ffe-46d2-8829-fb51df5d2341,C01533,5144,bus,info,INFORMATION,ℹ️🎄 Adaptation des horaires : offre allégée,2026-12-16 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,170125dc-1ffe-46d2-8829-fb51df5d2341,C01535,5142,bus,info,INFORMATION,ℹ️🎄 Adaptation des horaires : offre allégée,2026-12-16 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,170125dc-1ffe-46d2-8829-fb51df5d2341,C01537,5133,bus,info,INFORMATION,ℹ️🎄 Adaptation des horaires : offre allégée,2026-12-16 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,170125dc-1ffe-46d2-8829-fb51df5d2341,C01538,5145,bus,info,INFORMATION,ℹ️🎄 Adaptation des horaires : offre allégée,2026-12-16 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,170125dc-1ffe-46d2-8829-fb51df5d2341,C01539,5103,bus,info,INFORMATION,ℹ️🎄 Adaptation des horaires : offre allégée,2026-12-16 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,170125dc-1ffe-46d2-8829-fb51df5d2341,C01540,5152,bus,info,INFORMATION,ℹ️🎄 Adaptation des horaires : offre allégée,2026-12-16 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,170125dc-1ffe-46d2-8829-fb51df5d2341,C01541,5150,bus,info,INFORMATION,ℹ️🎄 Adaptation des horaires : offre allégée,2026-12-16 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,170125dc-1ffe-46d2-8829-fb51df5d2341,C01542,5151,bus,info,INFORMATION,ℹ️🎄 Adaptation des horaires : offre allégée,2026-12-16 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,170125dc-1ffe-46d2-8829-fb51df5d2341,C01668,5197,bus,info,INFORMATION,ℹ️🎄 Adaptation des horaires : offre allégée,2026-12-16 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,170125dc-1ffe-46d2-8829-fb51df5d2341,C01676,5131,bus,info,INFORMATION,ℹ️🎄 Adaptation des horaires : offre allégée,2026-12-16 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,170125dc-1ffe-46d2-8829-fb51df5d2341,C01677,5130,bus,info,INFORMATION,ℹ️🎄 Adaptation des horaires : offre allégée,2026-12-16 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,170125dc-1ffe-46d2-8829-fb51df5d2341,C01793,5198,bus,info,INFORMATION,ℹ️🎄 Adaptation des horaires : offre allégée,2026-12-16 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,170125dc-1ffe-46d2-8829-fb51df5d2341,C01869,5102,bus,info,INFORMATION,ℹ️🎄 Adaptation des horaires : offre allégée,2026-12-16 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,170125dc-1ffe-46d2-8829-fb51df5d2341,C01870,5115,bus,info,INFORMATION,ℹ️🎄 Adaptation des horaires : offre allégée,2026-12-16 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,170125dc-1ffe-46d2-8829-fb51df5d2341,C01871,5111,bus,info,INFORMATION,ℹ️🎄 Adaptation des horaires : offre allégée,2026-12-16 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,170125dc-1ffe-46d2-8829-fb51df5d2341,C02169,5114,bus,info,INFORMATION,ℹ️🎄 Adaptation des horaires : offre allégée,2026-12-16 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,170125dc-1ffe-46d2-8829-fb51df5d2341,C02170,5113,bus,info,INFORMATION,ℹ️🎄 Adaptation des horaires : offre allégée,2026-12-16 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,170125dc-1ffe-46d2-8829-fb51df5d2341,C02171,5183,bus,info,INFORMATION,ℹ️🎄 Adaptation des horaires : offre allégée,2026-12-16 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,170125dc-1ffe-46d2-8829-fb51df5d2341,C02172,5184,bus,info,INFORMATION,ℹ️🎄 Adaptation des horaires : offre allégée,2026-12-16 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,170125dc-1ffe-46d2-8829-fb51df5d2341,C02173,5185,bus,info,INFORMATION,ℹ️🎄 Adaptation des horaires : offre allégée,2026-12-16 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,170125dc-1ffe-46d2-8829-fb51df5d2341,C02174,5186,bus,info,INFORMATION,ℹ️🎄 Adaptation des horaires : offre allégée,2026-12-16 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,170125dc-1ffe-46d2-8829-fb51df5d2341,C02175,5187,bus,info,INFORMATION,ℹ️🎄 Adaptation des horaires : offre allégée,2026-12-16 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,170125dc-1ffe-46d2-8829-fb51df5d2341,C02216,5123,bus,info,INFORMATION,ℹ️🎄 Adaptation des horaires : offre allégée,2026-12-16 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,170125dc-1ffe-46d2-8829-fb51df5d2341,C02217,5124,bus,info,INFORMATION,ℹ️🎄 Adaptation des horaires : offre allégée,2026-12-16 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,170125dc-1ffe-46d2-8829-fb51df5d2341,C02218,5125,bus,info,INFORMATION,ℹ️🎄 Adaptation des horaires : offre allégée,2026-12-16 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,170125dc-1ffe-46d2-8829-fb51df5d2341,C02644,Soir,bus,info,INFORMATION,ℹ️🎄 Adaptation des horaires : offre allégée,2026-12-16 00:00,2027-01-03 23:59
+2026-12-18 16:55:19,1a2af43a-8f8e-11ef-b4de-0a58a9feac02,C02464,Soir,bus,info,INFORMATION,Bus de Soirée,2024-10-21 11:21,2029-12-31 20:16
+2026-12-18 16:55:19,1a2af43a-8f8e-11ef-b4de-0a58a9feac02,C02465,Soir,bus,info,INFORMATION,Bus de Soirée,2024-10-21 11:21,2029-12-31 20:16
+2026-12-18 16:55:19,1d4cc819-3a25-40d2-a827-3c3e0af4fb03,C02811,4666,bus,info,INFORMATION,4666 - arrêt 'Fontaine de Jouvence' (dès le 02/11/26),2026-10-15 11:15,2027-01-03 23:59
+2026-12-18 16:55:19,249df058-90ca-11ed-83d1-0a58a9feac02,C02485,TàD 6131,bus,info,INFORMATION,Transport à la Demande - Réservation obligatoire,2023-01-10 10:20,2029-07-31 23:59
+2026-12-18 16:55:19,26853e9c-c9ba-11ee-9121-0a58a9feac02,C02580,Soir,bus,info,INFORMATION,Bus de soirée,2024-02-12 16:10,2028-12-31 18:10
+2026-12-18 16:55:19,2dde753e-c4d6-11ee-bc69-0a58a9feac02,C02644,Soir,bus,info,INFORMATION,🚌🌙 Bus de soirée - Plaisir-Grignon,2024-02-06 10:50,2031-12-18 23:59
+2026-12-18 16:55:19,376e400a-5014-4d25-be62-b99b6f4305fb,C01843,T4,tram,info,INFORMATION,Tramway T4 - Ecrans d'information voyageurs hors service en gare de Bondy.,2026-10-19 17:20,2027-01-31 23:59
+2026-12-18 16:55:19,3f8750f0-cfd9-11ed-8e97-0a58a9feac02,C02496,TàD 4301,bus,info,INFORMATION,Transport à la Demande - Réservation obligatoire,2023-03-31 17:20,2031-12-18 19:20
+2026-12-18 16:55:19,4436f06a-7e96-11f0-8aee-0a58a9feac02,C00495,4611,bus,info,INFORMATION,9 (4609) S9 (4659) 11 (4611) 9106 (4606) - Travaux 'Plaine des Sports' non desservi (094),2025-08-21 15:49,2026-12-31 17:49
+2026-12-18 16:55:19,4436f06a-7e96-11f0-8aee-0a58a9feac02,C01561,4609,bus,info,INFORMATION,9 (4609) S9 (4659) 11 (4611) 9106 (4606) - Travaux 'Plaine des Sports' non desservi (094),2025-08-21 15:49,2026-12-31 17:49
+2026-12-18 16:55:19,4436f06a-7e96-11f0-8aee-0a58a9feac02,C01567,4606,bus,info,INFORMATION,9 (4609) S9 (4659) 11 (4611) 9106 (4606) - Travaux 'Plaine des Sports' non desservi (094),2025-08-21 15:49,2026-12-31 17:49
+2026-12-18 16:55:19,4436f06a-7e96-11f0-8aee-0a58a9feac02,C02224,4659,bus,info,INFORMATION,9 (4609) S9 (4659) 11 (4611) 9106 (4606) - Travaux 'Plaine des Sports' non desservi (094),2025-08-21 15:49,2026-12-31 17:49
+2026-12-18 16:55:19,44ab868a-c4c7-11ee-8d5c-0a58a9feac02,C02030,Soir,bus,info,INFORMATION,Bus de soirée,2024-02-06 09:00,2031-12-18 23:59
+2026-12-18 16:55:19,44ab868a-c4c7-11ee-8d5c-0a58a9feac02,C02255,Soir,bus,info,INFORMATION,Bus de soirée,2024-02-06 09:00,2031-12-18 23:59
+2026-12-18 16:55:19,44ab868a-c4c7-11ee-8d5c-0a58a9feac02,C02602,Soir,bus,info,INFORMATION,Bus de soirée,2024-02-06 09:00,2031-12-18 23:59
+2026-12-18 16:55:19,44ab868a-c4c7-11ee-8d5c-0a58a9feac02,C02603,Soir,bus,info,INFORMATION,Bus de soirée,2024-02-06 09:00,2031-12-18 23:59
+2026-12-18 16:55:19,44ab868a-c4c7-11ee-8d5c-0a58a9feac02,C02605,Soir,bus,info,INFORMATION,Bus de soirée,2024-02-06 09:00,2031-12-18 23:59
+2026-12-18 16:55:19,59945a93-4802-44c9-928e-d04d69e2ef00,C02344,T13,tram,info,INFORMATION,Trafic allégé - Décembre 2026,2026-12-10 10:26,2026-12-31 23:59
+2026-12-18 16:55:19,64300952-78e7-45b9-84b5-2a8b3e2cba21,C01731,R,train,info,INFORMATION,TER BFC : Arrêt Champagne / Seine non desservi les 17 et 18/12.,2026-12-17 06:00,2026-12-18 19:00
+2026-12-18 16:55:19,6902685e-e564-11eb-b0fa-005056a44da2,C01543,7805,bus,info,INFORMATION,"Réseau Saint-Quentin-en-Yvelines : Ligne 7805, seules les montées sont autorisés entre ""Paris – Porte d’Orléans"" et ""Rond-Point du Petit Clamart"" en direction de Elancourt.",2021-07-15 14:00,2030-01-01 16:00
+2026-12-18 16:55:19,6b3d4450-ef95-4122-8729-06f472849c7f,C01429,TàD,bus,info,INFORMATION,"Filéo, un service avec réservation",2016-11-03 00:00,2030-11-03 23:59
+2026-12-18 16:55:19,6b3d4450-ef95-4122-8729-06f472849c7f,C01431,TàD,bus,info,INFORMATION,"Filéo, un service avec réservation",2016-11-03 00:00,2030-11-03 23:59
+2026-12-18 16:55:19,6b3d4450-ef95-4122-8729-06f472849c7f,C01432,TàD,bus,info,INFORMATION,"Filéo, un service avec réservation",2016-11-03 00:00,2030-11-03 23:59
+2026-12-18 16:55:19,6b3d4450-ef95-4122-8729-06f472849c7f,C01433,TàD,bus,info,INFORMATION,"Filéo, un service avec réservation",2016-11-03 00:00,2030-11-03 23:59
+2026-12-18 16:55:19,6b3d4450-ef95-4122-8729-06f472849c7f,C01712,TàD,bus,info,INFORMATION,"Filéo, un service avec réservation",2016-11-03 00:00,2030-11-03 23:59
+2026-12-18 16:55:19,6b3d4450-ef95-4122-8729-06f472849c7f,C01823,TàD,bus,info,INFORMATION,"Filéo, un service avec réservation",2016-11-03 00:00,2030-11-03 23:59
+2026-12-18 16:55:19,6b3d4450-ef95-4122-8729-06f472849c7f,C02060,TàD,bus,info,INFORMATION,"Filéo, un service avec réservation",2016-11-03 00:00,2030-11-03 23:59
+2026-12-18 16:55:19,6fb8467a-cfda-11ed-8e97-0a58a9feac02,C02503,TàD,bus,info,INFORMATION,Transport à la Demande - Réservation obligatoire,2023-03-31 17:40,2031-12-18 19:40
+2026-12-18 16:55:19,72cda9ca-8f8e-11ef-8d26-0a58a9feac02,C02422,TàD,bus,info,INFORMATION,Transport à la Demande - Réservation obligatoire,2024-10-21 11:23,2029-12-31 20:23
+2026-12-18 16:55:19,73d73ea0-3cec-46d0-8f93-27428b26f1c4,C02835,9517,bus,info,INFORMATION,Bus 9517 - panne de véhicule : Fin de perturbation.,2026-12-18 09:25,2026-12-19 02:00
+2026-12-18 16:55:19,7dd0b3ec-c5ba-11ee-bd2f-0a58a9feac02,C02584,Soir,bus,info,INFORMATION,Fonctionnement du Bus de Soirée,2024-02-07 14:00,2031-12-31 16:00
+2026-12-18 16:55:19,7dd0b3ec-c5ba-11ee-bd2f-0a58a9feac02,C02585,Soir,bus,info,INFORMATION,Fonctionnement du Bus de Soirée,2024-02-07 14:00,2031-12-31 16:00
+2026-12-18 16:55:19,816970ae-cffe-11ee-b14f-0a58a9feac02,C02474,Soir,bus,info,INFORMATION,Bus de soirée,2024-02-20 15:36,2026-12-31 17:36
+2026-12-18 16:55:19,85d7f130-c5bb-11ee-81db-0a58a9feac02,C01520,TàD 3209,bus,info,INFORMATION,Transport à la Demande - Réservation obligatoire,2024-02-07 14:10,2031-12-31 16:10
+2026-12-18 16:55:19,85d7f130-c5bb-11ee-81db-0a58a9feac02,C02295,TàD,bus,info,INFORMATION,Transport à la Demande - Réservation obligatoire,2024-02-07 14:10,2031-12-31 16:10
+2026-12-18 16:55:19,85d7f130-c5bb-11ee-81db-0a58a9feac02,C02581,TàD,bus,info,INFORMATION,Transport à la Demande - Réservation obligatoire,2024-02-07 14:10,2031-12-31 16:10
+2026-12-18 16:55:19,8f5ec8d4-39db-11ef-85e1-0a58a9feac02,C02291,TàD 2429,bus,info,INFORMATION,Transport à la Demande - Réservation obligatoire,2024-02-06 09:30,2031-12-18 23:59
+2026-12-18 16:55:19,904fac0c-90ce-11ed-b015-0a58a9feac02,C02513,Soir,bus,info,INFORMATION,Bus de soirée,2023-01-10 10:50,2029-07-31 23:59
+2026-12-18 16:55:19,9267835b-f855-435c-bcf2-7be7bf224a14,C01476,6428,bus,info,INFORMATION,Ligne 6428 - À compter du 2 novembre 2026,2026-11-02 06:00,2027-01-31 23:59
+2026-12-18 16:55:19,95bafab1-cc58-44d4-a172-33a45c3c0f2b,C02529,T12,tram,info,INFORMATION,Trafic allégé - Décembre 2026,2026-12-10 10:26,2026-12-31 23:59
+2026-12-18 16:55:19,966e9a10-c4c8-11ee-967d-0a58a9feac02,C02476,Soir,bus,info,INFORMATION,Bus de soirée,2024-02-06 09:10,2031-12-18 23:59
+2026-12-18 16:55:19,966e9a10-c4c8-11ee-967d-0a58a9feac02,C02591,Soir,bus,info,INFORMATION,Bus de soirée,2024-02-06 09:10,2031-12-18 23:59
+2026-12-18 16:55:19,97ac7d1b-f01f-4e2b-acb2-e92d06d73440,C02845,1450,bus,info,INFORMATION,Modification du point d’arrêt gare de Frépillon -1450,2026-12-09 09:34,2027-07-09 23:59
+2026-12-18 16:55:19,9b72bb16-c4c5-11ee-aa36-0a58a9feac02,C02589,Soir,bus,info,INFORMATION,Bus de soirée,2024-02-06 08:10,2030-12-06 23:59
+2026-12-18 16:55:19,9b72bb16-c4c5-11ee-aa36-0a58a9feac02,C02626,Soir,bus,info,INFORMATION,Bus de soirée,2024-02-06 08:10,2030-12-06 23:59
+2026-12-18 16:55:19,9b72bb16-c4c5-11ee-aa36-0a58a9feac02,C02627,Soir,bus,info,INFORMATION,Bus de soirée,2024-02-06 08:10,2030-12-06 23:59
+2026-12-18 16:55:19,9b72bb16-c4c5-11ee-aa36-0a58a9feac02,C02628,Soir,bus,info,INFORMATION,Bus de soirée,2024-02-06 08:10,2030-12-06 23:59
+2026-12-18 16:55:19,9ba67ae6-c4c5-11ee-aa36-0a58a9feac02,C02587,TàD,bus,info,INFORMATION,Transport à la Demande - Réservation obligatoire,2024-02-06 08:10,2031-12-19 23:59
+2026-12-18 16:55:19,9ba67ae6-c4c5-11ee-aa36-0a58a9feac02,C02588,TàD,bus,info,INFORMATION,Transport à la Demande - Réservation obligatoire,2024-02-06 08:10,2031-12-19 23:59
+2026-12-18 16:55:19,9d9e1dbe-37a7-4c42-a278-2bdedfe34f27,C01226,212,bus,info,INFORMATION,⚠️🚍#Infotrafic Changement d'offre - Ligne 212 - A partir du lundi 13 juillet 2026,2026-07-13 09:07,2026-12-31 23:59
+2026-12-18 16:55:19,a04fbfb8-90d1-11ed-bcd6-0a58a9feac02,C02522,Soir,bus,info,INFORMATION,Bus de soirée,2023-01-10 11:20,2031-12-18 23:59
+2026-12-18 16:55:19,a04fbfb8-90d1-11ed-bcd6-0a58a9feac02,C02523,Soir,bus,info,INFORMATION,Bus de soirée,2023-01-10 11:20,2031-12-18 23:59
+2026-12-18 16:55:19,b602592c-56d2-40c4-98db-056b6b7f0e1b,C01731,R,train,info,INFORMATION,Ligne R : modification de composition Ligne R,2026-12-18 03:00,2026-12-19 03:00
+2026-12-18 16:55:19,bca4ff25-d5e2-4e93-aa95-66a2a55e7928,C00073,4608,bus,info,INFORMATION,4608 - arrêt 'Curie' supprimé (dès le 02/11/26),2026-10-22 17:25,2027-01-31 23:59
+2026-12-18 16:55:19,c5d0c2b5-eca8-4a89-b5fe-00b3db37380a,C01530,5107,bus,info,INFORMATION,ℹ️🚌 5106 5107 - Du changement sur vos lignes dès le 4 janvier 2027,2026-12-16 11:43,2027-01-10 23:59
+2026-12-18 16:55:19,c5d0c2b5-eca8-4a89-b5fe-00b3db37380a,C01531,5106,bus,info,INFORMATION,ℹ️🚌 5106 5107 - Du changement sur vos lignes dès le 4 janvier 2027,2026-12-16 11:43,2027-01-10 23:59
+2026-12-18 16:55:19,d3a35952-cfd7-11ed-8e97-0a58a9feac02,C02495,TàD 4305,bus,info,INFORMATION,Transport à la Demande - Réservation obligatoire,2023-03-31 17:10,2031-12-18 19:10
+2026-12-18 16:55:19,dbedc9f8-8ea8-41f1-9188-2df40459dcff,C02723,A04 VIL,bus,info,INFORMATION,Aérobus d’Aéroport Paris-Beauvais : Procédure de réservation,2026-02-04 10:29,2027-02-25 12:29
+2026-12-18 16:55:19,e46b1308-f653-11ee-bdfc-0a58a9feac02,C00652,7808,bus,info,INFORMATION,"Réseau Ile-de-France Ouest : Ligne 7808, montées et descentes autorisées entre ""Mantes-la-Ville"" et ""Cergy"" dans les deux sens.",2024-04-09 11:25,2027-04-30 13:25
+2026-12-18 16:55:19,ead9d0e7-39f8-4901-bace-2578764d6506,C01513,3246,bus,info,INFORMATION,Arrêt RAMPILLON Grand Maître non desservi,2026-08-26 16:18,2027-06-30 23:59
+2026-12-18 16:55:19,ead9d0e7-39f8-4901-bace-2578764d6506,C02436,3248,bus,info,INFORMATION,Arrêt RAMPILLON Grand Maître non desservi,2026-08-26 16:18,2027-06-30 23:59
+2026-12-18 16:55:19,ee05b48d-2c55-4ea8-b67e-17f75b131f73,C00011,3105,bus,info,INFORMATION,⚠️🚍#Infotrafic Changement d'offre - Ligne 3105 - A partir du 7 avril 2026,2026-03-27 10:12,2026-12-31 23:59
+2026-12-18 16:55:19,eea4ce6e-c4ca-11ee-8d5c-0a58a9feac02,C02521,TàD,bus,info,INFORMATION,Transport à la Demande - Réservation obligatoire,2024-02-06 09:30,2031-12-18 23:59
+2026-12-18 16:55:19,ffca112a-90ca-11ed-bcd6-0a58a9feac02,C02260,Soir,bus,info,INFORMATION,Bus de soirée,2023-01-10 10:30,2028-07-31 23:59
+2026-12-18 16:55:19,ffca112a-90ca-11ed-bcd6-0a58a9feac02,C02508,Soir,bus,info,INFORMATION,Bus de soirée,2023-01-10 10:30,2028-07-31 23:59
